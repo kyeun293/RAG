@@ -1,0 +1,5 @@
+numpy
+scipy
+pandas
+openai            # Upstage API (OpenAI-compatible client)
+pypdfium2         # only needed with --ewha-dir (the Ewha BookRAG code imports it)

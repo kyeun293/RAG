@@ -1,0 +1,81 @@
+STAGE build
+manifest domains: {'Law': 1675, 'Psychology': 1269, 'Business': 1246, 'Philosophy': 1109, 'History': 283}
+[History] tree.json: 283 docs, 9161 chunks (cached)
+[History] embedding 9161 chunks
+  embedded 2048/9161 (22%), 121s
+  embedded 4096/9161 (45%), 242s
+  embedded 6144/9161 (67%), 362s
+  embedded 8192/9161 (89%), 483s
+  embedded 9161/9161 (100%), 544s
+  vecs.npy: 9161 x 1024
+[History] graph: 283 articles, 5 hubs
+[History] title_vecs.npy: (283, 1024) (0 reused)
+done -> index/filtered
+Law         OK       1675 docs, 15972 chunks, vecs 15972x1024
+Philosophy  OK       1109 docs, 21150 chunks, vecs 21150x1024
+Psychology  OK       1269 docs, 22299 chunks, vecs 22299x1024
+Business    OK       1246 docs, 15968 chunks, vecs 15968x1024
+History     OK       283 docs, 9161 chunks, vecs 9161x1024
+
+ALL COMPLETE
+STAGE wikirag
+mmlupro-11068: (A) calls=2 domains=['Philosophy']
+mmlupro-511: (E) calls=2 domains=['Business']
+mmlupro-757: (B) calls=2 domains=['Business']
+mmlupro-11195: (B) calls=2 domains=['Philosophy']
+mmlupro-321: (A) calls=2 domains=['Business']
+Saved 1577 -> results_nonlaw_wiki.csv; log: logs/nonlaw_wiki.jsonl
+  LLM calls/question: max 2, mean 2.00; fallbacks 13
+  acc all: 65.9% (1577 q)
+  acc business        : 73.5% (400 q)
+  acc history         : 53.6% (377 q)
+  acc philosophy      : 61.0% (400 q)
+  acc psychology      : 75.0% (400 q)
+  predicted domain vs dataset column:
+pred        -  business  ewha  history  law  other  philosophy  psychology
+category                                                                  
+business    2       361     0        1    4     18           5           9
+history     1         1     1      350    3      8          12           1
+philosophy  3         0     0       19   28     26         315           9
+psychology  1        14     1        2    5     13           2         362
+  domain classification accuracy: 88.0% (1577 q)
+STAGE verify
+Saved 400 -> results/resp_business_wikiverify.csv; log: logs/resp_business_wikiverify.jsonl
+  LLM calls/question: max 5, mean 3.38; fallbacks 1; errors 0
+  acc all: 79.5% (400 q)
+  acc business    : 79.5% (400 q)
+Saved 377 -> results/resp_history_wikiverify.csv; log: logs/resp_history_wikiverify.jsonl
+  LLM calls/question: max 5, mean 3.64; fallbacks 0; errors 0
+  acc all: 58.4% (377 q)
+  acc history     : 58.4% (377 q)
+Saved 400 -> results/resp_philosophy_wikiverify.csv; log: logs/resp_philosophy_wikiverify.jsonl
+  LLM calls/question: max 5, mean 3.58; fallbacks 0; errors 0
+  acc all: 65.2% (400 q)
+  acc philosophy  : 65.2% (400 q)
+Saved 400 -> results/resp_psychology_wikiverify.csv; log: logs/resp_psychology_wikiverify.jsonl
+  LLM calls/question: max 5, mean 3.40; fallbacks 0; errors 0
+  acc all: 76.2% (400 q)
+  acc psychology  : 76.2% (400 q)
+STAGE done
+STAGE mix
+Saved 400 -> results/resp_law_mixverify.csv; log: logs/resp_law_mixverify.jsonl
+  LLM calls/question: max 5, mean 3.90; fallbacks 0; errors 0
+  acc all: 54.2% (400 q)
+  acc law         : 54.2% (400 q)
+Saved 400 -> results/resp_business_mixverify.csv; log: logs/resp_business_mixverify.jsonl
+  LLM calls/question: max 5, mean 3.38; fallbacks 2; errors 0
+  acc all: 81.0% (400 q)
+  acc business    : 81.0% (400 q)
+Saved 377 -> results/resp_history_mixverify.csv; log: logs/resp_history_mixverify.jsonl
+  LLM calls/question: max 5, mean 3.64; fallbacks 0; errors 0
+  acc all: 58.6% (377 q)
+  acc history     : 58.6% (377 q)
+Saved 400 -> results/resp_philosophy_mixverify.csv; log: logs/resp_philosophy_mixverify.jsonl
+  LLM calls/question: max 5, mean 3.58; fallbacks 1; errors 0
+  acc all: 66.0% (400 q)
+  acc philosophy  : 66.0% (400 q)
+Saved 400 -> results/resp_psychology_mixverify.csv; log: logs/resp_psychology_mixverify.jsonl
+  LLM calls/question: max 5, mean 3.40; fallbacks 0; errors 0
+  acc all: 75.8% (400 q)
+  acc psychology  : 75.8% (400 q)
+STAGE mixdone

@@ -1,0 +1,4372 @@
+question_id,category,prompts,answers
+mmlupro-250,business,"QUESTION5) Paul took a loan of $384.75 for 60 days at 6% interest. How much interest did he pay?
+(A) $5.75
+(B) $3.85
+(C) $4.15
+(D) $5.00
+(E) $1.15
+(F) $2.75
+(G) $7.25
+(H) $2.50
+(I) $4.50
+(J) $6.00",(B)
+mmlupro-79,business,"QUESTION8) Once a train pulls out of a station, or an aeroplane takes off or a film starts, those seats are lost and can never be sold. This is referred to as:
+(A) Immeasurability.
+(B) Impalpability.
+(C) Variability.
+(D) Non-storability.
+(E) Indivisibility.
+(F) Perishability.
+(G) Non-recoverability.
+(H) Inseparability.
+(I) Heterogeneity.
+(J) Intangibility.",(F)
+mmlupro-697,business,"QUESTION15) For a one-period binomial model for the price of a stock, you are given: (i) The period is one year. (ii) The stock pays no dividends. (iii) u =1.433, where u is one plus the rate of capital gain on the stock if the price goes up.  (iv) d = 0.756 , where d is one plus the rate of capital loss on the stock if the price goes down. (v) The continuously compounded annual expected return on the stock is 10%. What is the true probability of the stock price going up.
+(A) 0.58
+(B) 0.75
+(C) 0.55
+(D) 0.30
+(E) 0.40
+(F) 0.60
+(G) 0.65
+(H) 0.70
+(I) 0.52
+(J) 0.45",(I)
+mmlupro-831,business,"QUESTION33) From what does a chain of command extend?
+(A) Bottom to top
+(B) Top to bottom
+(C) Horizontally
+(D) Randomly
+(E) Inside to outside
+(F) Diagonally
+(G) Circularly
+(H) Laterally
+(I) Outside to inside
+(J) Vertically from bottom to top",(B)
+mmlupro-650,business,"QUESTION35) Mr. Golden purchased 3 bonds, each with a maturity value of $1,000, from theSuttonsmithCorporation. For each bond, he will receive $15 semiannually for 20 years, after which time he will also receive the full face value of $1,000. The $15 payments will be made regardless of the interest rate. If the interest rate on one bond was 3%; on another, 4%; and on the third, 3.6%, what did Mr. Golden pay for each bond?
+(A) $950.00, $800.23, $850.26
+(B) $1,000.04, $863.23, $915.26
+(C) $1,000.04, $860.23, $910.26
+(D) $1,050.00, $890.23, $940.26
+(E) $1,000.00, $860.23, $910.26
+(F) $1,050.04, $813.23, $935.26
+(G) $995.00, $855.23, $905.26
+(H) $1,000.04, $865.23, $915.26
+(I) $1,000.00, $900.23, $950.26
+(J) $1,000.04, $863.23, $920.26",(B)
+mmlupro-683,business,"QUESTION36) Which of the following occurs when competitors' pricing policies are almost exclusively focused on competitors rather than customers?
+(A) Price bundling.
+(B) Price differentiation.
+(C) Price skimming.
+(D) Price penetration.
+(E) Price discrimination.
+(F) Price wars.
+(G) Price escalation.",(F)
+mmlupro-628,business,"QUESTION37) An organization can offer standard products at acceptable levels of quality, yet still generate above-average profit margin by adopting _____________
+(A) Differentiation.
+(B) Cost leadership.
+(C) Focus strategy.
+(D) Branding strategy.
+(E) Growth strategy.
+(F) Market penetration strategy.
+(G) Diversification strategy.
+(H) Market development strategy.
+(I) Product development strategy.
+(J) Market follower strategy.",(B)
+mmlupro-849,business,"QUESTION52) Mrs. Kaplan purchased a $200 coffee table on an installment plan for $35 down and 9 monthly payments of $20. Find the annual Interest rate she paid.
+(A) 15%
+(B) 21.8%
+(C) 17.5%
+(D) 19.2%
+(E) 30%
+(F) 25%
+(G) 24%
+(H) 27.3%
+(I) 22.5%
+(J) 20%",(B)
+mmlupro-602,business,"QUESTION75) What was the amount of an invoice for which $416.50 was payment in full after a cash discount of $8.50 was taken?
+(A) $425.00
+(B) $400.00
+(C) $435.00
+(D) $424.00
+(E) $440.00
+(F) $410.00
+(G) $430.00
+(H) $417.00
+(I) $408.00
+(J) $450.00",(A)
+mmlupro-125,business,"QUESTION88) The ________ perspective on sustainability resulted from growth models that analysed the carrying capacity of the planet, overall concluding that the finite capacity of the earth and_______, ________ and _______ by current and past generations could reduce quality of life for future generations. This contrasts with the environmental perspective with focuses on the need to maintain and preserve the natural environment.
+(A) Environmental, Overuse of resources, Underpopulation, Sustainable practices
+(B) Environmental, Underuse of resources, Overpopulation, Over pollution
+(C) Sociopolitical, Underuse of resources, Overpopulation, Unsustainability
+(D) Economic, Balanced use of resources, Stable population, Sustainable practices
+(E) Environmental, Overuse of resources, Underpopulation, Unsustainability
+(F) Sociopolitical, Overuse of resources, Overpopulation, Over pollution
+(G) Economic, Overuse of resources, Overpopulation, Over pollution,
+(H) Economic, Overuse of resources, Stable population, Over pollution
+(I) Environmental, Balanced use of resources, Overpopulation, Unsustainability
+(J) Economic, Underuse of resources, Underpopulation, Unsustainability",(B)
+mmlupro-480,business,"QUESTION89) JimDagneyis a salesman for the Beeswax Co. His weekly sales average $2,000, and his average weekly earnings (salary plus commission) are $120. Find his selling cost percentage.
+(A) 12%
+(B) 2%
+(C) 7%
+(D) 9%
+(E) 6%
+(F) 4%
+(G) 5%
+(H) 8%
+(I) 3%
+(J) 10%",(E)
+mmlupro-484,business,"QUESTION94) What was the cost, including accrued interest, of three $1,000 bonds bearing 6% interest payable January 1 and July 1 and purchased on August 30 at 102. Assume a brokerage fee of $5 a bond.
+(A) $3,090
+(B) $3,045
+(C) $3,105
+(D) $3,120
+(E) $3,060
+(F) $3,000
+(G) $3,075
+(H) $3,030
+(I) $3,180
+(J) $3,150",(C)
+mmlupro-471,business,"QUESTION96) The village of Lynbrook has a capital budget of $125,626.79 for the current year. Through fines and issuing of licenses, the village expects to raise $4,256.30. If the total assessed valuation of the property in Lynbrook is $2,697,112, what is the town's tax rate in dollars per $1,000?
+(A) $65 per $1,000 of assessed valuation
+(B) $35 per $1,000 of assessed valuation
+(C) $60 per $1,000 of assessed valuation
+(D) $25 per $1,000 of assessed valuation
+(E) $30 per $1,000 of assessed valuation
+(F) $45 per $1,000 of assessed valuation
+(G) $50 per $1,000 of assessed valuation
+(H) $40 per $1,000 of assessed valuation
+(I) $55 per $1,000 of assessed valuation
+(J) $70 per $1,000 of assessed valuation",(F)
+mmlupro-185,business,"QUESTION100) Mr. Langham decides to take a loan from his bank for $60 at a nominal rate of 6%. If he agrees to repay the loan in equal installments over a period of 15 months, how much will each of the monthly payments be?
+(A) $4.60
+(B) $4.30
+(C) $4.70
+(D) $4.50
+(E) $3.80
+(F) $4.00
+(G) $4.10
+(H) $64.50
+(I) $5.00
+(J) $60",(B)
+mmlupro-499,business,"QUESTION110) Once referred to as a multibrand policy, this branding strategy requires that each product offered by an organization is branded independently of all the others. This is known as:
+(A) Multi-product branding.
+(B) Sub-branding.
+(C) Mixed branding.
+(D) Family branding.
+(E) Corporate brands.
+(F) Individual branding.
+(G) Co-branding.
+(H) Private labels.
+(I) Masterbrand.
+(J) Brand extension.",(F)
+mmlupro-333,business,"QUESTION112) Jack sells magazine subscriptions door to door after school. He is paid 85 cents commission on every subscription he sells. Last week, he sold 17 subscriptions. What was the amount of his commission?
+(A) $19.55
+(B) $14.45
+(C) $15.95
+(D) $18.70
+(E) $17.00
+(F) $13.90
+(G) $12.75
+(H) $10.20
+(I) $20.45
+(J) $16.15",(B)
+mmlupro-766,business,"QUESTION114) Vertical integration forwards is when a firm mergers or acquires another
+(A) Towards the consumer
+(B) With a competitor
+(C) At the same stage of the supply chain
+(D) In a different country
+(E) Towards the manufacturer
+(F) Towards the source of supply
+(G) In another industry
+(H) At a different stage of the supply chain
+(I) Towards the supplier of raw materials",(A)
+mmlupro-168,business,"QUESTION119) A water bed sells for $330 cash or $40 down and $10.50 a month for 36 months. Find the annual interest rate charged.
+(A) 14.9%
+(B) 16.3%
+(C) 18.2%
+(D) 19.7%
+(E) 21.4%
+(F) 15.5%
+(G) 23.6%
+(H) 22.3%
+(I) 20.5%
+(J) 17.8%",(D)
+mmlupro-310,business,"QUESTION121) _____________is an important element in the communication process. It recognizes that successful communications are more likely to be achieved if the source and the receiver understand each other.
+(A) The encoding-decoding process.
+(B) Personal selling.
+(C) The realm of understanding.
+(D) The context of the message.
+(E) Noise.
+(F) The communication channel.
+(G) Feedback.
+(H) The use of jargon.
+(I) The sender-receiver model.
+(J) The use of technology.",(C)
+mmlupro-798,business,"QUESTION122) Harry is paid a 4% commission on all sales. If he sold $2,100 worth of goods last week, what was his commission?
+(A) $126
+(B) $180
+(C) $168
+(D) $42
+(E) $84
+(F) $58
+(G) $240
+(H) $102
+(I) $210
+(J) $96",(E)
+mmlupro-85,business,"QUESTION124) How does lateral communication in an organisation occur?
+(A) Information is shared only during official meetings.
+(B) Information is restricted within a single department.
+(C) Information is transferred through external stakeholders.
+(D) Information is transferred only through the head of the organisation.
+(E) Information is disseminated through public announcements.
+(F) Information passes upwards.
+(G) Information passes downwards.
+(H) Information is a two-way process.
+(I) Information passes diagonally between different levels of hierarchy.
+(J) Information passes between different departments and functions.",(J)
+mmlupro-132,business,"QUESTION127) Which one is not an element in the primary activities of a value chain?
+(A) Quality assurance
+(B) Infrastructure
+(C) Human resource management
+(D) Operations
+(E) Service
+(F) Inbound logistics
+(G) Sales and marketing
+(H) Procurement
+(I) Outbound logistics
+(J) Technology development",(H)
+mmlupro-208,business,"QUESTION135) You are asked to determine the price of a European put option on a stock. Assuming the Black-Scholes framework holds, you are given: (i) The stock price is $100. (ii) The put option will expire in 6 months. (iii) The strike price is $98. (iv) The continuously compounded risk-free interest rate is r = 0.055. (v) δ = 0.01 (vi) σ = 0.50. What is the price of the put option?
+(A) 16.4
+(B) 9.7
+(C) 11.9
+(D) 15.6
+(E) 13.1
+(F) 14.2
+(G) 7.8
+(H) 8.5
+(I) 12.3
+(J) 10.5",(C)
+mmlupro-800,business,"QUESTION137) A dress sells for $50.00. It has a percent markup of 40% based on the selling price. Find the markup in dollars.
+(A) $12.50
+(B) $17.50
+(C) $40.00
+(D) $10.00
+(E) $15.00
+(F) $25.00
+(G) $20.00
+(H) $22.50
+(I) $30.00
+(J) $35.00",(G)
+mmlupro-374,business,"QUESTION142) What is the net amount obtained from $4,500.00 successively discounted at 20%, 15% and 2(1/2)%?
+(A) $2,850.00
+(B) $3,240.00
+(C) $2,775.00
+(D) $3,420.75
+(E) $900
+(F) $3,060
+(G) $2,983.50
+(H) $3,003.25
+(I) $3,150.00
+(J) $3,600",(G)
+mmlupro-625,business,"QUESTION147) To evaluate an organization's Strategic Business Units (SBU), the Boston Consulting Group developed a portfolio performance framework that characterizes some of the SBUs as:
+(A) Cash outs.
+(B) Silver bullets.
+(C) Question marks.
+(D) Risky ventures.
+(E) Charging bulls.
+(F) Quick winners.
+(G) Steady performers.
+(H) Golden geese.
+(I) Slow starters.",(C)
+mmlupro-793,business,"QUESTION150) Mr. Brown receives a 1% commission on all his sales. He receives an additional 1(1/2)% on all of his sales above $1,000,000. How much will he earn if he sells $1,200,000 worth of goods?
+(A) $18,000
+(B) $13,500
+(C) $15,000
+(D) $1,200,000
+(E) $12,000
+(F) $14,000
+(G) $3,000
+(H) $17,000
+(I) $16,500
+(J) $12,500",(C)
+mmlupro-608,business,"QUESTION158) Find the interest charge on a $600 loan at 6% for 60 days. Find the total amount due.
+(A) $612
+(B) $600
+(C) $620
+(D) $624
+(E) $606
+(F) $615
+(G) $610
+(H) $602
+(I) $630
+(J) $618",(E)
+mmlupro-588,business,"QUESTION161) Compute (1 / 3) % of 1,109.
+(A) 0.553
+(B) 0.3697
+(C) 7.218
+(D) 3.6597
+(E) 1.109
+(F) 4.219
+(G) 6.993
+(H) 11.09
+(I) 2.8145
+(J) 5.0948",(D)
+mmlupro-328,business,"QUESTION167) ABC Trucking Company charges a race of $.084 per pound totransport equipment from New York City to Albany. What wouldthey charge to ship a 275-pound washing machine?
+(A) $25.50
+(B) $22.90
+(C) $26.80
+(D) $24.30
+(E) $23.10
+(F) $28.60
+(G) $18.20
+(H) $30.00
+(I) $19.80
+(J) $20.50",(E)
+mmlupro-172,business,"QUESTION173) A $39.90 radio can be purchased on the installment plan for $5.00 down and $3.10 a month for a year. What is the annual interest rate for this installment purchase?
+(A) 14%
+(B) 17.5%
+(C) 10%
+(D) 15%
+(E) 19.8%
+(F) 20%
+(G) 5%
+(H) 8%
+(I) 12.2%
+(J) 25%",(I)
+mmlupro-540,business,"QUESTION177) The Harbor Lights Boat Company loaned an employee $3,000 to help toward the down payment on a new house. The employee agreed to pay 9(1 / 2) % interest for the number of days he owed the money. The date of the loan was September 16, and it was repaid on October 31 of the same year. a. How many days' interest will the company charge the employee? b. What is the amount of interest the company will collect? c. What is the total amount the company received from the employee on October 31?
+(A) 60 days, $45.63, $3,045.63
+(B) 44 days, $33.12, $3,033.12
+(C) 50 days, $47.50, $3,047.50
+(D) 46 days, $34.59, $3,034.59
+(E) 35 days, $26.56, $3,026.56
+(F) 45 days, $35.63, $3,035.63
+(G) 30 days, $28.75, $3,028.75
+(H) 45 days, $42.19, $3,042.19
+(I) 45 days, $40.63, $3,040.63
+(J) 30 days, $25.63, $3,025.63",(F)
+mmlupro-707,business,"QUESTION179) A man arranges to repay a $1,000 loan in 15 equal annual installments. Interest is 4 percent. After his tenth payment, he wishes to pay the balance in a lump sum. Assuming he can do this without an additional penalty premium, how much does he owe?
+(A) $600.30
+(B) $329.50
+(C) $500.20
+(D) $810.90
+(E) $270.50
+(F) $729.50
+(G) $655.80
+(H) $389.10
+(I) $899.40
+(J) $458.70",(E)
+mmlupro-862,business,"QUESTION182) The following entries appeared in the ledgers of Kane's Record Store: Beginning Inventory Purchases Ending Inventory = $16,000 = $58,000 = $14,000 Find the store's rate of inventory turnover.
+(A) 4 times
+(B) 6 times
+(C) 2 times
+(D) 3 times
+(E) 4.5 times
+(F) 8 times
+(G) 3.5 times
+(H) 7 times
+(I) 5 times
+(J) 2.5 times",(A)
+mmlupro-846,business,"QUESTION185) A super market has two cans of the same brand of tuna fish. The 7(1 / 2) ounce can sells for 57 cents, and the 8(1 / 4) ounce can sells for 64 cents. Which can is the better buy?
+(A) None of the cans
+(B) The first can
+(C) The second can is better by 7 cents per ounce
+(D) The second can is better by 5 cents per ounce
+(E) The second can is better only when buying in bulk
+(F) The first can is better by 10 cents per ounce
+(G) The second can
+(H) Both cans are better buys on alternate days
+(I) Both cans are the same
+(J) The first can is better when considering nutritional value",(B)
+mmlupro-211,business,"QUESTION187) Suppose there is a 50-50 chance that an individual with logarithmic utility from wealth and with a current wealth of $20,000 will suffer a loss of $10,000 from a car accident. Insurance is competitively provided at actuarially fair rates. Compute the utility if the individual buys full insurance.
+(A) 8.954
+(B) 9.616
+(C) 9.000
+(D) 9.300
+(E) 9.850
+(F) 10.000
+(G) 8.500
+(H) 8.000
+(I) 9.700
+(J) 9.210",(B)
+mmlupro-72,business,"QUESTION192) There are two main issues associated with _____ sizing. _______ is a key issue as due to the information policy of the corporation it can be argued that employees have a right to know if they are being made redundant. _______ is a second issue, particularly the ________ package that employees receive when laid off.
+(A) Down, Autonomy, Remuneration, Benefit
+(B) Down, Involvement, Independence, Benefit
+(C) Up, Independence, Involvement, Benefit
+(D) Down, Privacy, Autonomy, Benefit
+(E) Up, Involvement, Autonomy, Compensation
+(F) Down, Independence, Autonomy, Compensation
+(G) Up, Involvement, Remuneration, Severance
+(H) Up, Privacy, Remuneration, Severance
+(I) Up, Autonomy, Remuneration, Compensation
+(J) Down, Involvement, Remuneration, Compensation",(J)
+mmlupro-329,business,"QUESTION197) Adams Manufacturing Company recently suffered a fire loss of $45,000. Their insurance was distributed between two insurance companies as follows: Company Name Amount of Policy Acme Insurance $50,000 Safe Way Insurance $30,000 How much of the loss did each of the insurance companies pay to Adams?
+(A) Acme Insurance - $25,000, Safe Way Insurance - $20,000
+(B) Acme Insurance - $22,500, Safe Way Insurance - $22,500
+(C) Acme Insurance - $20,000, Safe Way Insurance - $25,000
+(D) Acme Insurance - $28,125, Safe Way Insurance - $16,875
+(E) Acme Insurance - $26,250, Safe Way Insurance - $18,750
+(F) Acme Insurance - $33,750, Safe Way Insurance - $11,250
+(G) Acme Insurance - $27,000, Safe Way Insurance - $18,000
+(H) Acme Insurance - $30,000, Safe Way Insurance - $15,000
+(I) Acme Insurance - $32,500, Safe Way Insurance - $12,500
+(J) Acme Insurance - $24,000, Safe Way Insurance - $21,000",(D)
+mmlupro-124,business,"QUESTION199) _______ economy is the term used to describe individuals being hired for a specific task rather than on a long-term basis. While this results in _________ which is beneficial for businesses, issues for those employed in such a manner relate to increased ________, uncertainty and a lack of _______.
+(A) Gig, Flexibility, Risk, Social welfare structures
+(B) Gig, Autonomy, Flexibility, Social welfare structures
+(C) Contract, Risk, Flexibility, Autonomy
+(D) Sharing, Flexibility, Risk, Social welfare structures
+(E) Freelance, Risk, Autonomy, Social welfare structures
+(F) Sharing, Flexibility, Stability, Social welfare structures
+(G) Traditional, Flexibility, Risk, Social welfare structures
+(H) Gig, Stability, Risk, Social welfare structures
+(I) Sharing, Risk, Flexibility, Autonomy
+(J) Gig, Risk, Flexibility, Autonomy",(A)
+mmlupro-853,business,"QUESTION204) The Century Shoe Company bought a machine for $1200. Depreciation was charged at the rate of 20% of the declining balance. Find the book value at the end of 3 years.
+(A) $840.00
+(B) $729.60
+(C) $512.00
+(D) $691.20
+(E) $768.00
+(F) $900.00
+(G) $960.00
+(H) $585.60
+(I) $614.40
+(J) $450.00",(I)
+mmlupro-376,business,"QUESTION218) A department store distributes its overhead based on the direct labor cost. If the overhead for one month was $4,200, and the direct labor cost of the department store was $35,000, find (a) what per-cent overhead is of direct labor and (b) the cost of overhead for thehousewaresdepartment, which has a labor cost of $5,340.
+(A) 14%, $747.60
+(B) 7%, $374.80
+(C) 20%, $1,068.00
+(D) 10%, $534.00
+(E) 8%, $427.20
+(F) 11%, $587.40
+(G) 12%, $640.80
+(H) 9%, $480.60
+(I) 15%, $801.00
+(J) 6%, $320.40",(G)
+mmlupro-311,business,"QUESTION223) An imbalance between a consumer's actual and desired state in which recognition that a gap or problem needs resolving is called:
+(A) A self-concept.
+(B) Lifestyle discrepancy.
+(C) Motive development.
+(D) Perception adjustment.
+(E) Product evaluation.
+(F) Intrinsic satisfaction.
+(G) Cognitive dissonance.
+(H) An attitude.
+(I) Customer dissatisfaction.
+(J) Purchase intent.",(C)
+mmlupro-470,business,"QUESTION226) You are hired to paint the walls and ceiling of a room 14' × 12' × 8(1/2)%'. You know that paint cost $6.50 per gallon which will cover 425 sq. ft. or $1.85 per quart. How do you find the cost of the paint?
+(A) $7.65
+(B) $10.20
+(C) $15.30
+(D) $26.00
+(E) $9.75
+(F) $2.80
+(G) $13.00
+(H) $19.50
+(I) $3.70
+(J) $6.50",(B)
+mmlupro-677,business,"QUESTION231) An automobile insurance policy purchased on March 10, with a$155 premium, was cancelled on September 6 by the ownerof the car. How much was the refund on the policy?
+(A) $100
+(B) $155
+(C) $30
+(D) $110
+(E) $93
+(F) $125
+(G) $180
+(H) $62
+(I) $45
+(J) $77",(H)
+mmlupro-424,business,"QUESTION232) The price of a product p is $50. The cost per unit is C(x) = 1000 + 0.01x^2, where x is the number of units produced and C(x) is in dollars, (a) What is the profit function? (b) At what value of x is profit maximized?
+(A) P(x) = -0.01x^2 + 30x - 1000, x = 1500
+(B) P(x) = -0.01x^2 + 100x - 2000, x = 5000
+(C) P(x)= - 0.01x^2 + 50x - 1000, x = 2500
+(D) P(x)= - 0.02x^2 + 50x - 1000, x = 1500
+(E) P(x)= 0.01x^2 + 50x - 1000, x = 2000
+(F) P(x) = -0.015x^2 + 75x - 1500, x = 3500
+(G) P(x) = -0.03x^2 + 50x - 3000, x = 1000
+(H) P(x) = -0.005x^2 + 50x - 500, x = 1000
+(I) P(x)= - 0.01x^2 + 50x + 1000, x = 3000
+(J) P(x) = -0.02x^2 + 50x - 2000, x = 1250",(C)
+mmlupro-583,business,"QUESTION235) Teddy's Auto Parts is renting a warehouse. The lease stipulates that the tenant must pay an annual rent of $2 per square foot, plus taxes and insurance. If the taxes are $12,000 a year, the insurance is $400, and the warehouse contains 62,500 square feet, what is Teddy's cost for the occupancy of the warehouse for one year?
+(A) $125,000
+(B) $145,900
+(C) $12,400
+(D) $140,800
+(E) $124,800
+(F) $150,000
+(G) $128,900
+(H) $130,000
+(I) $137,400
+(J) $62,500",(I)
+mmlupro-331,business,"QUESTION236) Last year, Mr. Donald received dividends from his stocks of $48, $64, $82.50, and $90. If his total investment was $12,450, what was the rate of return on Mr. Donald's investment for the year? Give answer to nearest (1/10)%.
+(A) 2.8%
+(B) 2.6%
+(C) 3.0%
+(D) 2.0%
+(E) 3.2%
+(F) 1.5%
+(G) 2.3%
+(H) 1.8%
+(I) 3.7%
+(J) 4.5%",(G)
+mmlupro-179,business,"QUESTION238) It has been found that hours of recreation (r) and wages (W) have a direct effect on productivity (P), so that : P =ar+bW. In two surveys it was found that Survey 1P = 170 : r = 51 : W = 136 Survey 2P = 425 : r = 68 : W = 204 What are the values of a and b ?
+(A) a = 68, b = 204
+(B) a = 2, b = 1.25
+(C) a = 0, b = 3
+(D) a = 170, b = 425
+(E) a = 5, b = 2
+(F) a = 4, b = 1.5
+(G) a = 3, b = 0.5
+(H) a = -20, b = 8.75
+(I) a = 51, b = 136
+(J) a = 10, b = 0.85",(H)
+mmlupro-665,business,"QUESTION239) A drama guild is renovating an old theater, hoping to use it for 15 years. The guild can follow one of two plans to finance the work: Plan A is to use $5,000 collected from guild members to pay for a renovation job which would be done immediately and would last 15 years. Plan B is to borrow $2,000 the year before the theater opens, and then in the 5th and 10th years of the theater's life to renovate it; each job will last five years. Interest is 6% for both plans. (a) Which plan should the guild follow? (b) If, in Plan B, the 2nd and 3rd renovation jobs will cost $3,000 each and the guild will not be able to borrow the money for any of the three jobs (i.e., the members will have to contribute), which plan should the guild follow?
+(A) Plan A, with the $5,000 invested first to grow at 6% interest before renovating
+(B) Plan B, with renovations every 7 years and borrowing at a lower interest rate
+(C) Plan A
+(D) Plan B, with the guild members contributing an additional $1,000 upfront for future renovations
+(E) Plan A, but with an additional loan taken out in the 10th year
+(F) Plan A, with a smaller renovation every 5 years using money from fundraising events
+(G) Plan B
+(H) Both plans
+(I) Plan B, with additional renovations every 3 years financed by ticket sales
+(J) Neither plans",(C)
+mmlupro-509,business,"QUESTION241) Consider a forward contract on a 4-year bond with maturity 1 year. The current value of the bond is $1018.86, it has a face value of $1000 and a coupon rate of 10% per annum. A coupon has just been paid on the bond and further coupons will be paid after 6 months and after 1 year, just prior to delivery. Interest rates for 1 year out are flat at 8%. Compute the forward price of the bond.
+(A) 960.40
+(B) 1015.30
+(C) 1030.88
+(D) 990.90
+(E) 999.998976
+(F) 1050.75
+(G) 1020.50
+(H) 980.65
+(I) 975.20
+(J) 1001.10",(E)
+mmlupro-727,business,"QUESTION253) It costs $5.00 to transport one pound of merchandise 100 miles and $28.50 to transport one pound of merchandise 700 miles. Assuming the relationship between the cost of transportation and mileage is linear, find the function describing the relationship. How much does it cost per pound to transport merchandise 200 miles? 400 miles?
+(A) $8.90 and $16.70
+(B) $10.00 and $20.00
+(C) $9.90 and $19.80
+(D) $11.00 and $22.00
+(E) $12.00 and $24.00
+(F) $9.00 and $18.00
+(G) $7.80 and $15.60
+(H) $10.50 and $21.00
+(I) $7.00 and $14.00
+(J) $8.50 and $17.00",(A)
+mmlupro-137,business,"QUESTION274) CheckMate forecasts that its dividend will grow at 20% per year for the next four years before settling down at a constant 8% forever. Dividend (current year,2016) = $12; expected rate of return = 15%. What is the fair value of the stock now?
+(A) 280.0
+(B) 305.0
+(C) 290.0
+(D) 250.0
+(E) 320.0
+(F) 273.0
+(G) 260.0
+(H) 315.0
+(I) 300.0
+(J) 265.0",(F)
+mmlupro-425,business,"QUESTION276) What is the date of maturity of a 60-day note dated March 15?
+(A) May 15
+(B) April 15
+(C) July 14
+(D) April 14
+(E) April 13
+(F) June 15
+(G) June 14
+(H) March 16
+(I) May 14
+(J) May 13",(I)
+mmlupro-322,business,"QUESTION277) Mr. Samuels purchased 50 shares of stock when the round lot price was 146(1/8). The odd-lot differential on the sale is 1/4 of a point. Using the table of Brokerage Rates below, calculate the Commission on the sale. BROKERAGE RATES ON ODD LOTS Amount of Purchase Commission $100 - $799 2.0% plus $4.40 up to $65 $800 - $2,499 1.3% plus $10 up to $65 $2,500 and above .9% plus $20 up to $65
+(A) $85.87
+(B) $92.50
+(C) $75.25
+(D) $7,318.75
+(E) $49.99
+(F) $65
+(G) $20
+(H) $110
+(I) $35
+(J) $57.50",(F)
+mmlupro-673,business,"QUESTION281) Bob's Camera Shop reduced the price of their worst selling camera by 8(1/3)%. The camera originally sold for $65. How much is the camera selling for now?
+(A) $64.58
+(B) $60.08
+(C) $63.58
+(D) $57.58
+(E) $60.58
+(F) $58.58
+(G) $61.58
+(H) $59.58
+(I) $56.58
+(J) $62.58",(H)
+mmlupro-101,business,"QUESTION288) A man sells novelty items for $1.25 each. His cost is $.75 apiece plus a fixed cost of $140,000. How many items must he sell to break even? What is his sales revenue at that point?
+(A) 180,000 units and $225,000
+(B) 220,000 units and $275,000
+(C) 240,000 units and $300,000
+(D) 200,000 units and $250,000
+(E) 350,000 units and $437,500
+(F) 260,000 units and $325,000
+(G) 250,000 units and $312,500
+(H) 280,000 units and $350,000
+(I) 300,000 units and $375,000
+(J) 320,000 units and $400,000",(H)
+mmlupro-797,business,"QUESTION292) What is the property tax on a house with an assessedvalue of$3,250 if the tax rate charged is 2.351%.
+(A) $64.12
+(B) $83.69
+(C) $76.41
+(D) $68.24
+(E) $74.58
+(F) $80.35
+(G) $81.23
+(H) $78.94
+(I) $72.51
+(J) $69.75",(C)
+mmlupro-320,business,"QUESTION338) The returns on a stock are 2.45% at 2018, 5.42% at 2019, -13.83% at 2020. What is the compound annual rate (between -1 and 1) of return over the three years.
+(A) 0.01892
+(B) 0.03125
+(C) -0.04213
+(D) -0.00987
+(E) -0.023669
+(F) 0.01498
+(G) -0.03678
+(H) 0.02143
+(I) -0.01534
+(J) 0.00456",(E)
+mmlupro-755,business,"QUESTION339) Providing free samples of perfumes (scent) in magazines is an example of which of the following?
+(A) Operant conditioning.
+(B) Social learning.
+(C) Insight learning.
+(D) Observational learning.
+(E) Cognitive learning.
+(F) Classical conditioning.
+(G) Sensory learning.
+(H) Habituation.
+(I) Latent learning.
+(J) Behavioural learning.",(F)
+mmlupro-407,business,"QUESTION345) Wiley's Gum Co. wishes to find their net income (or loss) for the last week. Their revenue from sales was $16,150. Their sales returns and allowances were $150. The cost of goods sold was $9,600. They also had the fol-lowing expenses: Rent $800 Salaries $3,200 Ultilities $160 Miscellaneou $575 Find their gross profit and net income for the week.
+(A) $5,765
+(B) $5,315
+(C) $16150
+(D) $6,850
+(E) $1665
+(F) $6400
+(G) $7,135
+(H) $4,915
+(I) $4735
+(J) $6,265",(E)
+mmlupro-818,business,"QUESTION346) Three partners - Alton, Birch, and Castor - invested $4,000, $5,000, and $11,000, respectively, in a retail hardware store. The net profit for a recent year was $15,000. If profits are to be shared in proportion to each man's investment, what amount of money should Birch receive?
+(A) $3,000
+(B) $6,000
+(C) $5,250
+(D) $3,500
+(E) $3,750
+(F) $4,500
+(G) $4,250
+(H) $5,000
+(I) $4,000
+(J) $2,500",(E)
+mmlupro-340,business,"QUESTION349) Y is paid $380 semi-monthly. W receives $55 per day, and works four days each week. U is paid $480.00 per month S makes a bi-weekly salary of $515. All are paid for a 52-week year a) What is the yearly salary of each? b) How much does each student make, per week?
+(A) Y: $9500 yearly, $182.69 weekly; W: $12600 yearly, $242.31 weekly; U: $5800 yearly, $111.54 weekly; S: $14080 yearly, $270.77 weekly
+(B) Y: $912 yearly, $17.53 weekly; W: $1144 yearly, $22 weekly; U: $576 yearly, $11.07 weekly; S: $1339 yearly, $25.75 weekly
+(C) Y: $8400 yearly, $161.54 weekly; W: $10400 yearly, $200 weekly; U: $5280 yearly, $101.54 weekly; S: $12340 yearly, $237.31 weekly
+(D) Y: $7600 yearly, $146.15 weekly; W: $8800 yearly, $169.23 weekly; U: $9600 yearly, $184.61 weekly; S: $10300 yearly, $198.07 weekly
+(E) Y: $760 yearly, $14.61 weekly; W: $2860 yearly, $55 weekly; U: $960 yearly, $18.46 weekly; S: $2060 yearly, $39.61 weekly
+(F) Y: $9120 yearly, $175.38 weekly; W: $11440 yearly, $220 weekly; U: $5760 yearly, $110.77 weekly; S: $13390 yearly, $257.50 weekly
+(G) Y: $7980 yearly, $153.46 weekly; W: $11020 yearly, $212 weekly; U: $4560 yearly, $87.69 weekly; S: $12075 yearly, $232.21 weekly
+(H) Y: $91200 yearly, $1753.80 weekly; W: $114400 yearly, $2200 weekly; U: $57600 yearly, $1107.70 weekly; S: $133900 yearly, $2575.00 weekly
+(I) Y: $3800 yearly, $170.38 weekly; W: $5500 yearly, $200 weekly; U: $4800 yearly, $100.77 weekly; S: $5150 yearly, $257.00 weekly
+(J) Y: $9840 yearly, $189.23 weekly; W: $14300 yearly, $275 weekly; U: $6240 yearly, $120 weekly; S: $15470 yearly, $297.50 weekly",(F)
+mmlupro-235,business,"QUESTION357) Mr. Atlas had a note for $45,000. He discounted it at his bank 120 days before it was due. The bank's discount rate was 6%. Find Mr. Atlas' proceeds.
+(A) $44,100
+(B) $43,800
+(C) $45,900
+(D) $44,250
+(E) $43,500
+(F) $900
+(G) $45,000
+(H) $44,500
+(I) $44,700
+(J) $43,950",(A)
+mmlupro-741,business,"QUESTION361) PaulineDiNardihas a choice between buying a stereo set in New Jersey for $698.50 and buying it in New York for $684.75 plus a 4% state tax and a 2% city tax. Which stereo should she buy?
+(A) The New Jersey stereo, after accounting for travel expenses to New York that would increase the overall cost
+(B) The New York stereo, after negotiating a discount equal to the taxes
+(C) The New York stereo
+(D) The New Jersey stereo
+(E) Cannot be determined from the information given
+(F) Both are the same price
+(G) The New York stereo, if she uses a specific payment method that offers a cashback exceeding the taxes
+(H) The New Jersey stereo, but with a higher quality model that makes it a better value
+(I) The New York stereo, with an added warranty that justifies the extra cost
+(J) The New Jersey stereo, including an additional manufacturer's rebate not available in New York",(D)
+mmlupro-436,business,"QUESTION372) This is where intermediaries are given exclusive rights to market the good or service within a defined 'territory', thus using a very limited number of intermediaries:
+(A) Selective.
+(B) Exclusive.
+(C) Concentrated.
+(D) Comprehensive.
+(E) Specific.
+(F) Direct.
+(G) Restricted.
+(H) Intensive.
+(I) Limited.
+(J) Extensive.",(B)
+mmlupro-98,business,"QUESTION373) Mr. Frankel wants to borrow $2,000 from November 16 for 143 days. The interest rate is 6%. What would the difference in the interest charge amount to if the bank used exact interest instead of bankers' interest?
+(A) $2.00
+(B) $0.25
+(C) $1.50
+(D) $1.32
+(E) $3.30
+(F) $0.50
+(G) $0.99
+(H) $.66
+(I) $1.98
+(J) $2.64",(H)
+mmlupro-388,business,"QUESTION378) A draft for $350 dated October 15 and due in 60 days was discounted on November 12 at 5% with collection fee of (1/5)% . Find the proceeds.
+(A) $350.00
+(B) $347.00
+(C) $349.00
+(D) $347.74
+(E) $349.50
+(F) $346.25
+(G) $345.00
+(H) $346.50
+(I) $348.00
+(J) $348.50",(D)
+mmlupro-810,business,"QUESTION381) How much must be invested in $1,000 5% bonds to have an annual income from interest of $3,000 if the bonds sell at 74(7/8)? Assume a brokerage fee of $5 a bond.
+(A) $35,000
+(B) $55,000
+(C) $45,225
+(D) $40,000
+(E) $65,000
+(F) $50,000
+(G) $70,000
+(H) $75,000
+(I) $60,000
+(J) $30,000",(C)
+mmlupro-582,business,"QUESTION383) As a result of a blow-out, Frank Lincoln's car swerved and hit John Martin's car.Leon Taylor, a passenger in Mr. Martin's car, had medical expenses of $6,251. Mr. Martin's medical billscame to $75. If Lincoln had 5/10 bodily injury insurance, howmuch will his insurance company pay?
+(A) $5,251
+(B) $11,000
+(C) $6,251
+(D) $10,326
+(E) $10,000
+(F) $6,326
+(G) $5,075
+(H) $7,500
+(I) $6,000
+(J) $5,000",(G)
+mmlupro-114,business,"QUESTION386) Tom bought a new bicycle for $80. After 4 years of use, he sold it to a second-hand dealer for $15. What was the annual depreciation by the straight line method? What was the annual rate of depreciation?
+(A) $13 per year and 16.25%
+(B) $16.25 per year and 20.3%
+(C) $17 per year and 21.25%
+(D) $19 per year and 23.75%
+(E) $14.75 per year and 18.4%
+(F) $15.25 per year and 19%
+(G) $18 per year and 22.5%
+(H) $16 per year and 20%
+(I) $12.50 per year and 15.6%
+(J) $20 per year and 25%",(B)
+mmlupro-624,business,"QUESTION389) ____________ is very effective at delivering messages to target audiences as it allows for explanation in a way that most other media cannot.
+(A) Broadcast.
+(B) Social Media.
+(C) Direct Mail.
+(D) Guerrilla Marketing.
+(E) Digital.
+(F) Email Marketing.
+(G) Word-of-Mouth.
+(H) Outdoor.
+(I) Print.
+(J) Event Marketing.",(I)
+mmlupro-486,business,"QUESTION404) Mr.Stadeset up a sinking fund which requires $1000 deposits made over 20 years at an annual rate of 3(1/2) percent. What is the value of the fund at the end of fifteen years?
+(A) $28,852
+(B) $19,648
+(C) $25,000
+(D) $30,000
+(E) $19,296
+(F) $24,350
+(G) $20,150
+(H) $28,280
+(I) $17,800
+(J) $22,500",(E)
+mmlupro-680,business,"QUESTION406) The Magic-Voice Radio Supply Company is taking inventory at the end of the year. One of the items on stock is their # 84A tube. Records for these tubes show the following: Quantity Cost per Tube Inventory, January 1 800 $.252 Purchase of March 3 2,000 $.247 Purchase of June 5 1,500 $.262 Purchase of October 13 900 $.27 Purchase of November 25 600 $.272 If the quantity of these tubes on hand is 1,700, what would be the value of the inventory using each of the following methods? (a) Average Cost (b) FIFO (c) LIFO
+(A) $440.00, $460.00, $425.00
+(B) $439.60, $459.60, $424.90
+(C) $437.00, $457.00, $422.00
+(D) $441.20, $461.20, $426.30
+(E) $435.80, $455.80, $421.10
+(F) $436.40, $456.40, $421.70
+(G) $438.00, $458.00, $423.00
+(H) $437.60, $457.60, $422.90
+(I) $438.60, $458.60, $423.90
+(J) $439.00, $459.00, $424.00",(I)
+mmlupro-402,business,"QUESTION409) McLevin'sSporting Goods Shop started the month of December with an inventory worth $27,300. During the month, it made additional purchases of skating goods for $3,940 and ski equipment costing $6,340. Some of the ski equipment was damaged, and $210 worth was returned by McLevin'sfor credit. At the end of the month the shop had made sales totaling $26,800 and had a merchandise inventory valued at $22,300. a. Find the cost of goods sold. b. Find the gross profit.
+(A) Cost of goods sold: $15,070, Gross profit: $11,730
+(B) Cost of goods sold: $15,570, Gross profit: $11,230
+(C) Cost of goods sold: $16,570, Gross profit: $10,230
+(D) Cost of goods sold: $14,070, Gross profit: $12,730
+(E) Cost of goods sold: $13,570, Gross profit: $13,230
+(F) Cost of goods sold: $15,070, Gross profit: $10,730
+(G) Cost of goods sold: $16,070, Gross profit: $10,730
+(H) Cost of goods sold: $14,470, Gross profit: $12,330
+(I) Cost of goods sold: $14,570, Gross profit: $12,230
+(J) Cost of goods sold: $17,070, Gross profit: $9,730",(A)
+mmlupro-803,business,"QUESTION411) A $225 refrigerator can be purchased on the installment plan for 15% down. The balance due, along with a 7% a year service charge, is to be paid in 18 equal monthly payments. If Mr.Trautenpurchased the refrigerator on the installment plan, what was his down-payment? What was the amount of each monthly payment?
+(A) $25 and $14.80
+(B) $33.75 and $11.74
+(C) $40 and $15
+(D) $45 and $9.50
+(E) $22.50 and $13.25
+(F) $35 and $10
+(G) $30 and $12
+(H) $37.50 and $10.25
+(I) $27 and $12.15
+(J) $33.75 and $10.50",(B)
+mmlupro-224,business,"QUESTION428) A bedroom set with a cash value of $720 can be purchased on the installment plan for 18 monthly payments of $47.20 each. What is the annual interest rate?
+(A) 21%
+(B) 16.8%
+(C) 24%
+(D) 15%
+(E) 25%
+(F) 19.5%
+(G) 20%
+(H) 18%
+(I) 23.5%
+(J) 22.7%",(J)
+mmlupro-645,business,"QUESTION439) Mr. Green, who is 35 years old, has just purchased a new car. The car is classified as symbol 5, and is kept in 06 territory. He has had one accident in the last three years. If he uses the new car for business, what is the difference in cost between $50-deductible and $100-deductible collision insurance?
+(A) $65
+(B) $60
+(C) $50
+(D) $45
+(E) $25
+(F) $40
+(G) $55
+(H) $35
+(I) $30
+(J) $70",(D)
+mmlupro-788,business,"QUESTION443) Good-day Tire Company wishes to find out its cost per tire. The managers know that during the past 6 months their expenses came to $820,600, and they produced 110,000 tires. Find their cost per tire.
+(A) $8.20
+(B) $8.00
+(C) $9.00
+(D) $6.50
+(E) $7.50
+(F) $8.50
+(G) $7.25
+(H) $7.00
+(I) $6.95
+(J) $7.46",(J)
+mmlupro-526,business,"QUESTION446) From the information given below, calculate the net profit for the Spring Hills Bakery for the month ended June 30: Revenue from Sales $4,400 Sales Returns $ 140 Merchandise Inventory - June 1 $6,500 Merchandise Inventory - June 30 $5,900 Purchases during June $2,200 Salary Expense $750 Telephone Expense $20 Rent Expense $125 Miscellaneous Expenses $45
+(A) $700
+(B) $2,500
+(C) $450
+(D) $520
+(E) $2,800
+(F) $3,880
+(G) $4,400
+(H) $3,300
+(I) $600
+(J) $1,200",(D)
+mmlupro-237,business,"QUESTION455) Two pumping systems are being considered for use on a project. The gasoline pump will cost $3,500, has a 6 year life year, and a $500 salvage value. Annual operating and repair costs would be $2,000 the first year, and would rise $300 each succeeding year. The electric pumping system costs $12,000, has a life of 6 years and a salvage value of $1,000. Annual operating and maintenance costs would be $1,000 the first year, and would rise $150 each year. If the current interest rate is 10%, compare the equivalent annual costs of the two pumping systems. Assume all maintenance and repair costs are paid at the end of each year.
+(A) The electric pump has higher initial cost but lower overall cost due to lower maintenance
+(B) Both pumps have the same costs
+(C) Both pumps have variable costs that depend on the price of fuel and electricity
+(D) The gasoline pump is more economical by $200 annually
+(E) The costs vary each year, making one more economical than the other in different years
+(F) The gasoline pump is more economical
+(G) The gasoline pump has a better salvage value, making it more economical
+(H) The costs cannot be compared
+(I) The electric pump is more economical
+(J) The electric pump is more economical by $500 annually",(F)
+mmlupro-770,business,"QUESTION459) As scotch whiskey ages, its value increases. One dollar of scotch at year 0 is worth $V(t) = exp{2\sqrt{t} - 0.15t}$ dollars at time t. If the interest rate is 5 percent, after how many years should a person sell scotch in order to maximize the PDV of this sale?
+(A) 25
+(B) 30
+(C) 50 years
+(D) 40 years
+(E) 22 years
+(F) 10 years
+(G) 15 years
+(H) 20
+(I) 35
+(J) 18 years",(A)
+mmlupro-343,business,"QUESTION468) Find the total sale in a gas station if a motorist purchases 13 (6/10) gallons of gas at $.539 a gallon and 2 quarts of oil at $1.10 a quart.
+(A) $4.99
+(B) $8.45
+(C) $10.53
+(D) $11.59
+(E) $6.78
+(F) $15.32
+(G) $12.67
+(H) $2.20
+(I) $7.33
+(J) $9.53",(J)
+mmlupro-525,business,"QUESTION470) The Bears Company had the following inventory data for 19X8. Units Cost per Unit Beginning inventory 10 $8.00 First purchase 7 9.00 Second purchase 5 9.00 Third purchase 8 11.00 Fourth purchase 4 10.00 Fifth purchase 10 12.00 Sixth purchase 6 12.50 Units sold 34 What is the ending inventory using: (a) weighted average? (b) LIFO? (c) FIFO?
+(A) $150, $120, $180
+(B) $168, $128, $188
+(C) $158, $132, $192
+(D) $175, $130, $200
+(E) $162, $138, $198
+(F) $155, $125, $185
+(G) $165, $145, $175
+(H) $163.84, $134, $195
+(I) $160, $140, $190
+(J) $170, $150, $180",(H)
+mmlupro-520,business,"QUESTION471) George and Richard Martin, partners in a law firm, pay $6300 in annual rent. When their lease expires, their new rent will be $715 per month. What percent of increase will they be paying?
+(A) 20%
+(B) 15%
+(C) 25%
+(D) 40%
+(E) 28%
+(F) 50%
+(G) 45%
+(H) 30%
+(I) 32%
+(J) 36%",(J)
+mmlupro-738,business,"QUESTION490) Mr. Johnson discounted a non-interest bearing draft for $850 due July 12 on July 1 at a discount rate of 5%. Assuming a 365-day year, what were his proceeds?
+(A) $850.28
+(B) $846.50
+(C) $848.72
+(D) $845.00
+(E) $850.00
+(F) $849.28
+(G) $847.72
+(H) $851.50
+(I) $847.00
+(J) $849.00",(C)
+mmlupro-600,business,"QUESTION493) Pauline Key earns $3.50 per hour. She is paid time and a half for all hours worked over 40 per week and double the regular rate for Sunday worked. Last week she worked 48 hours during the regular week and 4(1/2) hours on Sunday. What were her gross earnings for the week?
+(A) $199.75
+(B) $220.75
+(C) $176.00
+(D) $182.50
+(E) $235.00
+(F) $213.50
+(G) $244.50
+(H) $229.00
+(I) $207.25
+(J) $195.00",(F)
+mmlupro-469,business,"QUESTION498) R. Crusoe makes a product for $1,000. He pays $750 in wages and materials, $125 in interest, and $75 in rent. What must his profit be? Calculate NNP by the upper-loop and lower-loop methods and show they must agree exactly.
+(A) $1,025
+(B) $1,000
+(C) $1,100
+(D) $800
+(E) $875
+(F) $1,075
+(G) $900
+(H) $950
+(I) $925
+(J) $1,050",(H)
+mmlupro-347,business,"QUESTION500) What is the effective yield of a $1,000 bond, maturing in one year, and purchased for $960, if it earns a nominal annual interest rate of 6% ? Give answer to nearest (1 / 10)% .
+(A) 9.6%
+(B) 5.0%
+(C) 11.7%
+(D) 8.0%
+(E) 7.5%
+(F) 10.4%
+(G) 4.2%
+(H) 6.4%
+(I) 12.5%
+(J) 6%",(F)
+mmlupro-392,business,"QUESTION501) A used car worth $1650 was purchased on the installment plan with a $50 down payment and a total of $1840 in monthly payments over a period of two years. What was the rate of interest computed on the entire amount paid by the purchaser?
+(A) 7.5% per year
+(B) 2.5% per year
+(C) 10% per year
+(D) 3% per year
+(E) 12% per year
+(F) 5% per year
+(G) 4% per year
+(H) 6% per year
+(I) 8.5% per year
+(J) 9% per year",(A)
+mmlupro-865,business,"QUESTION502) Mr. Darnell purchased 20 shares of American Telephone andTelegraph common stock at $182.50 per share. Two monthslater, he sold the stock at $168.75 per share. What washis loss per share?Total loss?
+(A) $11.00 per share, total loss $220.00
+(B) $14.25 per share, total loss $285.00
+(C) $12.50 per share, total loss $250.00
+(D) $15.00 per share, total loss $300.00
+(E) $13.50 per share, total loss $270.00
+(F) $12.75 per share, total loss $255.00
+(G) $10.75 per share, total loss $215.00
+(H) $16.00 per share, total loss $320.00
+(I) $14.00 per share, total loss $280.00
+(J) $13.75 per share, total loss $275.00",(J)
+mmlupro-210,business,"QUESTION514) Universal Fur is located in Clyde, Baffin Island, and sells high-quality fur bow ties throughout the world at a price of $5 each. The production function for fur bow ties (q) is given by q = 240x - 2x^2, where x is the quantity of pelts used each week. Pelts are supplied only by Dan's Trading Post, which obtains them by hiring Eskimo trappers at a rate of $10 per day. Dan's weekly production function for pelts is given by x = \sqrt{l}, where l represents the number of days of Eskimo time used each week. For a quasi-competitive case in which both Universal Fur and Dan's Trading Post act as price-takers for pelts, what will be the equilibrium price (p_x) for pelt?
+(A) 300
+(B) 900
+(C) 200
+(D) 800
+(E) 1100
+(F) 400
+(G) 1000
+(H) 700
+(I) 500
+(J) 600",(J)
+mmlupro-519,business,"QUESTION518) A man shipped his car to Israel. In the United States his car averaged 10 miles to the gallon of gas. He now wishes to convert this figure in order to compare his car's efficiency to that of the Israeli cars. Convert the miles per gallon to kilometers per liter.
+(A) 7.2 kilometers per liter
+(B) 6.5 kilometers per liter
+(C) 3.7 kilometers per liter
+(D) 2.8 kilometers per liter
+(E) 3.0 kilometers per liter
+(F) 8.1 kilometers per liter
+(G) 4.16 kilometers per liter
+(H) 2.2 kilometers per liter
+(I) 9.4 kilometers per liter
+(J) 5.3 kilometers per liter",(G)
+mmlupro-442,business,"QUESTION525) Specialisation is a feature of which organisational structure?
+(A) Hierarchical
+(B) Network
+(C) Functional
+(D) Flat
+(E) Decentralized
+(F) Divisional
+(G) Matrix
+(H) Horizontal
+(I) Multi-divisional
+(J) Centralized",(C)
+mmlupro-701,business,"QUESTION526) Armco Truck Rental Co. charges $32 per day, $.22 per mile, and $.55 per gallon of gasoline for renting its trucks. Additional hours a day are charged at $2.75 per hour. Mr. Williams rented a truck for 2 days and 3 hours. He drove it 320 miles, and used 30 gallons of gasoline. What was the total cost?
+(A) $175.40
+(B) $137.80
+(C) $165.90
+(D) $145.25
+(E) $162.75
+(F) $183.20
+(G) $190.30
+(H) $148.50
+(I) $172.95
+(J) $159.15",(J)
+mmlupro-145,business,"QUESTION536) Pauline DiLorenzo wishes to purchase a store valued at $26,000. She obtains a mortgage for $23,000 at a rate of 5.5% per annum. If her gross income is $3,500 and her expenses are $1,800, what is the return on her investment?
+(A) 15.5%
+(B) 10.5%
+(C) 20.5%
+(D) 12.5%
+(E) 14.5%
+(F) 13.5%
+(G) 9.5%
+(H) 17.5%
+(I) 11.5%
+(J) 8.5%",(E)
+mmlupro-555,business,"QUESTION542) Compare the costs of a $5,000 20-year endowment policy with a $5,000 20-year limited payment policy if each were to be purchased at age 45.
+(A) $182.45
+(B) $125.75
+(C) $233.35
+(D) $300.20
+(E) $160.65
+(F) $99.99
+(G) $46.67
+(H) $210.10
+(I) $75.50
+(J) $50.90",(J)
+mmlupro-134,business,"QUESTION564) Workers' acceptance of change is characteristic of what type of culture?
+(A) Process culture
+(B) Hierarchical culture
+(C) Power culture
+(D) Competitive culture
+(E) Collaborative culture
+(F) Individualistic culture
+(G) Task culture",(E)
+mmlupro-553,business,"QUESTION565) Circle Electronics can produce and sell x number of calculators a month. If it costs x^2 dollars to produce x number of calculators and each calculator is sold wholesale at $100, how many calculators should Circle Electronics produce monthly to maximize its profit?
+(A) 110
+(B) 75
+(C) 80
+(D) 30
+(E) 25
+(F) 40
+(G) 100
+(H) 50
+(I) 60
+(J) 90",(H)
+mmlupro-283,business,"QUESTION567) Steve King buys dress slacks on sale at $33.15 for two pairs, the sales tax is 5.5%. How much does he pay for four pairs of slacks?
+(A) $68.40
+(B) $74.10
+(C) $71.85
+(D) $67.00
+(E) $72.00
+(F) $69.95
+(G) $65.80
+(H) $66.30
+(I) $70.50
+(J) $73.20",(F)
+mmlupro-614,business,"QUESTION579) What is the effective rate of yield of a stock selling for $60 and paying an annual dividend of $2?
+(A) 2(1/2)%
+(B) 3(1/3)%
+(C) 4%
+(D) 5%",(B)
+mmlupro-93,business,"QUESTION581) Janet Firestone purchased an option on a stock for $175 giving her the right to buy 100 shares at 14(1/2) within 90 days. One month later, she exercised her option and then sold the stock on the same day for 17. What was her profit on the stock?
+(A) $200
+(B) $50
+(C) $250
+(D) $65
+(E) $125
+(F) $95
+(G) $150
+(H) $75
+(I) $85
+(J) $100",(H)
+mmlupro-398,business,"QUESTION583) Debra Cole wishes to buy a used car worth $720. She can either pay for the car on the installment plan, with 10% down and 12 monthly payments of $65, or borrow the $720 for the same 12 month period at 8% interest. Which method of financing is more economical? By how much?
+(A) Borrow the $720 at 8% interest with savings of $30
+(B) Pay on the installment plan with savings of $74.40
+(C) Borrow the $720 at 8% interest with savings of $50
+(D) Pay on the installment plan with no savings
+(E) Pay on the installment plan with savings of $50
+(F) Borrow the $720 with no savings
+(G) Pay on the installment plan with savings of $30
+(H) Borrow the $720 at 8% interest with savings of $74.40
+(I) Borrow the $720 at 8% interest with no savings
+(J) Pay on the installment plan with savings of $100",(H)
+mmlupro-636,business,"QUESTION586) Let $P(r,t,T)$ denote the price at time $t$ of $1 to be paid with certainty at time $T, t\leT$, if the short rate at time $t$ is equal to $r$. For a Vasicek model you are given: $P(0.04, 0, 2)=0.9445$, $P(0.05, 1, 3)=0.9321$, $P(r^*, 2, 4)=0.8960$. What is $r^*$?
+(A) 0.11
+(B) 0.06
+(C) 0.05
+(D) 0.04
+(E) 0.08
+(F) 0.12
+(G) 0.07
+(H) 0.09
+(I) 0.10
+(J) 0.03",(E)
+mmlupro-385,business,"QUESTION590) TheMotorollaElectronics Company is taking inventory. It discovers that it has 30 widgets on hand. Records reveal the following information: Quantity Cost Per Unit Inventory, Dec. 2 6 $2.30 Purchase, Jan. 15 352 $2.50 Purchase, Feb. 4 101 $2.20 Purchase, Feb. 14 645 $2.00 Find the value of widgets in their inventory using the FIFO method of inventory.
+(A) $120
+(B) $45
+(C) $55
+(D) $30
+(E) $85
+(F) $60.00
+(G) $110
+(H) $75
+(I) $90
+(J) $100",(F)
+mmlupro-70,business,"QUESTION593) Typical advertising regulatory bodies suggest, for example that adverts must not: encourage _________, cause unnecessary ________ or _____, and must not cause _______ offence.
+(A) Safe practices, Fear, Jealousy, Trivial
+(B) Unsafe practices, Distress, Joy, Trivial
+(C) Safe practices, Wants, Jealousy, Trivial
+(D) Safe practices, Distress, Fear, Trivial
+(E) Unsafe practices, Wants, Jealousy, Serious
+(F) Safe practices, Distress, Jealousy, Serious
+(G) Safe practices, Wants, Fear, Serious
+(H) Unsafe practices, Wants, Fear, Trivial
+(I) Unsafe practices, Distress, Fear, Serious",(I)
+mmlupro-790,business,"QUESTION594) The cost of lumber at one lumberyard is $140 per 1,000 board feet. Find the charge for 300 pieces of lumber that are 2 inches thick, 6 inches wide, and 12 feet long.
+(A) $252
+(B) $420
+(C) $504
+(D) $840
+(E) $1,260
+(F) $720
+(G) $336
+(H) $1,008
+(I) $600
+(J) $630",(C)
+mmlupro-443,business,"QUESTION595) What do you call a style of leadership that takes account of others' views, opinions and ideas?
+(A) Task-oriented
+(B) Servant
+(C) Transactional
+(D) Laissez-faire
+(E) Bureaucratic
+(F) Democratic
+(G) Charismatic
+(H) People-oriented
+(I) Autocratic
+(J) Transformational",(F)
+mmlupro-606,business,"QUESTION598) A single train set costs $10 to produce no matter how many such sets are made. The demand function is p = 90 - 0.02x, where x is the number of sets sold and p the price paid by retailers. (a) What is the profit function and the amount of units that should be made to maximize the profit? (b) What price do retailers pay for the train set?
+(A) 3000 sets, $100,000, $30
+(B) 2200 sets, $85,000, $46
+(C) 1200 sets, $65,000, $66
+(D) 1600 sets, $70,000, $58
+(E) 2500 sets, $90,000, $40
+(F) 1800 sets, $75,000, $54
+(G) 1500 sets, $70,000, $60
+(H) 2000 sets, $80,000, $50
+(I) 1000 sets, $60,000, $70
+(J) 3500 sets, $110,000, $20",(H)
+mmlupro-592,business,"QUESTION603) JohnBindelsearns $300 a month. He worked 4 hours overtime last month, for which he was paid time and a half. What were his total earnings for the month?
+(A) $330.00
+(B) $315.00
+(C) $305.38
+(D) $312.50
+(E) $310.00
+(F) $320.38
+(G) $310.38
+(H) $300.38
+(I) $335.38
+(J) $325.38",(G)
+mmlupro-705,business,"QUESTION608) Mr. I.F.Sarbopurchased a fire insurance policy for his home withan annual premium of $32 on July 17. On September 22 hecanceled his policy. What was his refund?
+(A) $12.00
+(B) $14.72
+(C) $6.44
+(D) $16.64
+(E) $32
+(F) $22.72
+(G) $24.00
+(H) $9.28
+(I) $19.68
+(J) $18.36",(F)
+mmlupro-828,business,"QUESTION618) This approach has been used to convey particular information and help educate large target audiences through television and radio programmes. This approach is referred to as:
+(A) Social marketing.
+(B) Opinion leaders.
+(C) Media manipulation.
+(D) Political campaigning.
+(E) Mass communication.
+(F) Opinion formers.
+(G) Opinion followers.
+(H) Public relations.
+(I) Public broadcasting.
+(J) Propaganda.",(B)
+mmlupro-430,business,"QUESTION633) You invest $1,000 at 4 percent interest, compounded annually. Determine your balance at the end of 10 years (a) if you make no further deposits or withdrawals; (b) if you deposit $30 at the beginning of each year, including the tenth; (c) if you withdraw $30 at the end of each year, including the tenth.
+(A) $1,465, $1,845, $1,125.50
+(B) $1,485, $1,855, $1,120
+(C) $1,490, $1,870, $1,130
+(D) $1,400, $1,820, $1,110
+(E) $1,470, $1,840, $1,115
+(F) $1,485.50, $1,880, $1,135.20
+(G) $1,475, $1,860, $1,105
+(H) $1,480, $1,854.81, $1,120.07
+(I) $1,480, $1,850, $1,125
+(J) $1,500, $1,860, $1,120",(H)
+mmlupro-229,business,"QUESTION642) The Stadlow family, consisting of two adults and two children, went to the amusement park. The rides at the park are 75 cents for adults and 50 cents for children. Mr. Stadlow has $10, how many rides can the family go on?
+(A) 9 rides
+(B) 8 rides
+(C) 7 rides
+(D) 12 rides
+(E) 10 rides
+(F) 4 rides
+(G) 3 rides
+(H) 5 rides
+(I) 6 rides
+(J) 11 rides",(F)
+mmlupro-802,business,"QUESTION652) Edith Calder receives a weekly salary of $80, plus a 5% com-mission on her sales over $1,000. Last week her sales were $1,354.20. What were her earnings for the week?
+(A) $100.71
+(B) $88.50
+(C) $17.71
+(D) $1,354.20
+(E) $80.00
+(F) $85.00
+(G) $90.21
+(H) $135.42
+(I) $97.71
+(J) $82.71",(I)
+mmlupro-506,business,"QUESTION653) What does PEST stand for?
+(A) Political, environmental, strategic, social
+(B) Political, economic, strategic, testing
+(C) Political, economic, social, testing
+(D) Political, environmental, social, testing
+(E) Political, environmental, strategic, testing
+(F) Political, economic, strategic, technological
+(G) Political, economic, social, strategic
+(H) Political, environmental, social, technological
+(I) Political, economic, social, technological
+(J) Political, environmental, strategic, technological",(I)
+mmlupro-270,business,"QUESTION658) Aisha graduates college and starts a job. She saves $1000 each quarter, depositing it into a retirement savings account. Suppose that Aisha saves for 30 years and then retires. At retirement she wants to withdraw money as an annuity that pays a constant amount every month for 25 years. During the savings phase, the retirement account earns 6% interest compounded quarterly. During the annuity payout phase, the retirement account earns 4.8% interest compounded monthly. Calculate Aisha’s monthly retirement annuity payout.
+(A) 2350.60
+(B) 1625.33
+(C) 1500.50
+(D) 1422.75
+(E) 1898.27
+(F) 1755.45
+(G) 2100.35
+(H) 2200.00
+(I) 1995.10
+(J) 1288.88",(E)
+mmlupro-718,business,"QUESTION666) Jacob and Sons Plumbing bought a forklift for $10,000. The forklift is expected to last 5 years, and to have a residual value of $3,000. Jacob wishes to use the straight line depreciation method, while his sons wish to use the sum-of-the-years'-digits method. What will the difference in the depreciation allowances be for the third year?
+(A) $600
+(B) zero
+(C) $500
+(D) $150
+(E) $400
+(F) $200
+(G) $250
+(H) $300
+(I) $350
+(J) $100",(B)
+mmlupro-666,business,"QUESTION667) Mr. Fields is considering selling a property acquired 15 years ago for $65,000; $10,000 was for the land, and $55,000 was for the building. Mr. Fields can now sell the property for $120,000. He can also keep it and continue to collect the annual rent from the building. If Mr. Fields decides to keep the property, he will keep it for another 25 years and will, at that time, sell it for $40,000. The annual rent receipts will be $5,930 for the next twenty-five years. Should Mr. Fields sell the property now or in twenty-five years? Assume that the building, but not the land, has been depreciated using the straight line method at 2%, long term gains are taxable at a rate of 25%, Mr. Fields' income tax rate is 56%, the minimum attractive rate of return after taxes is 2(1/2)%, and taxes will hold for the next 25 years. Make all calculations to the nearest dollar.
+(A) Mr. Fields should lease the property to a new tenant for a higher annual rent
+(B) Mr. Fields should sell the property now for $120,000
+(C) Mr. Fields should keep the property for 25 more years
+(D) Mr. Fields should convert the building into a personal residence
+(E) Mr. Fields should rent the property for another 15 years
+(F) Mr. Fields should sell the property after 10 years
+(G) Mr. Fields should renovate the property and then decide whether to sell or keep it
+(H) Mr. Fields should exchange the property for a similar one to defer taxes
+(I) Mr. Fields should hold the property indefinitely for future generations
+(J) Mr. Fields should donate the property to a charitable organization for a tax write-off",(B)
+mmlupro-554,business,"QUESTION668) Angela Rodriguez is single, not head of any household, and claims one exemption. She earned $9,357 duringthe year, of which $1,397 was withheld as federal tax. She has decided to take a standard deduction. Using the table for standard deductions, calculate how much additional tax Angela must pay.
+(A) $6
+(B) $0 (No additional tax due)
+(C) $5
+(D) $7
+(E) $12
+(F) $8
+(G) $15
+(H) $10
+(I) $20
+(J) $3",(A)
+mmlupro-577,business,"QUESTION673) Suppose there are 8,000 hours in a year (actually there are 8,760) and that an individual has a potential market wage of $5 per hour. Suppose a rich uncle dies and leaves the individual an annual income of $4,000 per year. If he or she devotes 75 percent of full income to leisure, how many hours will be worked?
+(A) 2400
+(B) 2200
+(C) 1200
+(D) 1800
+(E) 2000
+(F) 1600
+(G) 1400
+(H) 1000
+(I) 800
+(J) 600",(G)
+mmlupro-149,business,"QUESTION675) George put $500 into an account that bears interest at the rateof 8%, compounded quarterly. If he leaves the $500 for fiveyears, how much will he have?
+(A) $925.00
+(B) $890.42
+(C) $650.00
+(D) $785.53
+(E) $600.00
+(F) $700.00
+(G) $800.00
+(H) $500.00
+(I) $742.97
+(J) $540.00",(I)
+mmlupro-338,business,"QUESTION692) A stereo with a cash price of $895 can be purchased on the instal-lment plan for 15% down and 30 monthly payments of $29.42. What is the finance charge on the installment plan?
+(A) $882.60
+(B) $1016.85
+(C) $95.70
+(D) $89.50
+(E) $121.85
+(F) $210.45
+(G) $175.30
+(H) $150.50
+(I) $134.25
+(J) $99.99",(E)
+mmlupro-833,business,"QUESTION707) A debt of $25,000 is to be amortized over 7 years at 7% interest. What value of monthly payments will achieve this?
+(A) $4925.00
+(B) 4500.00
+(C) $4750.00
+(D) $4333.33
+(E) $4100.00
+(F) $3500.00
+(G) $3895.67
+(H) 4638.83
+(I) 5000.00
+(J) 4800.00",(H)
+mmlupro-843,business,"QUESTION708) Mary Anne, a piece-worker, makes 370 units each day. A consultant advises that a change in her method would result in 30% more units. Assuming the change really has this result, how many units should Mary Anne produce?
+(A) 470 units
+(B) 485 units
+(C) 430 units
+(D) 391 units
+(E) 451 units
+(F) 410 units
+(G) 481 units
+(H) 520 units
+(I) 444 units
+(J) 500 units",(G)
+mmlupro-637,business,"QUESTION720) What is the effective rates (between 0 and 1) for 18% compounded quarterly? Return the numeric value.
+(A) 0.2075
+(B) 0.2025
+(C) 0.1775
+(D) 0.1650
+(E) 0.1725
+(F) 0.2100
+(G) 0.1925
+(H) 0.1850
+(I) 0.1999
+(J) 0.1825",(G)
+mmlupro-591,business,"QUESTION728) ABC Plumbing has the following current assets and liabilities: Cash, $7,300; Marketable Securities, $14,200, Accounts Receivable, $2,120; Notes Payable, $1,400; Accounts Payable, $1,850. Find the acid-test ratio for ABC, correct to the nearest hundredth.
+(A) 8.27
+(B) 7.77
+(C) 7.17
+(D) 6.27
+(E) 6.77
+(F) 5.27
+(G) 7.27
+(H) 8.77
+(I) 4.27
+(J) 9.27",(G)
+mmlupro-423,business,"QUESTION730) The price of a barrel of crude oil stands at $2 per barrel for a whole month. North Sea Wells is trying to decide how many barrels of oil a day it should extract to maximize profits. The cost of extracting x barrels of oil a day is C(x) = [{x^2} / {10,000}] + 500, where C(x) is in dollars. How many barrels of oil a day will maximize profits?
+(A) 12,500 barrels a day
+(B) 7,500 barrels a day
+(C) 30,000 barrels a day
+(D) 15,000 barrels a day
+(E) 10,000 barrels a day
+(F) 20,000 barrels a day
+(G) 2,500 barrels a day
+(H) 5,000 barrels a day
+(I) 25,000 barrels a day
+(J) 17,500 barrels a day",(E)
+mmlupro-207,business,"QUESTION733) John's Lawn Mowing Service is a small business that acts as a price-taker (i.e., MR = P). The prevailing market price of lawn mowing is $20 per acre. John's costs are given by total cost = 0.1q^2 + 10q + 50, where q = the number of acres John chooses to cut a day. Calculate John's maximum daily profit.
+(A) 200
+(B) 100
+(C) 175
+(D) 120
+(E) 150
+(F) 225
+(G) 300
+(H) 250
+(I) 130
+(J) 160",(A)
+mmlupro-739,business,"QUESTION737) If Mr. Hammer's disposable income last year was $5,000 and his total expenditures were 4,600, what was his propensity to save?
+(A) 7%
+(B) 3%
+(C) 12%
+(D) 15%
+(E) 10%
+(F) 8%
+(G) 5%
+(H) 25%
+(I) 2%
+(J) 20%",(F)
+mmlupro-285,business,"QUESTION746) A record sells for $3.24. There is a 35% markup based on the selling price. Find the cost of the record.
+(A) $1.13
+(B) $3.59
+(C) $2.70
+(D) $2.00
+(E) $2.40
+(F) $2.90
+(G) $3.00
+(H) $4.37
+(I) $2.11
+(J) $1.89",(I)
+mmlupro-663,business,"QUESTION748) George Henderson worked 46 hours last week. His salary : provides for a base rate of $3.00 per hour and time and a half for overtime. What were George's gross earnings last week? The standard work week is 40 hours.
+(A) $147.00
+(B) $170.00
+(C) $120.00
+(D) $174.00
+(E) $162.00
+(F) $138.00
+(G) $184.50
+(H) $198.00
+(I) $153.00
+(J) $27.00",(A)
+mmlupro-100,business,"QUESTION750) Steven Moore purchased a new car for $3,462.20, including taxes and all other charges. He wishes to pay for it in 35 months. Find his monthly payments.
+(A) $100.20
+(B) $102.55
+(C) $110.35
+(D) $95.46
+(E) $98.92
+(F) $96.06
+(G) $107.49
+(H) $105.23
+(I) $89.78
+(J) $93.20",(E)
+mmlupro-692,business,"QUESTION751) What one of the following is not a characteristic of the job characteristics model?
+(A) Skill variety
+(B) Job rotation
+(C) Task significance
+(D) Feedback
+(E) Reward
+(F) Task identity
+(G) Autonomy
+(H) Job enrichment
+(I) Job enlargement",(E)
+mmlupro-136,business,"QUESTION756) Let's assume that the 10-year annual return for the S&P 500 (market portfolio) is 10%, while the average annual return on Treasury bills (a good proxy for the risk-free rate) is 5%. Whats the market Treynor Ratio? Return the numeric value between 0 and 1.
+(A) 0.08
+(B) 0.25
+(C) 0.15
+(D) 0.5
+(E) 0.4
+(F) 0.1
+(G) 0.2
+(H) 0.05
+(I) 0.3
+(J) 0.6",(H)
+mmlupro-226,business,"QUESTION762) Mr. Golden owns property with a market value of $16,500. The property is located in a city where assessed valuation is 40% of actual value. If the tax rate in the city is 21.3 mills per dollar, how much does Mr. Golden pay in real estate taxes?
+(A) $220.00
+(B) $165.00
+(C) $280.76
+(D) $210.00
+(E) $120.50
+(F) $69.30
+(G) $175.95
+(H) $140.58
+(I) $105.00
+(J) $190.65",(H)
+mmlupro-772,business,"QUESTION764) Each day Paul, who is in third grade, eats lunch at school. He likes only Twinkies (t) and soda (s), and these provide him a utility of utility = U(t,s) = \sqrt{ts}. If Twinkies cost $0.10 each and soda costs $0.25 per cup, Paul's mom gives him $1, how many Twinkies should Paul buy to maximize utility?
+(A) 1
+(B) 2
+(C) 9
+(D) 4
+(E) 7
+(F) 8
+(G) 5
+(H) 6
+(I) 3
+(J) 0",(G)
+mmlupro-774,business,"QUESTION767) George Mason bought a new grand piano for $8,650. He made a down payment of $1,000 and paid the balance in 20 equal monthly installments of $425. What rate of interest was he paying (to nearest 10th of 1%)?
+(A) 12.7%
+(B) 16.3%
+(C) 17.1%
+(D) 10.6%
+(E) 15.8%
+(F) 18.5%
+(G) 14.9%
+(H) 9.4%
+(I) 13.5%
+(J) 11.2%",(A)
+mmlupro-571,business,"QUESTION768) The role of marketing communications is to engage audiences and there are four main tasks that it can be used to complete. Which of the following is not part of the four main tasks?
+(A) Persuade.
+(B) Inform.
+(C) Demonstrate.
+(D) Participate.
+(E) Reinforce.
+(F) Facilitate.
+(G) Negotiate.
+(H) Stimulate.
+(I) Differentiate.
+(J) Validate.",(D)
+mmlupro-336,business,"QUESTION771) Find the markup in dollars on $230,000 worth of stock at retail if the cost is 70% of this selling price.
+(A) $98,000
+(B) $59,000
+(C) $66,000
+(D) $69,000
+(E) $161,000
+(F) $90,000
+(G) $75,000
+(H) $54,000
+(I) $82,000
+(J) $61,000",(D)
+mmlupro-456,business,"QUESTION773) What is the total cost of mailing to an overseas country a 3% ounce letter that contains documents valued at $225 by registered mail? The overseas postal rates are 31\textcent for each (1 / 2) ounce up to 2 ounces, and 26$ for each additional (1 / 2) ounce. The registry fee for a letter worth $225 is $2.60.
+(A) $6.22
+(B) $4.42
+(C) $5.92
+(D) $5.62
+(E) $4.62
+(F) $5.32
+(G) $4.72
+(H) $3.62
+(I) $3.92
+(J) $3.82",(E)
+mmlupro-163,business,"QUESTION778) Ringling Brothers Circus recently purchased a new tiger cagefor $1,950. The accountants have decided to depreciatethe cage using the declining balance method with arate of 15%. What will be the book value of the cage in3 years?
+(A) $1,113.45
+(B) $1,300.21
+(C) $1,197.54
+(D) $1,408.87
+(E) $1,750.00
+(F) $1,657.50
+(G) $950.00
+(H) $531.36
+(I) $1,002.59
+(J) $1,527.20",(C)
+mmlupro-432,business,"QUESTION781) PhilLeFrancpurchased (25 / 50) bodily injury insurance and $10,000 property damage insurance.The base premium for thebodily injury insurance was $101, while the base premiumfor the property damage coverage was $48. If Phil hada total factor of 1.37 for bodily injury and a total factor of 1.10forproperty damage, what was his premium for each typeof coverage?
+(A) $130.37 for bodily injury coverage and $50.80 for property damage coverage
+(B) $120.37 for bodily injury coverage and $45.80 for property damage coverage
+(C) $138.37 for bodily injury coverage and $52.80 for property damage coverage
+(D) $110.37 for bodily injury coverage and $58.80 for property damage coverage",(C)
+mmlupro-246,business,"QUESTION782) Costs for producing one widget: Materials:2 parts (a) $25.00 per part Expenses :$10.00 Labor :20 operations (a) $5.00 per operation Based on the above information, which is the only valid conclusion? (A) The selling price should be $160 per widget. (B) labor rates are excessive (C) output is labor intensive (D) material costs are low
+(A) Each widget requires $50.00 in labor for 10 operations
+(B) Material costs represent the smallest fraction of the total production cost
+(C) output is labor intensive
+(D) material costs are low
+(E) Expenses are greater than the combined costs of materials and labor
+(F) The selling price should be $160 per widget
+(G) The most significant cost in producing a widget is the expense fee
+(H) labor rates are excessive
+(I) The total cost of production is less than $100 per widget
+(J) There are 10 operations involved in labor, each at $10.00 per operation",(C)
+mmlupro-763,business,"QUESTION787) What are the key characteristics of transactional leaders?
+(A) Guiding, demonstrating and motivating
+(B) Guiding, commanding and motivating
+(C) Demonstrating, mentoring and guiding
+(D) Guiding, mentoring and motivating
+(E) Mentoring, demonstrating and commanding
+(F) Demonstrating, commanding and guiding
+(G) Guiding, commanding and demonstrating
+(H) Commanding, mentoring and motivating
+(I) Commanding, demonstrating and motivating
+(J) Guiding, mentoring and demonstrating",(D)
+mmlupro-303,business,"QUESTION789) Mr. Firestone signed a 90-day note for Ace Lending Company for $1,250 on October 10, 1976. On November 15, 1976, Ace had the note discounted at the bank at 6(1/2)%. What were the proceeds?
+(A) $1,245.00
+(B) $1,255.25
+(C) $1,222.22
+(D) $1,240.75
+(E) $1,225.62
+(F) $1,230.50
+(G) $1,250.00
+(H) $1,262.81
+(I) $1,210.00
+(J) $1,237.81",(J)
+mmlupro-121,business,"QUESTION793) Assume the following model (from the preceding problem). Y = C + I + G C = 100 + 0.6Y I = 0.2Y - 50i M_D = 0.25Y - 30i M_s = 65 G = 100 whose equilibrium level was found to be 500. Suppose that full employment level of income is 600, so that the desired change is 100. If the money supply is held constant, what change in govern-ment spending will be required to close the deflationary gap?
+(A) 80
+(B) 75
+(C) 55
+(D) 90
+(E) 50
+(F) 61.5
+(G) 70
+(H) 85
+(I) 100
+(J) 65",(F)
+mmlupro-664,business,"QUESTION799) Mr. Burke purchased three 5(1/4)% bonds with par values of $1,000 each, and interest paid semiannually. How much interest will he receive?
+(A) $131.25
+(B) $52.50
+(C) $31.88
+(D) $78.75
+(E) $125
+(F) $83.33
+(G) $105
+(H) $157.50
+(I) $210
+(J) $26.25",(D)
+mmlupro-629,business,"QUESTION803) The train operator understands customer desire for a comfortable seat but fails to specify how many should be provided relative to the anticipated number of travellers on each route. This is an example of:
+(A) GAP 5-the gap between perceived service and expected service.
+(B) GAP1-the gap between the customer's expectations and management perception.
+(C) GAP 10-the gap between management perception and customer satisfaction.
+(D) GAP 7-the gap between customer expectations and perceived service.
+(E) GAP 8-the gap between service delivery and customer satisfaction.
+(F) GAP 4-the gap between service delivery and external communications.
+(G) GAP 6-the gap between service design and service standards.
+(H) GAP 9-the gap between customer perception and service expectation.
+(I) GAP 2-the gap between management perception and service-quality specification.
+(J) GAP 3-the gap between service-quality specifications and service delivery.",(I)
+mmlupro-234,business,"QUESTION805) Jack receives a 5% commission on all sales. If his sales for the week are $1,200, how much commission does he earn?
+(A) $600
+(B) $12
+(C) $120
+(D) $50
+(E) $30
+(F) $5
+(G) $150
+(H) $240
+(I) $300
+(J) $60",(J)
+mmlupro-857,business,"QUESTION812) The managers of Disney World are considering changing the amount charged on their Humpty Dumpty ride. Presently they charge 25 cents a mile and this results in about 6,000 passengers each day. The managers believe the number of daily passengers will rise by 400 for each 1 cent decrease in the admission charge and drop by 400 for each 1 cent increase. What is the admission charge which maximizes the daily revenue?
+(A) 30 cents
+(B) 22 cents
+(C) 18 cents
+(D) 10 cents
+(E) 12 cents
+(F) 25 cents
+(G) 15 cents
+(H) 35 cents
+(I) 20 cents
+(J) 28 cents",(I)
+mmlupro-514,business,"QUESTION814) Consider a strategy of the form $(\gamma, 0, 0)$ for the investment wheel. Show that the overall factor multiplying your money after $n$ steps is likely to be $(1+2\gamma)^{n/2}(1-\gamma)^{n/2}$. Find the value of $\gamma$ that maximizes this factor.
+(A) 0.80
+(B) 0.25
+(C) 0.10
+(D) 0.33
+(E) 0.50
+(F) 0.66
+(G) 1.00
+(H) 0.20
+(I) 0.40
+(J) 0.75",(B)
+mmlupro-418,business,"QUESTION815) Elaine Morris, assistant to the sales manager of Cox Distributors, prepares a weekly summary of sales representatives' expenses. The following figures are taken from the records for the first week in September: Danvers, $203,75; Halleck, $187.50; Isaac, $185; Meade, $176.85; Munez, $163.90; Wooten, $214. Arrange the expenses in a column; then find the total of all representatives' expenses for the week.
+(A) $1,155.00
+(B) $1,250.00
+(C) $1,130.00
+(D) $1,200.00
+(E) $1,131.00
+(F) $1,210.00
+(G) $1,135.00
+(H) $1,145.00
+(I) $1,100.00
+(J) $1,160.00",(E)
+mmlupro-791,business,"QUESTION816) Mr.Scaccioborrows $100 from his credit union and agrees to pay back $20 a month with interest of 1% per month on the unpaid balance. How much does he pay?
+(A) $120.00
+(B) $115.00
+(C) $110.00
+(D) $100.00
+(E) $106.00
+(F) $101.00
+(G) $105.00
+(H) $112.00
+(I) $108.00
+(J) $103.00",(J)
+mmlupro-710,business,"QUESTION819) Mrs. Ash wants to set up a savings account for her daughter's education. What is the amount she has to deposit annually for 17 years at a rate of 5% to yield $20,000?
+(A) $600
+(B) $773.98
+(C) $800
+(D) $850
+(E) $925
+(F) $700
+(G) $650
+(H) $500
+(I) $750
+(J) $900",(B)
+mmlupro-523,business,"QUESTION833) Mr. Beame placed $400 in a bank which pays 3% interest compounded semiannually. How much interest did he get after 2 years?
+(A) $25.00
+(B) $27.00
+(C) $20.00
+(D) $18.00
+(E) $30.00
+(F) $23.00
+(G) $24.54
+(H) $26.50
+(I) $21.80
+(J) $22.50",(G)
+mmlupro-147,business,"QUESTION837) Martha Michael spends $360 on her monthly telephone bills. This amounts to 6 (1 / 4) % of her earnings for the year. Find her yearly earnings.
+(A) $4,500
+(B) $5,500
+(C) $5,800
+(D) $7,000
+(E) $5,760
+(F) $7,200
+(G) $5,400
+(H) $6,000
+(I) $6,500
+(J) $6,200",(E)
+mmlupro-598,business,"QUESTION842) Company A has found that if it offers a guarantee on its transistor radios, more will be sold than without the guarantee. In a year, the company expects to sell 100 radios if no guarantee is offered, but if the length of the guarantee is t years then the number sold will be Q = 100 + 5t. It is known that 10% of radios sold will fail each year. The cost of fixing a radio is $1 and a profit of $2.80 is made on every radio sold. What is the length of the guarantee period t that maximizes profit?
+(A) 2 years
+(B) 3 years
+(C) 6 years
+(D) 4 years
+(E) 8 years
+(F) 10 years
+(G) 9 years
+(H) 7 years
+(I) 1 year
+(J) 5 years",(D)
+mmlupro-111,business,"QUESTION844) Given the above statement, find what would happen to the free amount if the reserve for contingencies to were to increase by $10,000.Retained Earnings: Reserved for contingencies $25,000 Reserved for plant expansion $20,000 Total reserves $45,000 Free retained earnings $50,000 Total retained earnings $95,000
+(A) $40,000
+(B) $35,000
+(C) $70,000
+(D) $45,000
+(E) $50,000
+(F) $55,000
+(G) $20,000
+(H) $30,000
+(I) $60,000
+(J) $65,000",(A)
+mmlupro-503,business,"QUESTION852) A company sells its product at two different prices in two different locations. Which of the following types of research will be most effective in identifying the optimal price for the product if all other marketing factors are held constant?
+(A) Experimental
+(B) Predictive
+(C) Causal
+(D) Observational
+(E) Longitudinal
+(F) Correlational
+(G) Ethnographic
+(H) Descriptive
+(I) Cross-sectional
+(J) Exploratory",(C)
+mmlupro-844,business,"QUESTION857) Finkel Company accepted a 90 day after sight draft for $850 on May 10. It was discounted on July 1 at 5%. If the bank charges a (1/4)% collection fee, what are the proceeds?
+(A) $838.75
+(B) $851.25
+(C) $840.00
+(D) $846.51
+(E) $832.50
+(F) $845.25
+(G) $837.00
+(H) $850.00
+(I) $843.38
+(J) $855.00",(I)
+mmlupro-589,business,"QUESTION858) What is the capital of a firm that has total assets of $240,000, total liabilities of $100,000, and an income of $40,000 for one year?
+(A) $240,000
+(B) $40,000
+(C) $100,000
+(D) $300,000
+(E) $280,000
+(F) $140,000
+(G) $120,000
+(H) $180,000
+(I) $160,000
+(J) $200,000",(F)
+mmlupro-284,business,"QUESTION860) How much interest did Paul pay on his loan of $1,285 for 2(1 / 2) years, given that the rate of interest was 5(1 / 2) %?
+(A) $200.00
+(B) $176.69
+(C) $165.50
+(D) $150.75
+(E) $135.20
+(F) $225.95
+(G) $190.65
+(H) $158.40
+(I) $210.85
+(J) $183.00",(B)
+mmlupro-103,business,"QUESTION865) Find the break-even point for the cost of production C and the revenue R received for each of the following: (a) C = $10x + $600,R = $30x (b) C = $5x + $200,R = $8x (c) C = $0.2x + $50,R = $0.3x (d) C = $1800x + $3000,R = $2500x
+(A) 32 units, 72 units, 480 units, 4(4/7) units
+(B) 40 units, 70 units, 600 units, 5 units
+(C) 45 units, 80 units, 650 units, 6 units
+(D) 50 units, 62(1/2) units, 700 units, 7(1/7) units
+(E) 55 units, 85 units, 750 units, 6(3/7) units
+(F) 35 units, 75 units, 550 units, 5(2/7) units
+(G) 20 units, 60 units, 400 units, 3 units
+(H) 28 units, 68 units, 525 units, 4 units
+(I) 30 units, 66(2/3) units, 500 units, 4(2/7) units
+(J) 25 units, 64 units, 450 units, 3(3/7) units",(I)
+mmlupro-455,business,"QUESTION870) What is the net price of a bed that is list-priced at $300 and discounted first at 30%, and then at 20%?
+(A) $120
+(B) $144
+(C) $210
+(D) $190
+(E) $204
+(F) $150
+(G) $168
+(H) $132
+(I) $156
+(J) $180",(G)
+mmlupro-787,business,"QUESTION874) A building, damaged by fire to the extent of $78,000, carries insuranceas follows: Insurance Company Face Value of Policy A $15,000 B $10,000 C $12,500 D $37,500 How much would each of the companies pay on the loss?
+(A) Company A pays $7,500, Company B pays $5,000, Company C pays $6,250, Company D pays $18,750
+(B) Company A pays $11,700, Company B pays $7,800, Company C pays $9,750, Company D pays $48,750
+(C) Company A pays $10,000, Company B pays $10,000, Company C pays $12,500, Company D pays $45,500
+(D) Company A pays $12,000, Company B pays $8,000, Company C pays $10,000, Company D pays $48,000
+(E) Company A pays $15,000, Company B pays $10,000, Company C pays $12,500, Company D pays $37,500
+(F) Company A pays $9,750, Company B pays $6,500, Company C pays $8,125, Company D pays $53,625
+(G) Company A pays $20,000, Company B pays $15,000, Company C pays $12,500, Company D pays $30,500
+(H) Company A pays $19,500, Company B pays $13,000, Company C pays $16,250, Company D pays $29,250
+(I) Company A pays $15,000, Company B pays $10,000, Company C pays $25,000, Company D pays $28,000
+(J) Company A pays $18,000, Company B pays $12,000, Company C pays $15,000, Company D pays $33,000",(E)
+mmlupro-397,business,"QUESTION883) George sells vacuum cleaners for $75 each. He receives a 30% commission on each cleaner. Last week he sold 13 machines. What were his total earnings?
+(A) $325.50
+(B) $650
+(C) $585
+(D) $405
+(E) $975
+(F) $75
+(G) $487.50
+(H) $350
+(I) $225
+(J) $292.50",(J)
+mmlupro-293,business,"QUESTION890) The Dickenson Company has purchased a hand-operated machine of the following description; after a year, it can purchase an automatic machine of equal capacity and sell the first machine for $1,600. The following data is available: Hand-Operated Machine Automatic Machine Purchase price $4,400 $6,200 Expected Useful life 5 years 4 years Expected salvage value $0 $0 Annual operating costs $2,600 $800 The current interest rate is 8%. Which of the following options should the company chose? Option A - Keep the hand-operated machine 5 years. Option B - Keep the hand-operated machine 1 year, sell it, and purchase the automatic to use for 4 years. Round all calculations to the nearest dollar.
+(A) Neither options
+(B) Keep the hand-operated machine for 4 years, then switch to the automatic machine for 1 year
+(C) Purchase the automatic machine immediately without selling the hand-operated machine
+(D) Option B
+(E) Keep the hand-operated machine for 3 years, then switch to the automatic machine for 2 years
+(F) Keep the hand-operated machine for 2 years, then switch to the automatic machine for the remaining 3 years
+(G) Option A, but negotiate a higher salvage value for the hand-operated machine after 5 years
+(H) Option B, but seek a lower purchase price for the automatic machine
+(I) Option A
+(J) Both options",(D)
+mmlupro-140,business,"QUESTION893) Suppose a monopoly market has a demand function in which quantity demanded depends not only on market price (P) but also on the amount of advertising the firm does (A, measured in dollars). The specific form of this function is Q = (20 - P)(1 + 0.1A - 0.01A^2). The monopolistic firm's cost function is given by C = 10Q + 15 + A. Suppose there is no advertising (A = 0). What output will the profit-maximizing firm choose?
+(A) 20
+(B) 0
+(C) 12
+(D) 5
+(E) 8
+(F) 30
+(G) 15
+(H) 10
+(I) 18
+(J) 25",(D)
+mmlupro-370,business,"QUESTION896) Estimate the PEG ratio for a firm that has the following characteristics:
+Length of high growth = five years
+Growth rate in first five years = 25%
+Payout ratio in first five years = 20%
+Growth rate after five years = 8%
+Payout ratio after five years = 50%
+Beta = 1.0 
+Risk-free rate = T-bond rate = 6%
+Cost of equity = 6% + 1(5.5%) = 11.5%
+Risk premium = 5.5%
+What is the estimated PEG ratio for this firm?
+(A) 1.05
+(B) 0.75
+(C) 0.70
+(D) 1.30
+(E) 1.25
+(F) 1.40
+(G) 1.00
+(H) 1.15
+(I) 0.85
+(J) 0.95",(H)
+mmlupro-416,business,"QUESTION905) MaxFlaumhad a note for $2400. He discounted it 30 days before it was due. The bank paid him $2389, find the discount rate.
+(A) 3%
+(B) 6.5%
+(C) 7%
+(D) 4.75%
+(E) 4.5%
+(F) 5(1/2)%
+(G) 5.25%
+(H) 4%
+(I) 6%
+(J) 5%",(F)
+mmlupro-595,business,"QUESTION913) Using the table below , find the federal income tax for Jerry Kohen, who has an annual income of $8,975. He is married, has two dependent children, and will be filing a joint tax return with his wife. PARTIAL TAX TABLE STANDARD DEDUCTION, FOUR EXEMPTIONS If adjusted gross income is And you are Single, not head of household Married, filing joint return At least But less than $4950 $ 5000 $ 96 $ 95 5950 6000 255 241 6950 7000 438 398 7950 8000 628 565 8950 9000 822 739 9950 10,000 1001 901
+(A) $628
+(B) $255
+(C) $241
+(D) $739
+(E) $1001
+(F) $901
+(G) $565
+(H) $96
+(I) $822
+(J) $398",(D)
+mmlupro-350,business,"QUESTION914) Friedman Brothers accepted a 60-day sight draft on April 10, for $562.50. It was discounted on April 15 at 6%, find the proceeds.
+(A) $562.50
+(B) $557.34
+(C) $560.00
+(D) $555.34
+(E) $559.90
+(F) $550.00
+(G) $558.50
+(H) $553.25
+(I) $5.16
+(J) $565.75",(B)
+mmlupro-437,business,"QUESTION915) Marketing research:
+(A) Is the process of presenting a product to the market without any prior research.
+(B) Involves only understanding the structural characteristics of the industry of concern without any other factors.
+(C) Is work undertaken to understand how to make specific marketing strategy decisions.
+(D) Is only concerned with the social research ignoring market and opinion research.
+(E) Involves solely collecting data without any form of analysis.
+(F) Is the process of deciding the marketing strategy without considering any external data.
+(G) Is only concerned with the opinion research ignoring market and social research.",(C)
+mmlupro-280,business,"QUESTION917) Mr. Charles owns a brick building, worth $35,000, and stock, valued at $9,500. He wishes to insure each at 4/5 of their value. If the insurance rates are $.23 per $100 and $.21 per $100, respectively, what is the cost of his coverage?
+(A) $95 per year
+(B) $110 per year
+(C) $64 per year
+(D) $100 per year
+(E) $75 per year
+(F) $80 per year
+(G) $50 per year
+(H) $90 per year
+(I) $70 per year
+(J) $120 per year",(F)
+mmlupro-661,business,"QUESTION918) A salesman for the Filler Brush Company is compensated for his auto costs at a rate of 8\textcent a mile. His fixed costs are $500 and he has a variable cost of 5\textcent a mile. How many miles would he have to travel in order to break even (cover expenses), yet still earn no profit over fixed costs?
+(A) 30,000 miles
+(B) 18,000 miles
+(C) 14,000 miles
+(D) 15,000 miles
+(E) 12,500 miles
+(F) 16,667 miles
+(G) 20,000 miles
+(H) 25,000 miles
+(I) 17,500 miles
+(J) 22,000 miles",(F)
+mmlupro-420,business,"QUESTION920) Heavenly Flights charter club charges its members $200 annually. The club's director is considering reducing the annual fee by $2 for all members whenever applicants in excess of 60 members join . For example, if club membership stands at 60 and two new members are added, this will decrease everyone's fee by $4 and the new annual fee would be $196 per member. How many extra members maximize revenue?
+(A) 110
+(B) 60
+(C) 120
+(D) 50
+(E) 80
+(F) 100
+(G) 130
+(H) 40
+(I) 90
+(J) 70",(E)
+mmlupro-393,business,"QUESTION922) McguillPhoto estimates the receipts from selling x telescopic lenses will be R(x) = 140x[1 - {x / (10,000)}]. How many lenses must be sold to maximize the receipts?
+(A) 3500 lenses
+(B) 3000 lenses
+(C) 8000 lenses
+(D) 5500 lenses
+(E) 6000 lenses
+(F) 4500 lenses
+(G) 4000 lenses
+(H) 7500 lenses
+(I) 7000 lenses
+(J) 5000 lenses",(J)
+mmlupro-171,business,"QUESTION934) A loan is made on December 17 for a time period of 120 days. When is it due (not a leap year)?
+(A) April 15
+(B) April 13
+(C) April 18
+(D) May 15
+(E) April 16
+(F) April 12
+(G) April 17
+(H) May 1
+(I) March 17
+(J) April 14",(E)
+mmlupro-99,business,"QUESTION936) HarryHyppeis paid a straight wage of $2.89 (1/2) per hour. If he works 9 hours a day in a six-day week, how much will he be paid?
+(A) $168.21
+(B) $150.48
+(C) $156.33
+(D) $174.96
+(E) $192.78
+(F) $180.54
+(G) $165.00
+(H) $139.23
+(I) $198.72
+(J) $142.05",(C)
+mmlupro-733,business,"QUESTION939) J. Robertson and Co. sold furniture toHaversonStores in the amount of $13,560. A draft dated July 10 was sub-mitted in payment with terms of ""90 days after date,"" bearing interest at 6%. If the draft was discounted on August 30 at 6(1/2)% and the bank charged a collection fee of (1/10)%, find the proceeds.
+(A) $13,720.50
+(B) $13,763.40
+(C) $13,560
+(D) $13,580.80
+(E) $203.40
+(F) $13,615.55
+(G) $13,652.72
+(H) $13,750.60
+(I) $13,500.00
+(J) $13,840.30",(G)
+mmlupro-363,business,"QUESTION940) Services are characterized by five distinct characteristics. These are:
+(A) Intangibility, value, variability, inseparability, and relationship.
+(B) Intangibility, perishability, variability, separability, and a lack of ownership.
+(C) Intangibility, perishability, variability, inseparability, and a lack of ownership.
+(D) Intangibility, perishability, variability, inseparability, and sustainability.
+(E) Intangibility, perishability, value, inseparability, and a lack of ownership.
+(F) Intangibility, value, variability, inseparability, and transferability.
+(G) Intangibility, value, variability, inseparability, and profitability.
+(H) Intangibility, perishability, variability, inseparability, and tangibility.
+(I) Intangibility, value, variability, inseparability, and a lack of ownership.
+(J) Tangibility, perishability, variability, inseparability, and a lack of ownership.",(C)
+mmlupro-716,business,"QUESTION941) Find the cost in dollars of $200,000 worth of stock at retail if the markup is 30% of selling price.
+(A) $300,000
+(B) $280,000
+(C) $140,000
+(D) $240,000
+(E) $120,000
+(F) $160,000
+(G) $180,000
+(H) $200,000
+(I) $220,000
+(J) $260,000",(C)
+mmlupro-155,business,"QUESTION943) $ .01(1/4) a share for stocks under $5 a share par value $ .02(1/2) a share for stocks from $5-$10 a share par value $ .03(3/4) a share for stocks from $10-$20 a share par value $ .05 a share for stocks over $20 a share par value Mr. Carr sold 300 shares of stock having a par value of $50 per share. What was the New York State transfer tax?
+(A) $50
+(B) $20
+(C) $40
+(D) $15
+(E) $30
+(F) $10
+(G) $25
+(H) $35
+(I) $5
+(J) $12.50",(D)
+mmlupro-743,business,"QUESTION946) BennetBros. accepted a draft for $3000, dated March 15, and due in 2 months after sight on March 30. They had it discounted on April 15 at 6%. Find the proceeds.
+(A) $2900.00
+(B) $3050.00
+(C) $2950.00
+(D) $3022.50
+(E) $2977.50
+(F) $3000.00
+(G) $2965.00
+(H) $22.50
+(I) $2985.00
+(J) $2992.50",(E)
+mmlupro-767,business,"QUESTION949) Which of the following is not part of Schein's model of the formation of culture?
+(A) Group dynamics
+(B) Norms
+(C) Leadership style
+(D) Communication methods
+(E) Shared values
+(F) Pre-conceptions
+(G) Decision-making processes
+(H) Shared beliefs",(F)
+mmlupro-603,business,"QUESTION961) A machinist spent 23(1/2) hours working on a part. If he is paid at the rate of $3.90 per hour , what was the cost of his labor for the part.
+(A) $76.50
+(B) $89.25
+(C) $120.75
+(D) $91.65
+(E) $98.70
+(F) $105.30
+(G) $102.90
+(H) $85.50
+(I) $115.40
+(J) $93.45",(D)
+mmlupro-811,business,"QUESTION972) A programmer earns $6.50 an hour. His take-home pay amounts to 81% of his gross pay. Find a function for determining his take-home pay. How many hours must he work to take home $200?
+(A) 40 hours
+(B) 36 hours
+(C) 34 hours
+(D) 38 hours
+(E) 30 hours
+(F) 45 hours
+(G) 32 hours
+(H) 48 hours
+(I) 42 hours
+(J) 50 hours",(D)
+mmlupro-191,business,"QUESTION978) _______ theory can be described as a code of conduct to which all rational beings should adhere. This contrasts with ________ morality which is the code of conduct adopted by a particular group or society.
+(A) Normative, Ethical
+(B) Ethical, Descriptive
+(C) Normative, Instrumental
+(D) Normative, Descriptive
+(E) Descriptive, Ethical
+(F) Ethical, Normative
+(G) Instrumental, Normative
+(H) Descriptive, Normative
+(I) Normative, Prescriptive
+(J) Descriptive, Prescriptive",(D)
+mmlupro-720,business,"QUESTION992) A glass vase sells for $25.00. The net profit is 7%, and the operating expenses are 39%. Find the gross profit on the vase.
+(A) $15.25
+(B) $13.75
+(C) $10.25
+(D) $7.00
+(E) $11.50
+(F) $14.00
+(G) $8.50
+(H) $9.75
+(I) $16.50
+(J) $12.50",(E)
+mmlupro-576,business,"QUESTION995) An investor is looking to purchase a security for $100 with an initial margin of 50% (meaning the investor is using $50 of his money to purchase the security and borrowing the remaining $50 from a broker). In addition, the maintenance margin is 25%. At what price of the security will the investor receive a margin call?
+(A) 72.00
+(B) 55.00
+(C) 90.00
+(D) 60.00
+(E) 75.00
+(F) 70.00
+(G) 80.00
+(H) 66.67
+(I) 62.50
+(J) 85.00",(H)
+mmlupro-468,business,"QUESTION998) On October 25 RalphMuffetaccepted a draft for $620 that was dated October 10 and due 3 months after sight. It was discounted on November 16 at 4 (1/2)%. The bank charges (1/8)% collection fee. Find the proceeds of the draft.
+(A) $625.00
+(B) $608.90
+(C) $613.79
+(D) $600.25
+(E) $620.00
+(F) $615.50
+(G) $5.43
+(H) $618.47
+(I) $610.33
+(J) $0.78",(C)
+mmlupro-541,business,"QUESTION999) The markup in the radio department of the R.L. Electronics store is 30%. Its sales for this past month were $15,000. The markup in the tube department is 25% and its sales for the month were $40,000. Find the average markup on sales for the two departments.
+(A) 26.36%
+(B) 30%
+(C) 27.5%
+(D) 25%
+(E) 28%
+(F) 24%
+(G) 32%
+(H) 27%
+(I) 29.5%
+(J) 31%",(A)
+mmlupro-659,business,"QUESTION1001) Mr.Ozaku, age 20 recently took out a $5,000 ordinary life insurance policy. If he pays a semiannual premium until age 75, how much will hepayin premiums? If he dies, how much will his beneficiary receive?
+(A) $7,000 and $5,000
+(B) $6,750 and $5,250
+(C) $4,500 and $4,000
+(D) $5,500 and $5,000
+(E) $5,000 and $4,801.50
+(F) $4,500 and $5,500
+(G) $6,000 and $6,500
+(H) $5,500 and $4,500
+(I) $4,801.50 and $5,000
+(J) $5,250 and $5,750",(I)
+mmlupro-160,business,"QUESTION1002) The Last National Bank has just approved a loan at an interest rate of 6% for 90 days. If the interest charge on the loan is $36, how much is the principal of the loan?
+(A) $3000
+(B) $2600
+(C) $2200
+(D) $2800
+(E) $3200
+(F) $2000
+(G) $2100
+(H) $1800
+(I) $2500
+(J) $2400",(J)
+mmlupro-463,business,"QUESTION1014) TheMotorollaElectronics Company, in taking inventory, discovers that it has 30 widgets on hand. Company records reveal the following information: Quantity Cost Per Unit Inventory, Dec 2. 6 $2.30 Purchase, Jan 15. 352 $2.50 Purchase, Feb 4. 101 $2.20 Purchase, Feb 14. 645 $2.00 Find the value of the widgets in their inventory under the LIFO method.
+(A) $78.50
+(B) $68.00
+(C) $65.50
+(D) $75.00
+(E) $2.30
+(F) $62.40
+(G) $13.80
+(H) $60
+(I) $73.80
+(J) $70.20",(I)
+mmlupro-850,business,"QUESTION1019) A bookstore can obtain from a publisher 200 anthropology textbooks for $3 each. The store believes it can sell these books at $15 each, but will be able to sell 10 more for every 50 cent reduction in the price. What is the price that maximizes its profit per book?
+(A) $11
+(B) $7
+(C) $6
+(D) $9
+(E) $15
+(F) $12
+(G) $14
+(H) $13
+(I) $10
+(J) $8",(G)
+mmlupro-215,business,"QUESTION1023) Amalgamated Corp. offered one of its Vice Presidents an option to purchase 1000 shares of its common stock on June 21 at 95% of its average price for the day. If Amalgamated' s high for the day was 19(3/8) and its low was 18(3/4), at what price per share was the option awarded?
+(A) $18.109375 per share
+(B) $19.0625 per share
+(C) $19.25 per share
+(D) $17.875 per share
+(E) $19.375 per share
+(F) $17.65625 per share
+(G) $20.00 per share
+(H) $18.5625 per share
+(I) $18.9375 per share
+(J) $18.75 per share",(A)
+mmlupro-532,business,"QUESTION1034) What rate of interest would produce $12 on $1,200 in 90 days?
+(A) 2%
+(B) 1%
+(C) 5.5%
+(D) 3.5%
+(E) 2.5%
+(F) 5%
+(G) 6%
+(H) 7%
+(I) 3%
+(J) 4%",(J)
+mmlupro-290,business,"QUESTION1039) On October 17, Thomas Long purchased two $1,000 bonds, bearing 6% interest payable January 1 and July 1, at 98. Find his total cost, and the net proceeds to the seller. Assume a brokerage fee of $5 per bond.
+(A) $2,006 and $1,996
+(B) $1,990 and $1,970
+(C) $2,015 and $1,995
+(D) $2,006 and $1,986
+(E) $2,020 and $2,000
+(F) $2,010 and $1,980
+(G) $1,960 and $1,986
+(H) $2,000 and $1,970
+(I) $1,995 and $1,975
+(J) $1,980 and $1,960",(D)
+mmlupro-599,business,"QUESTION1040) A plot of land 100 feet by 40 feet is sold for $75 a front foot. Compute the gross selling price. The broker receives a 7(1/2)% commission. Find the net selling price.
+(A) $3,225.00
+(B) $75
+(C) $2,625.00
+(D) $7,500.00
+(E) $2,850.00
+(F) $2,775.00
+(G) $3,000
+(H) $2,925.00
+(I) $3,150.00
+(J) $225",(F)
+mmlupro-353,business,"QUESTION1043) Mr. Louis is presently considering buying a new boat to give rides to tourists. He has two alternatives: Boat A costs $10,000 and consumes $2,000 in fuel per year. Boat B costs $7,000 and consumes $2,500. Both boats have a zero salvage value at the end of 10 years. If Ur. Louis considers a rate of return of 6% acceptable, (a) which boat should he purchase? (b) how much will he charge each tourist if there are 3 tourists to a ride and Mr. Louis plans to have 125 rides each year?
+(A) Boat B, $9.50 per passenger
+(B) Boat A, $8.96 per passenger
+(C) Boat A, $9.50 per passenger
+(D) Boat A, $12 per passenger
+(E) Boat A, $7.50 per passenger
+(F) Boat B, $7.50 per passenger
+(G) Boat B, $8.96 per passenger
+(H) Boat B, $10 per passenger
+(I) Boat B, $12 per passenger
+(J) Boat A, $10 per passenger",(B)
+mmlupro-558,business,"QUESTION1050) Mr. Simmons has the choice of buying a 6(1/4), $1,000 bond at 98, or 10 shares of 6% preferred stock, par valued at $100 per share, at 101. Which investment gives the greater effective yield? By how much? Perform all calculations to the nearest (1/10)%.
+(A) The preferred stock
+(B) The bond
+(C) Both yield the same
+(D) The preferred stock, by 0.7%
+(E) The preferred stock, by 1.2%
+(F) The bond, by 0.5%
+(G) The bond, by 2.0%
+(H) Cannot be determined from the information given
+(I) The preferred stock, by 0.3%
+(J) The bond, by 1.5%",(B)
+mmlupro-487,business,"QUESTION1051) Loretta Gould has been offered a position as salesperson for the Houston Oil Company. Her manager estimates that her sales will amount to approximately $80,000 the first year. She may accept one of two pay schedules: (1) a salary of $8,000 plus commission of 1% of sales or (2) a salary of $5,800 plus a commission of 5% of sales over $30,000. Which pay schedule is better? By how much is it better?
+(A) Both schedules are the same
+(B) Schedule (1) is better by $300
+(C) Both schedules are better by different amounts depending on sales
+(D) Schedule (1) is better by $1,200
+(E) Schedule (2) is better by $1,200
+(F) Schedule (2) is better by $700
+(G) Schedule (1) is better by $700
+(H) Schedule (1) is better by $500
+(I) Schedule (2) is better by $500
+(J) Schedule (2) is better by $300",(H)
+mmlupro-406,business,"QUESTION1052) The workers of ""K. Industry"" are paid a bonus if they produce more than 180 micro circuits in a 40-hour workweek. The premium paid is 50% of the hours saved. They are paid $2.40 an hour. If worker 'A' completes 150 circuits in a week, and worker 'B' completes 198 circuits, how much more than worker 'A' must worker 'B' be paid?
+(A) $4.80
+(B) $12
+(C) $72
+(D) $48
+(E) $120
+(F) $96
+(G) $24
+(H) $2.40
+(I) $60
+(J) $100.80",(A)
+mmlupro-271,business,"QUESTION1069) Consider an arbitrage-free securities market model, in which the risk-free interest rate is constant. There are two nondividend-paying stocks whose price processes are:
+$S_1(t)=S_1(0)e^{0.1t+0.2Z(t)}$
+$S_2(t)=S_2(0)e^{0.125t+0.3Z(t)}$
+where $Z(t)$ is a standard Brownian motion ant $t\ge0$. What is the continuously compounded risk-free interest rate?
+(A) 0.08
+(B) 0.025
+(C) 0.02
+(D) 0.09
+(E) 0.01
+(F) 0.03
+(G) 0.06
+(H) 0.05
+(I) 0.07
+(J) 0.04",(C)
+mmlupro-501,business,"QUESTION1070) This is a form of targeted advertising, on websites, with advertisements selected and served by automated systems based on the content displayed to the user.
+(A) Social media marketing.
+(B) Display advertising.
+(C) Mobile advertising.
+(D) Search engine marketing.
+(E) Contextual advertising.
+(F) Email advertising.
+(G) Direct marketing.
+(H) Affiliate marketing.
+(I) Interactive marketing.
+(J) Internet advertising.",(E)
+mmlupro-518,business,"QUESTION1079) Mr. Griffin, age 22 and single, uses his car strictly for pleasure. His insurance coverage includes 25-and-50 bodily injury liability and $10,000 property damage insurance. If Mr. Griffin lives in 04 territory and has had no accidents, what is the cost of his coverage?
+(A) $167.45
+(B) $99.99
+(C) $183.30
+(D) $37
+(E) $210.75
+(F) $125.50
+(G) $58.60
+(H) $78
+(I) $41
+(J) $150.20",(C)
+mmlupro-504,business,"QUESTION1092) ________________reflect a purchaser's high level of involvement in the purchase decision. There is high perceived risk in these decisions so consumers spend a great deal of time, care, and energy searching, formulating, and making the final decision.
+(A) Services.
+(B) Perishable items.
+(C) Impulse purchases.
+(D) Non-durable goods.
+(E) Discounted items.
+(F) Fast-moving consumer goods.
+(G) Durable goods.
+(H) Generic products.
+(I) Convenience products.",(G)
+mmlupro-112,business,"QUESTION1099) How much will it cost to cover a floor 13'6"" × 18'8"" with asphalt tile if the price is 9 (3/4) \textcent per 9"" tile?
+(A) $42.50
+(B) $49.99
+(C) $46.25
+(D) $40.75
+(E) $47.50
+(F) $48.95
+(G) $43.88
+(H) $51.20
+(I) $45.00
+(J) $44.00",(G)
+mmlupro-157,business,"QUESTION1103) A furniture manufacturer wants to find out how many end tables he produced during a certain week. He knows that 8 employees produced 16 end tables each, 21 employees produced 23 each, 7 produced 27 each, and 4 produced 29 each, Find the total number of end 'tables produced during that week.
+(A) 916 end tables
+(B) 1000 end tables
+(C) 892 end tables
+(D) 1100 end tables
+(E) 1035 end tables
+(F) 975 end tables
+(G) 827 end tables
+(H) 765 end tables
+(I) 945 end tables
+(J) 850 end tables",(A)
+mmlupro-596,business,"QUESTION1116) A manufacturer is currently selling 2000 units each month of a product at $2 per unit. The manufacturer estimates that for every 1-cent increase there will be a drop in sales by 10 units. If the fixed costs are $500 and the material and labor costs total 40 cents a unit, at what price will the manufacturer maximize the profit?
+(A) $2.50
+(B) $1.90
+(C) $2.70
+(D) $2.60
+(E) $1.80
+(F) $2.20
+(G) $2.00
+(H) $2.40
+(I) $2.10
+(J) $2.30",(F)
+mmlupro-253,business,"QUESTION1123) A business started last year with an inventory of 90,000 items which cost $60,000 and had a selling price of $80,000, At the end of the year, the inventory consisted of 70,000 items which cost $90,000 and had a selling price of $120,000. Records indicate that, during the year, 360,000 items were sold which cost $300,000, with net sales of $380,000. What are thestockturnrates at cost, selling price, and number of units?
+(A) StockturnRate (at Cost) = 2.5, StockturnRate (at selling price) = 5.0, StockturnRate (in units) = 2.0
+(B) StockturnRate (at Cost) = 4.5, StockturnRate (at selling price) = 3.2, StockturnRate (in units) = 5.0
+(C) StockturnRate (at Cost) = 3.0, StockturnRate (at selling price) = 4.8, StockturnRate (in units) = 3.5
+(D) StockturnRate (at Cost) = 5.5, StockturnRate (at selling price) = 2.0, StockturnRate (in units) = 8.0
+(E) StockturnRate (at Cost) = 3.5, StockturnRate (at selling price) = 6.0, StockturnRate (in units) = 3.0
+(F) StockturnRate (at Cost) = 6.0, StockturnRate (at selling price) = 1.8, StockturnRate (in units) = 6.5
+(G) StockturnRate (at Cost) = 5.0, StockturnRate (at selling price) = 2.8, StockturnRate (in units) = 5.5
+(H) StockturnRate (at Cost) = 7.0, StockturnRate (at selling price) = 2.3, StockturnRate (in units) = 7.5
+(I) StockturnRate (at Cost) = 6.5, StockturnRate (at selling price) = 1.5, StockturnRate (in units) = 6.0
+(J) StockturnRate (at Cost) = 4.0, StockturnRate (at selling price) = 3.8, StockturnRate (in units) = 4.5",(J)
+mmlupro-275,business,"QUESTION1127) Bill deposits $1,000 for 4 years at 5% interest, compounded annually. What is its accumulated value?
+(A) $1,000
+(B) $1,102.50
+(C) $1,215.51
+(D) $1,200
+(E) $1,215.50
+(F) $1,220
+(G) $1,104.08
+(H) $1,250
+(I) $1,331.00
+(J) $1,300",(C)
+mmlupro-332,business,"QUESTION1128) Ms. Finer owns two houses in a town where the tax rate is $43.72 per $1000. Their market values are $17,000 and $25,000, respectively. If the houses are assessed at the rate of 75%, how much real estate tax does Ms. Finer pay?
+(A) $1,725.00
+(B) $1,587.50
+(C) $1,250.00
+(D) $1,500.00
+(E) $1,422.18
+(F) $1,450.18
+(G) $1,327.18
+(H) $1,377.18
+(I) $1,200.00
+(J) $1,600.00",(H)
+mmlupro-669,business,"QUESTION1129) The Judith Franklyn Corporation offered on-the-job training to 1,240 employees. Their expenses for the training were as follows: part-time instruction $114,770 janitorial services $6,080 books $12,370 supplies $4,160 miscellaneous $6,150 Find the cost of the on-the-job training per employee.
+(A) $143,530
+(B) $87.50
+(C) $150.00
+(D) $75.80
+(E) $135.40
+(F) $100.00
+(G) $180.25
+(H) $92.60
+(I) $115.75
+(J) $1,240",(I)
+mmlupro-268,business,"QUESTION1139) What is not an advantage of a hierarchical structure?
+(A) Clear responsibilities and roles
+(B) Discipline and stability
+(C) Quick response to change
+(D) Clear chain of command
+(E) Promotion opportunities
+(F) High flexibility
+(G) Easy to manage
+(H) Small span of control
+(I) Enhanced communication
+(J) Improved employee motivation",(C)
+mmlupro-202,business,"QUESTION1144) According to Belbin (1981) an extroverted and enthusiastic person fits with what role?
+(A) Problem Solver
+(B) Resource investigator
+(C) Specialist
+(D) Monitor Evaluator
+(E) Completer Finisher
+(F) Innovator
+(G) Implementer",(B)
+mmlupro-239,business,"QUESTION1166) John's-Rent-A-Truck purchased a van for $4,500. The truck isexpected to last 100,000 miles, and then have a trade-in valueof $500. What is the cost of deprecia-tion per mile?
+(A) $0.045 per mile
+(B) $0.025 per mile
+(C) $0.08 per mile
+(D) $0.01 per mile
+(E) $0.07 per mile
+(F) $0.06 per mile
+(G) $0.05 per mile
+(H) $0.03 per mile
+(I) $0.02 per mile
+(J) $.04 per mile",(J)
+mmlupro-249,business,"QUESTION1167) Given that the cost of mimeographing x number of copies is C(x) = 0.005x + [(4500) / x], what is the number of copies that will minimize the cost?
+(A) 2000 copies
+(B) 500 copies
+(C) 1200 copies
+(D) 300 copies
+(E) 700 copies
+(F) 600 copies
+(G) 1500 copies
+(H) 949 copies
+(I) 800 copies
+(J) 1000 copies",(H)
+mmlupro-153,business,"QUESTION1172) Paul Reilly deposited a $5,000 check in his savings and loan association account, which yields 4% interest. It remained there 3 years. Paul can have his interest compounded semiannually or quarterly. Which way will be more profitable to him?
+(A) Compounded every two years
+(B) Compounded semiannually
+(C) Compounded yearly
+(D) Compounded biannually
+(E) Compounded weekly
+(F) Compounded daily
+(G) Compounded annually
+(H) Compounded monthly
+(I) Compounded quarterly
+(J) Compounded hourly",(I)
+mmlupro-813,business,"QUESTION1185) A television set with a cash price of $525 is to be paid for on the installment plan with a $75 down payment and twelve monthly payments of $42.75. Calculate the carrying charge for the television set.
+(A) $162
+(B) $342
+(C) $108
+(D) $513
+(E) $297
+(F) $255
+(G) $63
+(H) $588
+(I) $525
+(J) $189",(G)
+mmlupro-729,business,"QUESTION1187) James Milford spent $348.88 for tea this year. The tea sells for $.98 a kilogram (kilo), how many kilos did Milford purchase?
+(A) 370 kilos
+(B) 380 kilos
+(C) 345 kilos
+(D) 375 kilos
+(E) 400 kilos
+(F) 340 kilos
+(G) 325 kilos
+(H) 356 kilos
+(I) 365 kilos
+(J) 350 kilos",(H)
+mmlupro-364,business,"QUESTION1191) What is a normative perspective?
+(A) The way things were.
+(B) The way things might have been.
+(C) The way things are going to be.
+(D) The way things are perceived to be.
+(E) The way things are.
+(F) The way things could have been.
+(G) The way things should be.
+(H) The way things were thought to be.
+(I) The way things appear to be.
+(J) The way things could be.",(G)
+mmlupro-717,business,"QUESTION1194) Suppose Q is a measure of output, K is a measure of capital stock in use, and L is a measure of the size of the employed labor force. Q =AK^\betaL^\gamma is a much used form of production function. When \beta + \gamma = 1, it is known as a Cobb-Douglas production function. This function has many convenient properties: Marginal products of both labor and capital are positive if \beta and \gamma are. If \beta + \gamma = 1, the function has constant returns to scale. That is, if both inputs are increased in like proportion, output will increase in that same proportion. A doubling of both inputs, for example, will result in doubled output. Discuss how the concept of linear regression might be applied to estimate \beta and \gamma .
+(A) Polynomial regression
+(B) Linear progression
+(C) Quantile regression
+(D) Ridge regression
+(E) Logistic regression
+(F) Exponential regression
+(G) Lasso regression
+(H) Multiple regression
+(I) Single regression
+(J) Non-linear regression",(H)
+mmlupro-817,business,"QUESTION1203) Mary Redmond purchased a $28,500 home with 20% down and the balance to be paid by monthly payments over 10 years. In addition, a financing charge of 7% per year of the unpaid balance is to be added to each monthly payment. Calculate the total payment due for the first month.
+(A) $305
+(B) $190
+(C) $171
+(D) $285.50
+(E) $399
+(F) $323
+(G) $5700
+(H) $133
+(I) $228
+(J) $256",(F)
+mmlupro-152,business,"QUESTION1205) An invoice dated March 2 in the amount of $416.50, less 15% and 2(1/2) % with terms of 2% 10-EOM, was paid on April 10. What was the amount remitted in payment?
+(A) $416.50
+(B) $365.87
+(C) $328.99
+(D) $382.15
+(E) $338.27
+(F) $400.53
+(G) $345.17
+(H) $348.45
+(I) $354.02
+(J) $310.61",(E)
+mmlupro-276,business,"QUESTION1206) Mr. Smith wishes to find out how much interest he will receive on $300 if the rate is 3% compounded annually for three years.
+(A) $24.93
+(B) $30.82
+(C) $27.82
+(D) $22.45
+(E) $28.90
+(F) $35.00
+(G) $32.41
+(H) $9.27
+(I) $25.82
+(J) $20.82",(C)
+mmlupro-300,business,"QUESTION1211) Describe a procedure that can be used to determine inventory turnover rate.
+(A) Inventory turnover rate is calculated by dividing total sales by ending inventory.
+(B) Inventory turnover rate is calculated by dividing total sales by average inventory.
+(C) Inventory turnover rate is calculated by subtracting the cost of goods sold from the average inventory.
+(D) Inventory turnover rate is determined by adding the cost of goods sold to the ending inventory.
+(E) Inventory turnover rate is found by dividing average inventory by the cost of goods sold.
+(F) Inventory turnover rate is calculated by dividing the beginning inventory by the cost of goods sold.
+(G) Inventory turnover rate is calculated by dividing the sum of the beginning and ending inventory by the cost of goods sold.
+(H) The inventory turnover rate can be calculated by dividing the cost of goods sold by the average inventory.
+(I) Inventory turnover rate is calculated by multiplying the cost of goods sold by the average inventory.
+(J) The inventory turnover rate is found by subtracting the average inventory from the total sales.",(H)
+mmlupro-282,business,"QUESTION1212) Ms. Edwards' disposable income (that is, her income after taxes have been paid) has risen from $19,000 to $20,000. Her expenditures have risen from $15,200 to $15,950. 1) What is her marginal propensity to consume? 2) What is her marginal propensity to save?
+(A) Marginal propensity to consume is .70, marginal propensity to save is .30
+(B) Marginal propensity to consume is .80, marginal propensity to save is .20
+(C) Marginal propensity to consume is .95, marginal propensity to save is .05
+(D) Marginal propensity to consume is .85, marginal propensity to save is .15
+(E) Marginal propensity to consume is .75, marginal propensity to save is .25
+(F) Marginal propensity to consume is .50, marginal propensity to save is .50
+(G) Marginal propensity to consume is .55, marginal propensity to save is .45
+(H) Marginal propensity to consume is .60, marginal propensity to save is .40
+(I) Marginal propensity to consume is .65, marginal propensity to save is .35
+(J) Marginal propensity to consume is 1.00, marginal propensity to save is 0.00",(E)
+mmlupro-507,business,"QUESTION1216) assume you are Indonesian. In 2010, the rupiah exchange rate was around IDR15,000/USD, and the consumer price index in Indonesia and the United States was at 100. In 2019, the exchange rate changed to IDR14,000/USD. Simultaneously, Indonesia’s inflation rose 5% due to the consumer price index rising to 105. Meanwhile, the United States’ inflation rate rose 10% due to the consumer price index rising to 110. Whats the real exchange rate?
+(A) 14000.00
+(B) 15500.00
+(C) 15000.00
+(D) 16000.00
+(E) 13500.00
+(F) 14666.67
+(G) 13888.89
+(H) 14800.00
+(I) 15200.00
+(J) 13333.33",(F)
+mmlupro-146,business,"QUESTION1223) ABC Corporation shows total assets of $75,000 and total liabilitiesof $52,000. If the Corporation has only 500 shares ofstock outstanding, what is the book value per share?
+(A) $65 per share
+(B) $50 per share
+(C) $30 per share
+(D) $35 per share
+(E) $40 per share
+(F) $60 per share
+(G) $25 per share
+(H) $46 per share
+(I) $42 per share
+(J) $55 per share",(H)
+mmlupro-126,business,"QUESTION1224) In a business to business context, conflicts of interest can arise in two main ways: conflict of _______ and _______ interests, which might arise, for example, when a firm is hired as a supplier of professional services by another firm or conflict of _________ and ________ interests, such as where an individual's interests may conflict with that of their employer.
+(A) Individual, Professional, Organizational, Personal
+(B) Individual, Organizational, Personal, Professional
+(C) Professional, Personal, Organizational, Individual
+(D) Professional, Organizational, Personal, Organizational
+(E) Organizational, Professional, Personal, Individual
+(F) Individual, Organizational, Organizational, Professional
+(G) Organizational, Personal, Individual, Professional
+(H) Professional, Individual, Personal, Organizational
+(I) Personal, Professional, Organizational, Individual
+(J) Personal, Organizational, Professional, Individual",(D)
+mmlupro-435,business,"QUESTION1229) The ____________ delivers to us a wide array of offerings, either directly or indirectly, through business markets, to serve our wants and needs.
+(A) Planning excellence.
+(B) Market segmentation.
+(C) Marketing mix.
+(D) Pricing strategy.
+(E) A value line.
+(F) Distribution channel.
+(G) Branding strategy.
+(H) A quality rift.
+(I) Aggregate marketing system.
+(J) Product development.",(I)
+mmlupro-299,business,"QUESTION1232) Mrs. Bracken is a widow who maintains a home for herself, her dependent father, and her two children. (a) What filing status should she claim? (b) How many exemptions is she allowed?
+(A) Single, four exemptions
+(B) Qualifying widow(er), three exemptions
+(C) Qualifying widow(er), six exemptions
+(D) Married filing jointly, three exemptions
+(E) Qualifying widow(er), five exemptions
+(F) Married filing jointly, four exemptions
+(G) Married filing separately, two exemptions
+(H) Single, three exemptions
+(I) Head of household, three exemptions
+(J) Head of household, four exemptions",(J)
+mmlupro-795,business,"QUESTION1233) On April 17, Mr. Hicky received a three-month note for $800 bearing interest at 4%. On May 17, his bank dis-counted the note at a 6% interest rate. Find his proceeds.
+(A) $790.92
+(B) $798
+(C) $810
+(D) $799.92
+(E) $785.92
+(F) $795
+(G) $804.08
+(H) $792.50
+(I) $808
+(J) $800",(D)
+mmlupro-189,business,"QUESTION1241) What is the net price of a calculator list-priced at $100.00 and discounted at 40% and 25%?
+(A) $65
+(B) $70
+(C) $45
+(D) $55
+(E) $60
+(F) $50
+(G) $35
+(H) $40
+(I) $75
+(J) $30",(C)
+mmlupro-346,business,"QUESTION1243) While she was on a recent business trip, May C. Carlisle spent the following amounts: hotel, $63; meals, 42.90; laundry, $3.75; tips, $9.50; taxis, $7.85; telephone, $11.30; customer entertainment, $36.60; and supplies, $4.30. If Ms. Carlisle started out with $300 and paid cash while she was away, how much did she have left?
+(A) $120.80
+(B) $150.45
+(C) $300.00
+(D) $178.55
+(E) $179.20
+(F) $134.90
+(G) $98.10
+(H) $63.00
+(I) $121.70
+(J) $111.25",(A)
+mmlupro-240,business,"QUESTION1244) Daniel receives at 6.5% commission on all sales. If he received a $275.08 commission, what were his sales?
+(A) $3200
+(B) $4750
+(C) $2600
+(D) $5000
+(E) $4243
+(F) $4230
+(G) $4000
+(H) $4500
+(I) $3500
+(J) $3000",(E)
+mmlupro-356,business,"QUESTION1250) J. S.Bacq& Co. runs a ""penny arcade"" with the following fixed costs: Wages and electricity: $500 per week Upkeep and miscellaneous: $100 per week. As a sales incentive, the Arcade distributes a surprise gift to each customer. Each gift costs the Arcade $2.00. The sole charge in the Arcade is $6.00 for admission. Management wants to make $1,000 profit each week. How many people must visit the Arcade weekly to realize this much profit?
+(A) Nine hundred customers
+(B) Eight hundred customers
+(C) Five hundred customers
+(D) Two hundred and fifty customers
+(E) Seven hundred customers
+(F) Six hundred customers
+(G) One thousand customers
+(H) Three hundred customers
+(I) One hundred and fifty customers
+(J) Four hundred customers",(J)
+mmlupro-408,business,"QUESTION1251) Mr. Johnson is a retired 62-year old with an ""average yearly earnings"" of $5400. His wife is also 62. If Mr. Johnson died, what lump-sum payment would Mrs. Johnson receive? What would her monthly benefit be?
+(A) $500 and $206.80
+(B) $206.80 and $255
+(C) $255 and $250.00
+(D) $0 and $250.00
+(E) $255 and $206.80
+(F) $300 and $150.00
+(G) $601.50 and $200.50
+(H) $206.80 and $300.00
+(I) $255 and $200.50
+(J) $255 and $150.00",(E)
+mmlupro-410,business,"QUESTION1253) A new sofa, valued at $547.50 was purchased on the installment plan with a 20% down payment, and the remainder to be paid off in 36 months. If 20% of the unpaid balance was added on as a service charge, what was the amount of each of the monthly payments?
+(A) $21.60
+(B) $16.60
+(C) $18.60
+(D) $14.60
+(E) $13.60
+(F) $19.60
+(G) $15.60
+(H) $20.60
+(I) $22.60
+(J) $17.60",(D)
+mmlupro-498,business,"QUESTION1259) AIDA stands for awareness, ________, desire and _________.
+(A) Intensity; appeal.
+(B) Interest; achievement.
+(C) Interest; appeal.
+(D) Involvement; appeal.
+(E) Involvement; action.
+(F) Intensity; action.
+(G) Importance; action.
+(H) Inclusion; action.
+(I) Involvement; adjustment.
+(J) Interest; action.",(J)
+mmlupro-80,business,"QUESTION1260) A marketing research firm contracts with clients to conduct a complete marketing research project from data collection, analysis, and reporting. It is a__________ firm.
+(A) Data collection firm.
+(B) Freelance agency.
+(C) Data analysis firm.
+(D) Survey firm.
+(E) Full-service agency.
+(F) Tabulation agency.
+(G) Marketing agency.
+(H) Research firm.
+(I) Consultant.
+(J) Field agency.",(E)
+mmlupro-858,business,"QUESTION1261) A shirt inFabersClothing Store originally sold for $6.75. During a storewide sale it was reduced to $4.50. After the sale the price was changed to $5.50. Find the gross and net markdown in dollars, and the net markdown as a percent of the current price.
+(A) Gross Markdown: $1.25, Net Markdown: $1.00, Net Markdown Percentage: 18.2%
+(B) Gross Markdown: $2.25, Net Markdown: $1.00, Net Markdown Percentage: 22.7%
+(C) Gross Markdown: $2.25, Net Markdown: $1.25, Net Markdown Percentage: 27.2%
+(D) Gross Markdown: $2.25, Net Markdown: $1.25, Net Markdown Percentage: 22.7%
+(E) Gross Markdown: $2.25, Net Markdown: $0.75, Net Markdown Percentage: 13.6%
+(F) Gross Markdown: $1.75, Net Markdown: $1.25, Net Markdown Percentage: 22.7%
+(G) Gross Markdown: $2.00, Net Markdown: $1.75, Net Markdown Percentage: 31.8%
+(H) Gross Markdown: $1.50, Net Markdown: $1.25, Net Markdown Percentage: 18.2%
+(I) Gross Markdown: $1.25, Net Markdown: $2.25, Net Markdown Percentage: 22.7%
+(J) Gross Markdown: $2.25, Net Markdown: $1.50, Net Markdown Percentage: 27.3%",(D)
+mmlupro-573,business,"QUESTION1269) These are events when groups of sellers meet collectively with the key purpose of attracting buyers:
+(A) Direct mail campaigns.
+(B) Teleconferencing.
+(C) Sales promotions.
+(D) Public relations activities.
+(E) Press conference.
+(F) Mass media advertising.
+(G) Product launches.
+(H) Market research.
+(I) Exhibitions.
+(J) Social media campaigns.",(I)
+mmlupro-401,business,"QUESTION1275) How many days would be included in a loan from September 2 until December 3?
+(A) 94 days
+(B) 96 days
+(C) 95 days
+(D) 88 days
+(E) 87 days
+(F) 89 days
+(G) 90 days
+(H) 91 days
+(I) 92 total number of days
+(J) 93 days",(I)
+mmlupro-762,business,"QUESTION1278) Which of the following is not an issue that marketers need to consider when using digital resources for marketing activities?
+(A) Permissions.
+(B) Social Media popularity.
+(C) Website aesthetics.
+(D) Digital literacy.
+(E) Ownership.
+(F) Disclosure.
+(G) Jurisdiction.
+(H) Internet connectivity.
+(I) Weather conditions.
+(J) Popularity of the product.",(F)
+mmlupro-188,business,"QUESTION1279) The Motor-Cade Auto Supply Company is taking inventory for the quarter ending June 30. It discovers that it has150 cans of Q-56 motor oil on hand. Records reveal the following information: Quantity Cost per Can Inventory, April 1 130 $.36 Purchase, April 15 100 $.365 Purchase, May 23 180 $.40 Purchase, June 29 120 $.425 Find the value of this item in their inventory, using the average cost method.
+(A) $63.35
+(B) $64.35
+(C) $59.35
+(D) $60.35
+(E) $55.35
+(F) $56.35
+(G) $57.35
+(H) $61.35
+(I) $58.35
+(J) $62.35",(I)
+mmlupro-446,business,"QUESTION1284) For the 3 payments of $1000 each end-of-year, with 7% rate of return, what is the present value if the first payment is made at the end of fifth year?
+(A) 1800.0000
+(B) 2500.0000
+(C) 2200.5678
+(D) 2300.4567
+(E) 2600.8910
+(F) 2100.9876
+(G) 2002.0781
+(H) 2700.1234
+(I) 1600.3210
+(J) 1900.6543",(G)
+mmlupro-618,business,"QUESTION1289) ______ is an employee's preferred ratio between work-related and non-work-related activities which, due to intensification of work and technological shifts, has become a hotly contested issue in recent years.
+(A) Work-leisure ratio
+(B) Employee engagement
+(C) Work-health balance
+(D) Work-stress balance
+(E) Workload management
+(F) Work-life balance
+(G) Presenteeism
+(H) Job satisfaction
+(I) Work-play balance
+(J) Absenteeism",(F)
+mmlupro-500,business,"QUESTION1292) Our perception of risk is greater if we are continually reminded of it than if we consider it only at the point of purchase. This is referred to as:
+(A) Anchoring effect.
+(B) Price bonding.
+(C) Purchase context.
+(D) Availability heuristic.
+(E) Loss aversion.
+(F) Pricing illusion.
+(G) Risk premium.
+(H) Mark-up price.
+(I) Odd number pricing.
+(J) Cost fallacy.",(C)
+mmlupro-337,business,"QUESTION1295) Jackson and Co. are buying electric blankets for $18.75 each. They wish to have a markup of 40% on the cost. Find their selling price.
+(A) $30.00
+(B) $25.00
+(C) $31.50
+(D) $20.62
+(E) $27.75
+(F) $22.50
+(G) $26.25
+(H) $24.50
+(I) $32.25
+(J) $28.00",(G)
+mmlupro-150,business,"QUESTION1297) What percent is 131 of 42?
+(A) 125%
+(B) 294.4%
+(C) 200%
+(D) 262.8%
+(E) 175.7%
+(F) 147.6%
+(G) 210.45%
+(H) 312.5%
+(I) 350%
+(J) 311.9%",(J)
+mmlupro-81,business,"QUESTION1298) The six dimensions usually considered to constitute the external marketing environment include all of the following except:
+(A) Political considerations.
+(B) Weather conditions
+(C) Personal preferences of the marketing team
+(D) Economics issues.
+(E) Technology trends
+(F) Socio-cultural aspects.
+(G) Global factors.
+(H) Competitive landscape
+(I) Industry regulations
+(J) Environmental concerns",(G)
+mmlupro-316,business,"QUESTION1299) Which writer was concerned with the reaction of workers to key characteristics of bureaucracies?
+(A) Marx
+(B) Lewin
+(C) Mayo
+(D) Maslow
+(E) Freud
+(F) Weber
+(G) Durkheim
+(H) Gouldner
+(I) Merton
+(J) Taylor",(H)
+mmlupro-196,business,"QUESTION1307) These objectives are often the most suitable when firms operate in a market dominated by a major competitor and where their financial resources are limited.
+(A) Hold objectives.
+(B) Expansion objectives.
+(C) Market objectives.
+(D) Competitive objectives.
+(E) Niche objectives
+(F) Harvest objectives.
+(G) Divest objectives.
+(H) Growth objectives.",(E)
+mmlupro-77,business,"QUESTION1311) Which type of research methods are designed to elicit responses to predetermined, standardized questions from many respondents?
+(A) Non-probability.
+(B) Cross-sectional.
+(C) Qualitative.
+(D) Ethnographic.
+(E) Longitudinal.
+(F) Experimental.
+(G) Probability.
+(H) Observational.
+(I) Case Study.
+(J) Quantitative.",(J)
+mmlupro-508,business,"QUESTION1313) Company A is currently trading at $150 per share, and earnings per share are calculated as $10. What is the P/E ratio?
+(A) 15.0
+(B) 17.0
+(C) 5.0
+(D) 20.0
+(E) 18.0
+(F) 22.5
+(G) 30.0
+(H) 12.5
+(I) 25.0
+(J) 10.0",(A)
+mmlupro-187,business,"QUESTION1317) Assume that some function, K = F (i) is the cost of the production and marketing of a product, and the total cost (K) is solelydependantupon the number of items produced, whereistands for the number of items produced. Then, the average rate of change in cost = {change in total cost / change in number of items) ; (\DeltaK/\Deltai) = [{F(i_2) - F(i_1)} / {i_2 - i_1}]. Suppose the production and marketing cost of a pair of compasses is K = F (i) = 3\surdi . When O \leqi\leq 250. What then, is the average rate of change in cost, (a) fromi= 25 toi= 100 ? (b) fromi= 25 toi= 225 ?
+(A) $.15 per unit from 25 to 100 items, $.20 per unit from 25 to 225 items
+(B) $.10 per unit from 25 to 100 items, $.30 per unit from 25 to 225 items
+(C) $.40 per unit from 25 to 100 items, $.10 per unit from 25 to 225 items
+(D) $.25 per unit from 25 to 100 items, $.20 per unit from 25 to 225 items
+(E) $.30 per unit from 25 to 100 items, $.05 per unit from 25 to 225 items
+(F) $.22 per unit from 25 to 100 items, $.18 per unit from 25 to 225 items
+(G) $.35 per unit from 25 to 100 items, $.25 per unit from 25 to 225 items
+(H) $.18 per unit from 25 to 100 items, $.12 per unit from 25 to 225 items
+(I) $.20 per unit from 25 to 100 items, $.15 per unit from 25 to 225 items
+(J) $.25 per unit from 25 to 100 items, $.10 per unit from 25 to 225 items",(I)
+mmlupro-620,business,"QUESTION1318) There are a number of means by which can influence _______. These include _________to decision maker, varying from very direct modes to indirect modes, _________, being either public or private and ________ of communication.
+(A) Employees, Breadth of transmission, Content, Avenue of approach
+(B) Consumers, Avenue of approach, Breadth of transmission, Content
+(C) Government, Breath of transmission, Avenue of approach, Content
+(D) Government, Height of transmission, Content, Avenue of approach
+(E) Consumers, Avenue of approach, Height of transmission, Content
+(F) Employees, Avenue of approach, Height of transmission, Content
+(G) Employees, Content, Avenue of approach, Breadth of transmission
+(H) Government, Avenue of approach, Breadth of transmission, Content
+(I) Government, Content, Breadth of transmission, Avenue of approach
+(J) Consumers, Content, Height of transmission, Avenue of approach",(H)
+mmlupro-619,business,"QUESTION1319) _______ working practices refer to working patterns which involve temporal, spatial and task related fluidity.
+(A) Agile
+(B) Transformative
+(C) Progressive
+(D) Adaptable
+(E) Innovative
+(F) Contemporary
+(G) Modern
+(H) Fluid
+(I) Flexible
+(J) Dynamic",(I)
+mmlupro-686,business,"QUESTION1320) This is part of the communication process and refers to the responses offered by receivers:
+(A) Encoding.
+(B) Source.
+(C) Feedback.
+(D) Transfer.
+(E) Context.
+(F) Receiver.
+(G) Transmission.
+(H) Channel.
+(I) Noise.
+(J) Decoding.",(C)
+mmlupro-543,business,"QUESTION1321) Mrs. Valdez pays a property tax of 2.432 percent on her home. In addition, a collection fee of 1% of the tax is charged. If the total charge on her home was $70.62, what is its assessed valuation?
+(A) $3,000
+(B) $3,150
+(C) $3,250
+(D) $3,500
+(E) $2,875
+(F) $2,500
+(G) $2,750
+(H) $2,600
+(I) $2,950
+(J) $3,100",(E)
+mmlupro-723,business,"QUESTION1325) Grey's Truck Rental Service currently charges $180 per week for the use of one of their moving trucks. Presently, Ms. Grey is renting out an average of 200 trucks per week. She estimates there will be a drop in demand of 1 truck per week if she raises the rental price by $1 a truck. What is the price that will maximize revenues?
+(A) $210
+(B) $180
+(C) $200
+(D) $220
+(E) $205
+(F) $230
+(G) $215
+(H) $190
+(I) $195
+(J) $175",(H)
+mmlupro-452,business,"QUESTION1327) (a) Convert 678 cm to feet. (b) Convert 316 liters to dry pints. (c) Convert 50 kg to pounds.
+(A) 21 ft, 625 pints, 105 pounds
+(B) 22 ft, 575.12 pints, 110 pounds
+(C) 19 ft, 650 pints, 140 pounds
+(D) 22 ft, 668 pints, 150 pounds
+(E) 24 ft, 600 pints, 120 pounds
+(F) 23 ft, 560 pints, 125 pounds
+(G) 20 ft, 613 pints, 111 pounds
+(H) 25 ft, 580 pints, 115 pounds
+(I) 20 ft, 550 pints, 100 pounds
+(J) 18 ft, 590 pints, 130 pounds",(B)
+mmlupro-412,business,"QUESTION1337) What is the effective yield of a 6 (3/4)% bond ($1,000 face value), purchased at 88(3/4) ? Give answer to nearest (1 / 10)%.
+(A) 7.6%
+(B) 7.2%
+(C) 8.2%
+(D) 7.8%
+(E) 6.2%
+(F) 8.8%
+(G) 8.6%
+(H) 9.2%
+(I) 9.6%
+(J) 6.6%",(A)
+mmlupro-672,business,"QUESTION1344) On April 1, Douglas, Inc. received a 6% note with a 90 day term for $800. On May 1, the note was discounted at 6%. How much did Douglas, Inc. actually receive?
+(A) $790
+(B) $808.12
+(C) $784.16
+(D) $803.88
+(E) $815.22
+(F) $795.67
+(G) $812
+(H) $785.50
+(I) $820.30
+(J) $800",(D)
+mmlupro-431,business,"QUESTION1353) Mr. Darnell purchased 20 shares of American Telephone andTelegraph common stock at $182.50 per share. Two monthslater, he sold the stock at $168.75 per share. What washis loss per share?Total loss?
+(A) $15.75 per share, $315.00 total loss
+(B) $12.75 per share, $255.00 total loss
+(C) $13.75 per share, $275.00 total loss
+(D) $14.75 per share, $295.00 total loss",(C)
+mmlupro-380,business,"QUESTION1357) Frank Lee and Steve Barnes are partners. Barnes receives a weekly salary of $300, and 1/3 of the remaining net income. The other 2/3 of the remaining income goes to Lee. If the profits are $28,269, how much does each partner receive?
+(A) Barnes: $20,000, Lee: $8,269
+(B) Barnes: $8,089, Lee: $20,180
+(C) Barnes: $15,600, Lee: $12,669
+(D) Barnes: $9,423, Lee: $18,846
+(E) Barnes: $19,823, Lee: $8,446
+(F) Barnes: $12,089, Lee: $16,180
+(G) Barnes: $11,423, Lee: $16,846
+(H) Barnes: $4,223, Lee: $24,046
+(I) Barnes: $10,089, Lee: $18,180
+(J) Barnes: $13,500, Lee: $14,769",(E)
+mmlupro-414,business,"QUESTION1365) Mr.Allynreceived a note for $1800 bearing interest at 6% for 90 days, dated March 31 and due June 29. On April 20, his bank discounted the note at 6%. What were the proceeds?
+(A) $1830.00
+(B) $1785.00
+(C) $1810.00
+(D) $1799.50
+(E) $1775.32
+(F) $1805.68
+(G) $1795.68
+(H) $21.32
+(I) $1827
+(J) $27",(F)
+mmlupro-319,business,"QUESTION1366) Suppose we are given the following information. Use this information to calculate abnormal return. Rf: 4%
+Rm: 12%
+Beta of the Portfolio: 1.8
+Beginning Value of Portfolio: $50,000
+Ending Value of Portfolio: $60,000
+What is the abnormal return?
+(A) 0.025
+(B) 0.035
+(C) 0.016
+(D) 0.012
+(E) 0.030
+(F) 0.040
+(G) 0.008
+(H) 0.010
+(I) 0.020
+(J) 0.050",(C)
+mmlupro-358,business,"QUESTION1372) Ringlet Wholesalers discounted its old line of dining-room sets at a chain discount of 30% and 10%. If the discount offered was $248.40, what was the list price and the net price of each set?
+(A) List price: $560.57, Net price: $392.40
+(B) List price: $992.00, Net price: $671.35
+(C) List price: $671.35, Net price: $248.40
+(D) List price: $248.40, Net price: $422.95
+(E) List price: $354.86, Net price: $248.40
+(F) List price: $671.35, Net price: $422.95
+(G) List price: $775.50, Net price: $542.85
+(H) List price: $422.95, Net price: $671.35
+(I) List price: $994.85, Net price: $696.39
+(J) List price: $865.20, Net price: $605.64",(F)
+mmlupro-734,business,"QUESTION1376) (a) 10 annual mortgage payments of $1,000, (b) 12 monthly payments of $100 on his automobile, (c) a bill for $2,000 due in two years, (d) a bill for $1,000 due today. Using an annual interest rate of 12 percent (nominal rate on the automobile loan and effective rate on all other debts), determine the annual amount necessary to retire the entire debt in 15 years.
+(A) $1,225.00
+(B) $1,500.00
+(C) $1,580.42
+(D) $1,250.00
+(E) $1,450.00
+(F) $1,375.69
+(G) $1,600.00
+(H) $1,700.00
+(I) $1,305.75
+(J) $1,520.34",(F)
+mmlupro-254,business,"QUESTION1386) A typewriter is priced at $80, less series discounts of 20%, 10%, 5%. What is the net price?
+(A) $46.08
+(B) $56.00
+(C) $65.00
+(D) $60.00
+(E) $54.72
+(F) $62.40
+(G) $52.00
+(H) $58.40
+(I) $50.00
+(J) $48.00",(E)
+mmlupro-267,business,"QUESTION1387) Who of the following is a leading writer on contingency theory of leadership?
+(A) Abraham Maslow
+(B) Rensis Likert
+(C) Henry Mintzberg
+(D) Joan Woodward
+(E) John Adair
+(F) Peter Drucker
+(G) Rosabeth Kanter
+(H) Warren Bennis
+(I) Fred Fiedler
+(J) Douglas McGregor",(I)
+mmlupro-861,business,"QUESTION1393) Assuming that each lived for the term of the policy, compare the cost of a $5,000 20-payment life insurance policy for a young man 25 years of age with a man 45 years of age.
+(A) $3649 and $2207
+(B) $2207 and $5000
+(C) $110.35 and $182.45
+(D) $5000 and $5000
+(E) $1500 and $2500
+(F) $182.45 and $110.35
+(G) $4250 and $6250
+(H) $2207 and $3649
+(I) $3649 and $3649
+(J) $2500 and $4500",(H)
+mmlupro-699,business,"QUESTION1395) The perfectly competitive videotape-copying industry is composed of many firms that can copy five tapes per day at an average cost of $10 per tape. Each firm must also pay a royalty to film studios, and the per-film royalty rate (r) is an increasing function of total industry output (Q): r = 0.002Q. Demand is given by Q = D(P) = 1,050 - 50P. Assuming the industry is in long-run equilibrium, what will be the equilibrium price of copied tapes?
+(A) $13
+(B) 15
+(C) $14
+(D) $16
+(E) 11
+(F) $9
+(G) 10
+(H) $17
+(I) $8
+(J) 12",(E)
+mmlupro-94,business,"QUESTION1400) Margaret Denault recently rented a truck to drive 516 miles in days and 17 hours, using 54 gallons of gasoline. The rental company charged her $32 per day, $.22 per mile, and $.445 per gal-lon of gas. Extra hours were charged $2.75 per hour. Find the total cost of the rental.
+(A) $308.25
+(B) $142.75
+(C) $199.99
+(D) $225.85
+(E) $113.52
+(F) $162.47
+(G) $346.10
+(H) $24.03
+(I) $253.40
+(J) $280.30",(J)
+mmlupro-403,business,"QUESTION1403) The daily cost of producing n Gaped Ghouls at the Star Toys Factory is C(n) = 0.2n^2 + n + 900 where C(n) is in dollars. It has been found that t^2 + 100t Caped Ghouls can be produced in t hours. What is the formula for the rate of change of the total cost with respect to time?
+(A) 0.6t + 1
+(B) 1.6t^3 + 240t^2 + 8004t + 200
+(C) 0.8nt + 40n + 2t + 100
+(D) 0.6t^3 + 60t^2 + 300t + 100
+(E) 0.4t^2 + 20t + 900
+(F) 0.8t^3 + 80t^2 + 40t^2 + 4000t + 2t + 100
+(G) 0.2t^2 + 100t + 1
+(H) 0.4n + 1
+(I) 0.4t^3 + 200t^2 + 100t
+(J) 0.8t^3 + 120t^2 + 4002t + 100",(J)
+mmlupro-566,business,"QUESTION1421) The so-called BRIC countries (Brazil, Russia, India and _______) tend to follow a __________ approach to corporate governance. However, recently this has tended to move towards more _______-based mechanisms.
+(A) Australia, Relationship, Market
+(B) USA, Relationship, Market
+(C) Russia, Market, Relationship
+(D) South Africa, Market, Relationship
+(E) Canada, Relationship, Market
+(F) China, Market, Relationship
+(G) Canada, Market, Relationship
+(H) India, Market, Relationship
+(I) China, Relationship, Market
+(J) Brazil, Relationship, Market",(I)
+mmlupro-76,business,"QUESTION1424) Pine and Gilmore (1999) derive four distinct realms of experience, based on two dimensions. What are these dimensions?
+(A) Customer participation and environmental acquisition.
+(B) Environmental acquisition and environmental relationship.
+(C) Customer retention and environmental relationship.
+(D) Customer participation and environmental relationship.
+(E) Customer acquisition and customer retention.
+(F) Customer participation and customer relationship.
+(G) Customer acquisition and environmental participation.
+(H) Environmental participation and customer relationship.
+(I) Customer retention and customer relationship.
+(J) Customer acquisition and environmental relationship.",(D)
+mmlupro-557,business,"QUESTION1427) A contractor has found through experience that the low bid for a job (excluding his own bid) is a random variable that is uniformly dis-tributed, over the interval ( 3c / 4 , 2c) where c is the contractor's cost estimate (no profit or loss) of the job. If profit is defined as zero if the contractor does not get the job (his bid is greater than the low bid) and as the difference between his bid and the cost estimate c if he gets the job, what should he bid, in terms of c, in order to maximize his expected profit?
+(A) k = (7c / 4)
+(B) k = (3c / 2)
+(C) k = (3c / 4)
+(D) k = (c / 3)
+(E) k = (4c / 3)
+(F) k = c
+(G) k = (2c / 3)
+(H) k = (5c / 4)
+(I) k = (5c / 3)
+(J) k = (c / 2)",(B)
+mmlupro-696,business,"QUESTION1428) Your firm is trying to decide whether to buy an e-commerce software company. The company has $100,000 in total capital assets: $60,000 in equity and $40,000 in debt. The cost of the company’s equity is 10%, while the cost of the company's debt is 5%. The corporate tax rate is 21%. What is the WACC of the company?
+(A) 0.0845
+(B) 0.0800
+(C) 0.0823
+(D) 0.0891
+(E) 0.0758
+(F) 0.0674
+(G) 0.0652
+(H) 0.0700
+(I) 0.0921
+(J) 0.0789",(E)
+mmlupro-521,business,"QUESTION1429) The Neighborhood Cooperative Market declared a 6% dividend on investment and a 4(1/2) % dividend on patronage. If Mr. Schwartz owns 5 shares with a par value of $50 each, and $983 in receipts for the year, what will his total dividend be?
+(A) $39.70
+(B) $74.24
+(C) $44.24
+(D) $15
+(E) $84.15
+(F) $64.70
+(G) $59.24
+(H) $49.70
+(I) $29.70
+(J) $69.24",(G)
+mmlupro-206,business,"QUESTION1434) Traders in major financial institutions use the Black-Scholes formula in a backward fashion to infer other traders' estimation of $\sigma$ from option prices. In fact, traders frequently quote sigmas to each other, rather than prices, to arrange trades. Suppose a call option on a stock that pays no dividend for 6 months has a strike price of $35, a premium of $2.15, and time to maturity of 7 weeks. The current short-term T-bill rate is 7%, and the price of the underlying stock is $36.12. What is the implied volatility of the underlying security?
+(A) 0.275
+(B) 0.225
+(C) 0.165
+(D) 0.195
+(E) 0.210
+(F) 0.350
+(G) 0.300
+(H) 0.180
+(I) 0.320
+(J) 0.251",(J)
+mmlupro-113,business,"QUESTION1436) Dermanand Klein are the sole stockholders of the Leather Products Corporation. It is estimated that Leather Products will have a taxable income of $30,000 this year. The stock is evenly divided between Mr.Dermanand Mr. Klein, so that resulting dividends will also be equally shared. Both Mr. Dermanand Mr. Klein expect to receive from other sources a net taxable income of $12,000. All profit after taxes Leather Products makes this year will be paid out as dividends. Mr.Dermanwants to introduce a new product. Should this venture succeed, the annual income before taxes will increase by $10,000. What will be the increase in stockholders' income after taxes? Use the tables ""Federal Taxes Rates on 1949 Net Incomes of Corporations in the United States"", and ""Federal Tax Rates on 1949 Incomes of Individuals in the United States.""
+(A) $1,129.88
+(B) $850
+(C) $1,050
+(D) $2,250
+(E) $2,400
+(F) $1,500
+(G) $2,000
+(H) $900
+(I) $3,000
+(J) $1,200",(A)
+mmlupro-256,business,"QUESTION1448) PhilLeFrancpurchased (25 / 50) bodily injury insurance and $10,000 property damage insurance.The base premium for thebodily injury insurance was $101, while the base premiumfor the property damage coverage was $48. If Phil hada total factor of 1.37 for bodily injury and a total factor of 1.10forproperty damage, what was his premium for each typeof coverage?
+(A) $138.37 for bodily injury coverage, $52.80 for property damage coverage
+(B) $130.37 for bodily injury coverage, $50.80 for property damage coverage
+(C) $125.37 for bodily injury coverage, $48.80 for property damage coverage
+(D) $120.37 for bodily injury coverage, $42.80 for property damage coverage
+(E) $140.37 for bodily injury coverage, $58.80 for property damage coverage
+(F) $110.37 for bodily injury coverage, $45.80 for property damage coverage
+(G) $145.37 for bodily injury coverage, $60.80 for property damage coverage
+(H) $115.37 for bodily injury coverage, $49.80 for property damage coverage
+(I) $132.37 for bodily injury coverage, $53.80 for property damage coverage
+(J) $150.37 for bodily injury coverage, $55.80 for property damage coverage",(A)
+mmlupro-400,business,"QUESTION1449) The markup on a camera is 20% based on the cost. Find the percent markup based on the selling price.
+(A) 15%
+(B) 16(2/3)%
+(C) 20%
+(D) 10%
+(E) 120%
+(F) 30%
+(G) 25%
+(H) 83(1/3)%
+(I) 18%
+(J) 22%",(B)
+mmlupro-109,business,"QUESTION1450) Mr. Castle will buy one of two 10-HP motors offered to him. Motor A sells for $169 and has a full-load efficiency of 85.2%. Motor B costs $149 and has a full-load efficiency of 82.1%. The annual inspection and maintenance fee on both motors is 14.5% of the price. If electric energy costs 2.35 cents per kilowatt hour (1 HP = 0.746kw.) find the number of hours per year at which the cost of both motors will be the same.
+(A) 450 hours
+(B) 400 hours
+(C) 600 hours
+(D) 300 hours
+(E) 325 (1 / 3) hours
+(F) 275 (1 / 2) hours
+(G) 350 hours
+(H) 500 hours
+(I) 425 hours
+(J) 374 (2 / 3) hours",(J)
+mmlupro-260,business,"QUESTION1456) A corporation is ________ from its managers, employees, investors and customers. It therefore has _______ succession and also ________.
+(A) Dependent, Limited, Does not own its own assets
+(B) Independent, Limited, Owns its own assets
+(C) Indistinguishable, Perpetual, Owns its own assets
+(D) Indistinguishable, Perpetual, Does not own its own assets
+(E) Independent, Perpetual, Owns its own assets
+(F) Independent, Perpetual, Does not own its own assets
+(G) Independent, Limited, Does not own its own assets
+(H) Dependent, Perpetual, Does not own its own assets
+(I) Indistinguishable, Limited, Owns its own assets
+(J) Dependent, Perpetual, Owns its own assets",(E)
+mmlupro-648,business,"QUESTION1461) The Alexander's monthly telephone bill averaged $17.05 last year, which was 10% more than the monthly charge for the previous year. What was the monthly charge the previous year?
+(A) $14.95
+(B) $15.95
+(C) $16.00
+(D) $14.50
+(E) $15.05
+(F) $19.10
+(G) $16.50
+(H) $18.55
+(I) $15.50
+(J) $17.00",(I)
+mmlupro-731,business,"QUESTION1462) Mr. Okada owns a home worth $28,750 in a town where homes are assessed at 38% of their market value. If Mr. Okada pays property taxes at the rate of $8.42 per $100, and 47% of his property taxes is spent on education, how much of his taxes goes toward education?
+(A) $2,187.50
+(B) $765.23
+(C) $850.19
+(D) $432.35
+(E) $300.58
+(F) $28,750
+(G) $10,925
+(H) $1,150.47
+(I) $919.89
+(J) $500.00",(D)
+mmlupro-737,business,"QUESTION1470) Paul owed $56.30 plus a 3% sales tax to a sporting goods store. The terms were (2/10), (n/30). If Paul paid one week after the agreement, how much did he pay?
+(A) $57.99
+(B) $60.35
+(C) $58.65
+(D) $59.50
+(E) $57.50
+(F) $56.86
+(G) $54.00
+(H) $58.12
+(I) $55.65
+(J) $55.17",(F)
+mmlupro-492,business,"QUESTION1471) The Redding Department Store distributes its administrative expensesby the sales ratio method. If the total sales during June were $408,000, and the administrative expense was $22,600, find the share of the administrative expenses basedon sales of the lingerie department, which had $10,200 of sales in June.
+(A) $565
+(B) $700
+(C) $520
+(D) $625
+(E) $485
+(F) $510
+(G) $450
+(H) $540
+(I) $600
+(J) $580",(A)
+mmlupro-368,business,"QUESTION1472) Lore Ltd. estimates that its dividend growth will be 13% per year for the next five years. It will then settle to a sustainable, constant, and continuing rate of 5%. Let’s say that the current year’s dividend is $14 and the required rate of return (or discount rate) is 12%. What is the current fair value of Lore Ltd. stock?
+(A) 350.00
+(B) 275.00
+(C) 245.20
+(D) 265.50
+(E) 325.60
+(F) 315.75
+(G) 300.00
+(H) 280.30
+(I) 291.45
+(J) 360.40",(I)
+mmlupro-141,business,"QUESTION1476) Mr. Norman Schwartz, age 30, wants to take out a $15,000 insurance policy. What will be his difference in annual premiums between a 20-payment life policy and an ordinary life paid-up-at 65 policy? If he dies at age 62, how much will he have paid in for each policy?
+(A) $30.55
+(B) $29.55
+(C) $34.55
+(D) $32.55
+(E) $33.55
+(F) $28.55
+(G) $27.55
+(H) $26.55
+(I) $31.55
+(J) $25.55",(B)
+mmlupro-306,business,"QUESTION1477) ______ regulation goes further than the ______ that CSOs have with businesses, as it also concerns _______of such processes.
+(A) Ethical, Interactions, Mechanics
+(B) Civil, Relations, Outcomes
+(C) Cultural, Relations, Outcomes
+(D) Economic, Relations, Mechanics
+(E) Financial, Interactions, Outcomes
+(F) Human rights, Relations, Mechanics
+(G) Environmental, Relations, Mechanics
+(H) Political, Interactions, Outcomes
+(I) Social, Interactions, Outcomes
+(J) Legal, Interactions, Mechanics",(B)
+mmlupro-786,business,"QUESTION1482) What is the difference in cost between a 3-year policy and 3 one-year policies for $22,000 worth of coverage, if the rate is $1.19 per $1,000?
+(A) $63.00
+(B) $7.85
+(C) $15.40
+(D) $78.54
+(E) $56.37
+(F) $70.69
+(G) $42.30
+(H) $34.02
+(I) $89.07
+(J) $26.18",(B)
+mmlupro-265,business,"QUESTION1488) This is a part of the communication process where the sender selects a combination of appropriate words, pictures, symbols, and music to represent a message to be transmitted:
+(A) Feedback.
+(B) Message formulation.
+(C) Channel.
+(D) Transmission.
+(E) Reception.
+(F) Transfer.
+(G) Encoding.
+(H) Interpretation.
+(I) Noise.
+(J) Decoding.",(G)
+mmlupro-615,business,"QUESTION1489) The Cool Hand Luke Corporation adopted the dollar-value LIPO method of inventory evaluation. The price indices were computed using 1969 as the base year. The end of year inventory for each year and the price-level indices are: Inventory at Year-End Prices Price-Level Index Dec. 31, 1969 $16,400 100% Dec. 31, 1970 $16,200 96 Dec. 31, 1971 $20,900 104 Dec. 31, 1972 $26,400 110 Dec. 31, 1973 $24,035 115 Dec. 31, 1974 $26,568 108 Change the current ending inventory cost for 1974 to dollar-value LIFO cost.
+(A) $20,900
+(B) $25,086
+(C) $18,400
+(D) $27,000
+(E) $21,200
+(F) $23,950
+(G) $19,800
+(H) $16,875
+(I) $24,600
+(J) $22,500",(B)
+mmlupro-594,business,"QUESTION1490) A radio was originally priced at $2.25. This week it was marked up and sold at $2.50. Find the percent of the markup.
+(A) 20%
+(B) 12%
+(C) 8%
+(D) 11%
+(E) 10%
+(F) 15%
+(G) 30%
+(H) 25%
+(I) 5%
+(J) 18%",(E)
+mmlupro-139,business,"QUESTION1497) Suppose the demand curve for oPads is given by $p=\frac{500-x}{10}, What is the elasticity value of this demand function.
+(A) 0.0
+(B) -0.75
+(C) -2.5
+(D) -3.0
+(E) 2.5
+(F) -2.0
+(G) 1.0
+(H) 1.5
+(I) -1.5
+(J) -0.5",(I)
+mmlupro-604,business,"QUESTION1503) If a plumber is paid $4.50 per hour for all time worked up to 40 hours, and 1(3/4) time for work m excess of 40 hours. What is his pay for a 50-hour work week?
+(A) $238.80
+(B) $218.80
+(C) $208.80
+(D) $258.80
+(E) $248.80
+(F) $278.80
+(G) $298.80
+(H) $225.00
+(I) $268.80
+(J) $288.80",(D)
+mmlupro-575,business,"QUESTION1505) An 8% bond with 18 years to maturity has a yield of 9%. What is the price of this bond?
+(A) 91.17
+(B) 100.00
+(C) 110.00
+(D) 88.34
+(E) 105.68
+(F) 85.23
+(G) 95.50
+(H) 102.56
+(I) 77.89
+(J) 120.45",(A)
+mmlupro-695,business,"QUESTION1506) If a cash flow of $100 has a discount rate of 5% and to be received in 5 years, what is the present value of the cash flow?
+(A) 78.3526
+(B) 83.7569
+(C) 80.1234
+(D) 75.6468
+(E) 92.3487
+(F) 87.4352
+(G) 85.5678
+(H) 70.9912
+(I) 90.4831
+(J) 82.1921",(A)
+mmlupro-131,business,"QUESTION1508) This is the sharing of meaning created through the transmission of information:
+(A) Understanding.
+(B) Interpretation.
+(C) Perception.
+(D) Communication.
+(E) Transmission.
+(F) Reception.
+(G) Feedback.
+(H) Exchange.
+(I) Transfer.
+(J) Noise.",(D)
+mmlupro-292,business,"QUESTION1516) The Danbury Hat Company has total fixed costs of $10,500. They make summer hats at a cost of $1.50 a hat. They sell the hats for $5. How much profit will they make if they create and sell 46,500 summer hats?
+(A) $152,250
+(B) $80,250
+(C) $175,500
+(D) $145,750
+(E) $125,000
+(F) $190,000
+(G) $210,000
+(H) $69,750
+(I) $232,500
+(J) $161,750",(A)
+mmlupro-756,business,"QUESTION1517) Which of the following is the most appropriate pricing strategy to use when introducing a new and unique product to the market?
+(A) Bundle pricing
+(B) Psychological pricing
+(C) Price skimming
+(D) Cost-plus pricing
+(E) Penetration pricing
+(F) Economy pricing
+(G) Promotional pricing
+(H) Competitive pricing
+(I) Premium pricing
+(J) Value-based pricing",(C)
+mmlupro-143,business,"QUESTION1520) What percent of .65% is .42%?
+(A) 500%
+(B) 700%
+(C) 646%
+(D) 65%
+(E) 60%
+(F) 800%
+(G) 845%
+(H) 75%
+(I) 64.6%
+(J) 550%",(I)
+mmlupro-154,business,"QUESTION1524) With the invoice amount of $190.55, and a discount rate of 2% on a partial payment of $90.00, what is the balance due and the discount?
+(A) $101.55 and $1.84
+(B) $98.71 and $1.84
+(C) $98.71 and $2.00
+(D) $90.00 and $1.84
+(E) $91.84 and $1.84
+(F) $99.71 and $1.80
+(G) $100.55 and $2.00
+(H) $98.71 and $1.80
+(I) $100.55 and $1.80
+(J) $99.55 and $1.78",(B)
+mmlupro-730,business,"QUESTION1525) The Smart Calculator Corp. has total costs of $15,700 for producing 700 calculators, and total costs of $16,000 for producing 1,000 calculators. Find their variable and fixed costs.
+(A) Variable cost: $0.5 per calculator, Fixed cost: $15,350
+(B) Variable cost: $1 per calculator, Fixed cost: $15,000
+(C) Variable cost: $1 per calculator, Fixed cost: $16,000
+(D) Variable cost: $0.7 per calculator, Fixed cost: $15,710
+(E) Variable cost: $1.5 per calculator, Fixed cost: $15,300
+(F) Variable cost: $2.5 per calculator, Fixed cost: $14,250
+(G) Variable cost: $1.2 per calculator, Fixed cost: $15,500
+(H) Variable cost: $1.5 per calculator, Fixed cost: $14,000
+(I) Variable cost: $2 per calculator, Fixed cost: $15,000
+(J) Variable cost: $3 per calculator, Fixed cost: $14,600",(B)
+mmlupro-92,business,"QUESTION1528) During a riot, Mr. Winter's car was overturned causing $346.50 in damage.Mr. Winter had $50-deductible col-lision insurance, but no comprehensive coverage. How much will theinsurance company pay Mr. Winter?
+(A) $296.50
+(B) $50
+(C) Two-thirds of the cost of the damages
+(D) $150
+(E) not pay him anything
+(F) $200
+(G) $346.50
+(H) $246.50
+(I) full coverage of damage
+(J) Half the cost of the damages",(E)
+mmlupro-689,business,"QUESTION1533) Which of the following is typically not a result of recognizing the importance of ethnic groups by marketers?
+(A) Variations in product offerings to suit the wants of a particular group.
+(B) Use of an undifferentiated one-size-fits-all marketing strategy.
+(C) Promoting only mainstream products without considering ethnic preferences.
+(D) Adaptation of the advertising, particularly the use of foreign languages, to the target ethnic market.
+(E) Not considering the influence of ethnic backgrounds on purchasing decisions.
+(F) Assuming all ethnic groups have the same consumer behavior.
+(G) Ignoring the ethnic diversity in the target market.
+(H) Study of ethnic buying habits to isolate market segments.
+(I) Neglecting to conduct market research on ethnic groups.
+(J) Disregard of cultural sensitivities in advertising campaigns.",(B)
+mmlupro-119,business,"QUESTION1534) Paul Murphy wants to have $10,000 in his account after 10 years. If interest is compounded annually at 4%, how much should Mr. Murphy invest now?
+(A) $7,000.00
+(B) $8,000.00
+(C) $6,500.00
+(D) $6,000.00
+(E) $7,500.00
+(F) $6,756.00
+(G) $6,300.00
+(H) $7,800.00
+(I) $7,250.00
+(J) $6,900.00",(F)
+mmlupro-759,business,"QUESTION1546) If an advertisement shows the interior of a train with comfortable seats and plenty of space yet a customer boards a train only to find a lack of space and hard seating. This is an example of:
+(A) GAP 9-the gap between service delivery and customer satisfaction.
+(B) GAP 2-the gap between management perception and service-quality specification
+(C) GAP 4-the gap between service delivery and external communications.
+(D) GAP 5-the gap between customer perception and customer expectation.
+(E) GAP 7-the gap between service quality and customer perception.
+(F) GAP 3-the gap between service-quality specifications and service delivery.
+(G) GAP 10-the gap between service quality and service delivery.
+(H) GAP1-the gap between the customer's expectations and management perception.
+(I) GAP 6-the gap between customer expectation and management perception.
+(J) GAP 8-the gap between external communications and customer expectation.",(C)
+mmlupro-709,business,"QUESTION1547) How much cash can be obtained now on a $4,000 loan repay-able in three years with interest compounded at (1 / 2)% per month?
+(A) $3,150
+(B) $3,800
+(C) $3,250
+(D) $3,700
+(E) $3,900
+(F) $3,500
+(G) $3,450
+(H) $3,600
+(I) $4,000
+(J) $3,342.59",(J)
+mmlupro-569,business,"QUESTION1550) The rise in business led, private regulation can be attributed to: encouragement of a _______ approach from industry, _________ and _______ achievement of objectives.
+(A) Proactive, Cost effectiveness, Faster
+(B) Reactive, Cost effectiveness, Slower
+(C) Faster, Cost effectiveness, Slower
+(D) Proactive, Heightened costs, Faster
+(E) Proactive, Cost effectiveness, Slower
+(F) Proactive, Cost ineffectiveness, Slower
+(G) Reactive, Heightened costs, Faster
+(H) Faster, Cost ineffectiveness, Faster
+(I) Reactive, Cost ineffectiveness, Faster
+(J) Faster, Heightened costs, Slower",(A)
+mmlupro-426,business,"QUESTION1551) A sofa has a markup of 20% based on its selling price. Find the percent markup based on the cost.
+(A) 28%
+(B) 15%
+(C) 22%
+(D) 10%
+(E) 30%
+(F) 20%
+(G) 40%
+(H) 18%
+(I) 25%
+(J) 35%",(I)
+mmlupro-295,business,"QUESTION1564) A tax of $800 is paid on a property with an assessed value of $20,000. If the tax rate is increased 1%. what will the new tax cost be?
+(A) $1,000
+(B) $1,200
+(C) $880
+(D) $1,160
+(E) $960
+(F) $900
+(G) $1,100
+(H) $1,080
+(I) $820
+(J) $840",(A)
+mmlupro-129,business,"QUESTION1568) An important characteristic of services is that they are produced and consumed by people, simultaneously, as a single event. One of the outcomes of this unique process is that it is exceedingly difficult to standardize the delivery of services around the blueprint model. Which characteristic of service is this referred to?
+(A) Incomparability.
+(B) Inconsistency.
+(C) Simultaneity.
+(D) Heterogeneity.
+(E) Inseparability.
+(F) Non-storable.
+(G) Intangibility.
+(H) Perishability.
+(I) Variability.
+(J) Non-transferability.",(I)
+mmlupro-383,business,"QUESTION1571) Weiser Inc. is offering a discount of $21.90 on dinette tables. The discount rate is 12(1/2) %. What is the list price and the net price of the tables?
+(A) List price: $175.20, Net price: $153.30
+(B) List price: $190.20, Net price: $168.30
+(C) List price: $200.20, Net price: $178.30
+(D) List price: $150.20, Net price: $128.30
+(E) List price: $185.20, Net price: $163.30
+(F) List price: $180.20, Net price: $158.30
+(G) List price: $160.20, Net price: $138.30
+(H) List price: $155.20, Net price: $133.30
+(I) List price: $170.20, Net price: $148.30
+(J) List price: $165.20, Net price: $143.30",(A)
+mmlupro-365,business,"QUESTION1577) What is not an assumption underpinning the rational decision making model?
+(A) Decisions are made in a vacuum, without influence from outside factors
+(B) Decisions are always optimal and maximize utility
+(C) The decision maker's preferences are stable and consistent
+(D) High level of certainty regarding the environment
+(E) Unlimited time for making a decision
+(F) A structured problem
+(G) Perfect knowledge of all possible options and their outcomes
+(H) Incomplete information
+(I) An agreed goal
+(J) Rationality of the decision maker",(H)
+mmlupro-204,business,"QUESTION1580) Carl the clothier owns a large garment factory on an isolated island. Carl's factory is the only source of employment for most of the islanders, and thus Carl acts as a monopsonist. The supply curve for garment workers is given by l = 80w, where l is the number of workers hired and w is their hourly wage. Assume also that Carl's labor demand (marginal revenue product) curve is given by l = 400 - 40MRP_l. How many workers will Carl hire to maximize his profits?
+(A) 270
+(B) 180
+(C) 250
+(D) 220
+(E) 100
+(F) 120
+(G) 200
+(H) 150
+(I) 300
+(J) 350",(G)
+mmlupro-181,business,"QUESTION1594) Mr. Casey purchased office furniture for $725. It has an estimated salvage value of $25.00 at the end of 10 years. Using the sum-of-the-years-digits method, find the depreciation for the fourth year.
+(A) $65.50
+(B) $55
+(C) $700
+(D) $120.25
+(E) $95
+(F) $725
+(G) $89.09
+(H) $100
+(I) $130.15
+(J) $72.25",(G)
+mmlupro-362,business,"QUESTION1604) Which of the following is the name for a coupon that is included in a package for later purchase?
+(A) an in-store coupon
+(B) a rebate coupon
+(C) a discount coupon
+(D) a mail-in coupon
+(E) a digital coupon
+(F) a promotional coupon
+(G) a bounce-back coupon
+(H) a peel-off coupon
+(I) an instant-redemption coupon
+(J) a free-standing coupon",(G)
+mmlupro-613,business,"QUESTION1610) Mr. Williams owns 75 shares of Mid-Atlantic common stock payinga dividend of $.35 per share, and 135 shares of its 5% $50 par-value preferred stock. Howmuchin dividends doeshe receive?
+(A) $380.00
+(B) $398.25
+(C) $412.00
+(D) $375.25
+(E) $325.50
+(F) $350.75
+(G) $400.00
+(H) $363.75
+(I) $345.00
+(J) $387.50",(H)
+mmlupro-570,business,"QUESTION1613) In the history of marketing, when did the production period end?
+(A) In the 1960s.
+(B) At the start of the Industrial Revolution.
+(C) After the end of the First World War.
+(D) In the late 1930s.
+(E) In the early 1900s.
+(F) In the late 1800s.
+(G) In the 1920s.
+(H) In the early 1950s.
+(I) After the end of the Second World War.
+(J) In the mid-1800s.",(G)
+mmlupro-116,business,"QUESTION1614) Which of the following would yield the greatest net return to acorporation in the 50% tax bracket A) 5% certificate of deposit B) 5% government bond C) 5% corporate bond D) 5%treasurybond E) 4% municipal bond
+(A) 4.5% treasury bond with lower liquidity
+(B) 3.5% municipal bond with additional state taxes
+(C) 5% government bond
+(D) 6% corporate bond with a high risk of default
+(E) 6% certificate of deposit with a 2% penalty for early withdrawal
+(F) 5% corporate bond
+(G) 5.5% government bond with additional state taxes
+(H) 5% certificate of deposit
+(I) 3% corporate bond with tax-deductible expenses
+(J) 4% municipal bond",(J)
+mmlupro-708,business,"QUESTION1615) Handy Dandy Speakers is selling each unit to Tech High-Fi for $299.50 with a trade discount of 36%. What is Tech High-Fipaying for each set, i.e., what is the net price?
+(A) $251.55
+(B) $215.64
+(C) $391.82
+(D) $299.50
+(E) $191.68
+(F) $383.64
+(G) $89.70
+(H) $107.82
+(I) $179.70
+(J) $239.60",(E)
+mmlupro-517,business,"QUESTION1617) VelcoCorporation shows a profit to common shareholders of $5,250. If the corporation has 1,250 shares of stock outstanding, what isVelco' s earnings per share?
+(A) $6.00
+(B) $4.00
+(C) $5.25
+(D) $5.00
+(E) $2.50
+(F) $3.50
+(G) $4.50
+(H) $3.00
+(I) $7.00
+(J) $4.20",(J)
+mmlupro-656,business,"QUESTION1618) Owens Company accepted a draft, 90-day sight, amounting to $560 drawn on them by Watts Bros. Watts Bros, had the draft discounted 34 days before the due date at 6%. What were the proceeds?
+(A) $560
+(B) $550.00
+(C) $555.00
+(D) $558.50
+(E) $562.00
+(F) $558.00
+(G) $563.17
+(H) $556.83
+(I) $553.83
+(J) $551.67",(H)
+mmlupro-309,business,"QUESTION1623) _______ and _______ are both examples of _______ -based theories which are based on basic universal principles of right and wrong.
+(A) Egoism, Ethics of rights and justice, Consequentialist
+(B) Ethics of rights and justice, Egoism, Deontological
+(C) Egoism, Utilitarianism, Deontological
+(D) Utilitarianism, Ethics of duty, Relativist
+(E) Utilitarianism, Egoism, Principle
+(F) Ethics of rights and justice, Utilitarianism, Virtue
+(G) Ethics of duty, Ethics of rights and justice, Principle
+(H) Egoism, Ethics of duty, Relativist
+(I) Ethics of duty, Utilitarianism, Consequentialist
+(J) Ethics of duty, Egoism, Virtue",(G)
+mmlupro-457,business,"QUESTION1631) A loan of $1,262.77 is made on March 15 and repaid on August 12. If the interest rate is 8% per year, what is the amount of interest? (use exact time)
+(A) $45.67
+(B) $35.28
+(C) $53.60
+(D) $48.99
+(E) $41.52
+(F) $55.10
+(G) $32.34
+(H) $60.45
+(I) $50.23
+(J) $38.70",(E)
+mmlupro-712,business,"QUESTION1638) How many 9-inch-by-9-inch tiles are needed to cover a floor which is 9 feet long and 6 feet wide? Find the cost if each tile costs 75 cents.
+(A) 98 tiles, $73.50
+(B) 90 tiles, $67.50
+(C) 104 tiles, $78.00
+(D) 88 tiles, $66.00
+(E) 96 tiles, $72.00
+(F) 92 tiles, $69.00
+(G) 100 tiles, $75.00
+(H) 110 tiles, $82.50
+(I) 102 tiles, $76.50
+(J) 94 tiles, $70.50",(E)
+mmlupro-144,business,"QUESTION1641) A wholesaler was going out of business so he sold merchandise for $1,288 at a loss of 8 percent of his original cost. Find the original cost of the merchandise.
+(A) $1,350.00
+(B) $1,600.00
+(C) $1,400.00
+(D) $1,250.00
+(E) $1,550.00
+(F) $1,450.00
+(G) $1,700.00
+(H) $1,200.00
+(I) $1,500.00
+(J) $1,750.00",(C)
+mmlupro-654,business,"QUESTION1643) Find the total earnings of an employee who worked 43 hours and earns $3.00 per hour with time and a half for more than 40 hours per week.
+(A) $133.50
+(B) $140.50
+(C) $126.00
+(D) $129.00
+(E) $123.00
+(F) $136.00
+(G) $150.00
+(H) $137.50
+(I) $145.00
+(J) $119.50",(A)
+mmlupro-815,business,"QUESTION1647) A father, policy to age 50, takes out a 5-year term insurance policyto ensure his son's education. (a) How much is his semiannual premium for $15,000 worth ofinsurance? (b) How much will hepayin over the five years? (c) How much will he receive at the end of the five years? (d) If he died at age 51, what would his beneficiary receive?
+(A) $100.95, $1009.50, $0, $15000
+(B) $150, $1800, $15,000, $0
+(C) $100.95, $1209.50, $15,000, $15,000
+(D) $142.95, $1429.50, $0, $15,000
+(E) $150, $1500, $0, $15,000
+(F) $142.95, $1429.50, $15,000, $0
+(G) $120.50, $1205.00, $0, $15,000
+(H) $120.50, $1446.00, $15,000, $0
+(I) $142.95, $1715.40, $15,000, $0
+(J) $100.95, $1209.50, $15000, $0",(D)
+mmlupro-180,business,"QUESTION1649) A sum of money is borrowed for a term of 1 year, discounted at the rate of 6%. What is the true rate of interest charged? What would the true rate of interest be for the same sum of money discounted at an 8% rate? (Record answers to the nearest tenth of 1%.)
+(A) 6.2%, 8.5%
+(B) 6.1%, 8.2%
+(C) 5.9%, 8.0%
+(D) 6.0%, 8.6%
+(E) 6.4%, 8.7%
+(F) 6.8%, 8.9%
+(G) 6.3%, 8.1%
+(H) 7.0%, 8.8%
+(I) 6.7%, 8.4%
+(J) 6.5%, 8.3%",(E)
+mmlupro-479,business,"QUESTION1666) A store wishes to make $12,000 profit on sales of $200,000. Find the markup percent on the selling price needed if expenses will be $56,000, markdowns $15,000, shortages $5,000, alteration costs $2,500, and cash discounts earned from vendors $ 4,500.
+(A) 33.33%
+(B) 39.09%
+(C) 25%
+(D) 37.5%
+(E) 42.5%
+(F) 40%
+(G) 35%
+(H) 28%
+(I) 45%
+(J) 30%",(B)
+mmlupro-495,business,"QUESTION1669) Although corporate profit maximization is not directly prescribed by major normative theories to which normative theory is it most similar?
+(A) ethics of care
+(B) preference utilitarianism
+(C) Egoism
+(D) Deontology
+(E) Relativism
+(F) The Categorical Imperative
+(G) Virtue ethics
+(H) Contractarianism
+(I) hedonistic utilitarianism
+(J) Consequentialism",(B)
+mmlupro-219,business,"QUESTION1674) In the event of bankruptcy, what is the order of payment of bonds, common stock, and preferred stock?
+(A) Preferred stockholders, common stockholders, bondholders
+(B) Bondholders, common stockholders, preferred stockholders
+(C) Preferred stockholders, bondholders, common stockholders
+(D) Common stockholders, bondholders, preferred stockholders
+(E) Bondholders and common stockholders equally, then preferred stockholders
+(F) Preferred stockholders, then bondholders and common stockholders equally
+(G) Bondholders equally with preferred stockholders, then common stockholders
+(H) Common stockholders, preferred stockholders, bondholders
+(I) Bondholders, preferred stockholders, common stockholders
+(J) Common stockholders and preferred stockholders equally, then bondholders",(I)
+mmlupro-349,business,"QUESTION1681) A stereo system sells for $200. The cost to the store is $120. Find the dollar markup.
+(A) $80.00
+(B) $180.00
+(C) $110.00
+(D) $240.00
+(E) $75.00
+(F) $150.00
+(G) $130.00
+(H) $60.00
+(I) $320.00
+(J) $100.00",(A)
+mmlupro-161,business,"QUESTION1687) What is the future value obtained When $5,000 is saved annually for 20 years at 5% compounded quarterly.
+(A) $150,000
+(B) $165,000
+(C) $170,148.75
+(D) $175,000
+(E) $125,000
+(F) $210,000
+(G) $190,000
+(H) $160,000
+(I) $180,000
+(J) $200,000",(C)
+mmlupro-264,business,"QUESTION1690) On August 4, a store purchased five sofas invoiced at $7,000, terms 2/10 , n/30 . The invoice was paid August 13. The store paid
+(A) $6,300
+(B) $7,200
+(C) $7,400
+(D) $7,140
+(E) $6,700
+(F) $6,900
+(G) $6,860
+(H) $7,500
+(I) $7,000
+(J) $6,500",(G)
+mmlupro-440,business,"QUESTION1699) Which of the following is the communication model that depicts information flowing via various media channels, to particular types of people, to whom other members of the audience refer for information and guidance?
+(A) Three-step.
+(B) One-step.
+(C) Multi-step.
+(D) Two-step.
+(E) Direct communication.
+(F) Interactive communication.
+(G) Four-step.
+(H) Circular communication.
+(I) Linear communication.
+(J) Indirect communication.",(D)
+mmlupro-159,business,"QUESTION1705) Find the total earnings of an employee who earns $2.40 per hour with time and a half for more than 8 hours per day if he worked 8 hours on Monday, 7 hours on Tuesday, 9 hours on Wednesday, 9 hours on Thursday, and 10 hours on Friday.
+(A) $99.60
+(B) $115.20
+(C) $93.60
+(D) $102.40
+(E) $111.60
+(F) $14.40
+(G) $120.00
+(H) $123.60
+(I) $108.00
+(J) $96.00",(I)
+mmlupro-148,business,"QUESTION1710) a frame house, located in a Class A town, insured for $24,000, or the sameframe house, located in a Class B town, insured for thesame $24,000? How much of a difference is there?
+(A) $3.30
+(B) $45.70
+(C) $15.00
+(D) $7.20
+(E) $10.70
+(F) $8.40
+(G) $12.50
+(H) $5.60
+(I) $9.90
+(J) $6.80",(D)
+mmlupro-769,business,"QUESTION1718) Calculate the Gross Domestic Product using the total expenditure approach:
+Consumption Expenditures | $500 billion
+Wages and salaries | $400 billion
+(Gross Private) Investments Expenditures | $80 billion
+Government Expenditures | $100 billion
+Taxes | $70 billion
+Imports | $50 billion
+Exports | $30 billion
+What is the GDP (in billions)?
+(A) 700
+(B) 730
+(C) 710
+(D) 760
+(E) 640
+(F) 680
+(G) 650
+(H) 720
+(I) 750
+(J) 660",(J)
+mmlupro-164,business,"QUESTION1729) The assessed valuation of the taxable property in the town of Smithville is $52,384,600. The taxes to be raised are $123,475 for a new local project, $931,442.75 for educational purposes, and $319,878 for health and welfare needs. Find the town's tax rate (a) to thousandths of a percent, (b) in mills per $1 of assessed value (c) in cents per $100 of assessed value, and (d) in mills per $1,000 of assessed value.
+(A) 2.424%, 24.24 mills per $1, 242.4 cents per $100, 24,240 mills per $1000
+(B) 2.624%, 26.24 mills per $1, 262.4 cents per $100, 26,240 mills per $1000
+(C) 2.124%, 21.24 mills per $1, 212.4 cents per $100, 21,240 mills per $1000
+(D) 2.324%, 23.24 mills per $1, 232.4 cents per $100, 23,240 mills per $1000
+(E) 1.824%, 18.24 mills per $1, 182.4 cents per $100, 18,240 mills per $1000
+(F) 2.724%, 27.24 mills per $1, 272.4 cents per $100, 27,240 mills per $1000
+(G) 3.124%, 31.24 mills per $1, 312.4 cents per $100, 31,240 mills per $1000
+(H) 2.224%, 22.24 mills per $1, 222.4 cents per $100, 22,240 mills per $1000
+(I) 2.024%, 20.24 mills per $1, 202.4 cents per $100, 20,240 mills per $1000
+(J) 1.624%, 16.24 mills per $1, 162.4 cents per $100, 16,240 mills per $1000",(B)
+mmlupro-646,business,"QUESTION1748) ABC Publications bought 50 reams of paper at $2.76 a ream, with a 50-10% discount . A further discount of 1% is given if payment is received within 10 days from the date of purchase. What was the amount paid if the cash discount was taken?
+(A) $65.55
+(B) $61.48
+(C) $124.20
+(D) $58.34
+(E) $138.00
+(F) $66.99
+(G) $69.00
+(H) $62.10
+(I) $72.80
+(J) $131.10",(B)
+mmlupro-450,business,"QUESTION1768) A monopolist can produce at constant average and marginal costs of AC = MC = 5. The firm faces a market demand curve given by Q = 53 - P. Calculate the consumer surplus obtained by consumers under perfect competition (where price = marginal cost)?
+(A) 1100
+(B) 1280
+(C) 1250
+(D) 1300
+(E) 950
+(F) 1000
+(G) 1050
+(H) 1152
+(I) 1200
+(J) 900",(H)
+mmlupro-622,business,"QUESTION1773) Under ethical ________ objective moral principles can be rationally determined, while ethical under ________ morality is both context dependant and subjective.
+(A) Relativism, Absolutism
+(B) Absolutism, Normativity
+(C) Subjectivism, Relativism
+(D) Absolutism, Relativism
+(E) Normativity, Absolutism
+(F) Normativity, Relativism
+(G) Relativism, Normativity
+(H) Relativism, Relativism
+(I) Absolutism, Absolutism
+(J) Absolutism, Subjectivism",(D)
+mmlupro-381,business,"QUESTION1776) Matthews and Green are partners in a delicatessen. They have agreed that Matthews should receive 60% of the profits or losses, and that Green should receive 40%. If the profits for a year were $10,200, what was each partner's share?
+(A) Matthews: $6,000, Green: $4,200
+(B) Matthews: $4,080, Green: $6,120
+(C) Matthews: $2,040, Green: $8,160
+(D) Matthews: $5,000, Green: $5,200
+(E) Matthews: $7,140, Green: $3,060
+(F) Matthews: $8,160, Green: $2,040
+(G) Matthews: $3,060, Green: $7,140
+(H) Matthews: $5,100, Green: $5,100
+(I) Matthews: $6,120, Green: $4,080
+(J) Matthews: $7,000, Green: $3,200",(I)
+mmlupro-88,business,"QUESTION1778) Boy Alcott and Jon Buxton are partners in a steel company. They share the net income in proportion to their average investments. On January 1, Alcott invested $4,000 and Buxton invested $5,000. On May 1, Alcott invested an additional $2,000 and Buxton invested $1,750. On September 1, Alcott withdrew $500. On November 1, each partner invested an additional $2,000. The net profit for the year was $8,736. Find each partner's share of the profit.
+(A) Alcott's share: $3,936, Buxton's share: $4,800
+(B) Alcott's share: $4,004, Buxton's share: $4,732
+(C) Alcott's share: $4,200, Buxton's share: $4,536
+(D) Alcott's share: $4,800, Buxton's share: $3,936
+(E) Alcott's share: $5,000, Buxton's share: $3,736
+(F) Alcott's share: $3,868, Buxton's share: $4,868
+(G) Alcott's share: $4,368, Buxton's share: $4,368
+(H) Alcott's share: $4,732, Buxton's share: $4,004
+(I) Alcott's share: $4,500, Buxton's share: $4,236
+(J) Alcott's share: $5,236, Buxton's share: $3,500",(B)
+mmlupro-178,business,"QUESTION1780) Mr. Howard owns a house worth $16,500 which is assessed at the rate of 22%. His tax rates are as follows: $.41 per $100 for a local college fund $.02 per $100 for special education $.001 per $100 for health and welfare $.089 per $100 for community construction How much tax does Mr. Howard pay for each of these needs? What was the total tax?
+(A) $3.23
+(B) $21.43
+(C) $18.88
+(D) $20.00
+(E) $17.65
+(F) $22.50
+(G) $19.76
+(H) $16.34
+(I) $15.47
+(J) $14.88",(C)
+mmlupro-458,business,"QUESTION1788) The Jones House Furnishings Store purchased the articles shown on the invoice below from the Howard Hardware Company on August 3. The list price of the entire purchase is $165.06. This was discounted at 8% and 5% to get the net price of $144.27. Payment of this amount has the discount terms of (3/10) and (n/60). (a) How much will Jones Furnishings pay if it pays on August 12? (b) What will the payment be if it is made on August 14? INVOICE Frank JonesBuffalo, N.Y., August 3, 19__ Jones House Furnishings Store St. Louis, Missouri Boughtof:THE HOWARD HARDWARE COMPANY Terms:BUFFALO, NEW YORK 14202 3/10, n/60 3(1/4) doz. Strap Hinges No. S. H. 92 @$8.28 $ 26.91 18 doz. Carriage Bolts No. C. B. 1337 @5.65 101.70 9 doz. Pkg. (1/4) Rivers No. W. B. 30 @1.45 13.05 15 doz. Pkg. Steel Rivers No. F. S. 17 @1.56 23.40 $165.06 Less 8% and 5% 20.79 $144.27
+(A) $140.27 and $144.27
+(B) $140.27 and $145.94
+(C) $134.94 and $144.27
+(D) $139.94 and $145.94
+(E) $134.94 and $139.94
+(F) $134.94 and $140.27
+(G) $144.27 and $144.27
+(H) $144.27 and $149.94
+(I) $139.94 and $144.27
+(J) $139.94 and $140.27",(I)
+mmlupro-761,business,"QUESTION1792) These store goods for moderate to long periods:
+(A) Storage warehouses.
+(B) Inventory management systems.
+(C) Freight trains.
+(D) Production factories.
+(E) Haulage transport.
+(F) Retail outlets.
+(G) Wholesale markets.
+(H) Shipping containers.
+(I) Electronic data interchange.",(A)
+mmlupro-409,business,"QUESTION1796) Materials (10 pounds $2) $20 Labor (5 hours @ $3) 15 Overhead (5 hours @ $1.20) 6 Standard Cost per Unit $41 Last month 1,000 units were manufactured, and 800 were sold for $53 per unit. The costs actually incurred were: Materials (purchased and used, 10,500 lbs.) $21,525 Labor (5,100 hours) 15,402 Overhead 6,400 1) What is a standard cost? How is it used? 2) Find the 2 materials variances and state whether each is favorable or unfavorable. 3) Find the 2 labor variances and state whether each is favorable or unfavorable. 4) How much is the overhead variance?
+(A) Materials Price Variance $525 (favorable), Material Quantity Variance $1000 (unfavorable), Labor rate variance $102 (unfavorable), Labor Efficiency Variance $300 (favorable), Overhead Variance $400 (unfavorable)
+(B) Materials Price Variance $500 (unfavorable), Material Quantity Variance $1000 (favorable), Labor rate variance $100 (favorable), Labor Efficiency Variance $300 (favorable), Overhead Variance $400 (favorable)
+(C) Materials Price Variance $525 (unfavorable), Material Quantity Variance $950 (favorable), Labor rate variance $102 (favorable), Labor Efficiency Variance $300 (unfavorable), Overhead Variance $400 (favorable)
+(D) Materials Price Variance $600 (unfavorable), Material Quantity Variance $900 (unfavorable), Labor rate variance $200 (favorable), Labor Efficiency Variance $350 (favorable), Overhead Variance $300 (favorable)
+(E) Materials Price Variance $525 (unfavorable), Material Quantity Variance $1000 (unfavorable), Labor rate variance $102 (unfavorable), Labor Efficiency Variance $300 (unfavorable), Overhead Variance $400 (unfavorable)
+(F) Materials Price Variance $550 (unfavorable), Material Quantity Variance $950 (favorable), Labor rate variance $120 (unfavorable), Labor Efficiency Variance $280 (unfavorable), Overhead Variance $350 (unfavorable)
+(G) Materials Price Variance $450 (favorable), Material Quantity Variance $1050 (favorable), Labor rate variance $150 (unfavorable), Labor Efficiency Variance $200 (favorable), Overhead Variance $350 (favorable)
+(H) Materials Price Variance $550 (unfavorable), Material Quantity Variance $1100 (favorable), Labor rate variance $150 (favorable), Labor Efficiency Variance $250 (unfavorable), Overhead Variance $450 (unfavorable)
+(I) Materials Price Variance $500 (favorable), Material Quantity Variance $1050 (unfavorable), Labor rate variance $100 (unfavorable), Labor Efficiency Variance $250 (favorable), Overhead Variance $450 (favorable)
+(J) Materials Price Variance $500 (unfavorable), Material Quantity Variance $950 (unfavorable), Labor rate variance $100 (unfavorable), Labor Efficiency Variance $250 (unfavorable), Overhead Variance $350 (unfavorable)",(E)
+mmlupro-758,business,"QUESTION1798) Which of the following is not a useful base for segmenting organizational characteristics?
+(A) By industry type.
+(B) By level of technology adoption.
+(C) By geographical location.
+(D) By turnover.
+(E) By organizational culture.
+(F) By employee count.
+(G) By type of ownership.
+(H) By profitability.
+(I) By time of establishment.
+(J) By organizational size.",(D)
+mmlupro-824,business,"QUESTION1802) According to Evan and Freeman (1993), the Principle of ________ and the Principle of _______ can be used in a specific situation to determine who constitutes a _______.
+(A) Corporate liability, Corporate effect, Stakeholder
+(B) Corporate rights, Corporate effect, Stakeholder
+(C) Corporate rights, Corporate effect, Shareholder
+(D) Corporate responsibility, Corporate effect, Shareholder
+(E) Corporate rights, Corporate liability, Shareholder
+(F) Corporate deniability, Corporate responsibility, Shareholder
+(G) Corporate rights, Corporate responsibility, Stakeholder
+(H) Corporate liability, Corporate responsibility, Stakeholder
+(I) Corporate responsibility, Corporate liability, Stakeholder
+(J) Corporate deniability, Corporate effect, Stakeholder",(B)
+mmlupro-821,business,"QUESTION1807) A salesman sold 927 brushes one week and 1,059 brushes the next week. Find his percent of increase.
+(A) 10%
+(B) 22.7%
+(C) 16.8%
+(D) 20.4%
+(E) 17.3%
+(F) 18.6%
+(G) 13.5%
+(H) 12.5%
+(I) 14.239%
+(J) 15.2%",(I)
+mmlupro-822,business,"QUESTION1813) The Weekly Globe has a circulation of 352,579. Its rate is $1.18 per agate line.What is themillinerate?
+(A) $1.18
+(B) $352,579
+(C) $2.84
+(D) $3.35",(D)
+mmlupro-307,business,"QUESTION1818) The enforcement of company privacy is complex as corporations are somewhat __________, as there are few clear barriers to define their limits, it is difficult to _________ due to the number of individuals involved and much corporate activity takes place in ________.
+(A) Public spaces, Control information, Public spaces
+(B) Boundaryless, Maintain individual privacy, Private spaces
+(C) Public spaces, Maintain individual privacy, Private spaces
+(D) Boundaryless, Control information, Private spaces
+(E) Private spaces, Control information, Public spaces
+(F) Private spaces, Maintain individual privacy, Public spaces
+(G) Boundaryless, Maintain individual privacy, Public spaces
+(H) Public spaces, Control information, Private spaces
+(I) Boundaryless, Control information, Public spaces
+(J) Private spaces, Maintain individual privacy, Private spaces",(I)
+mmlupro-528,business,"QUESTION1823) What is the net cost of a $120 television set discounted at 30% and 20%?
+(A) $76.80
+(B) $70.40
+(C) $52.80
+(D) $50
+(E) $90
+(F) $96
+(G) $60
+(H) $84
+(I) $72
+(J) $67.20",(J)
+mmlupro-561,business,"QUESTION1824) Bob had debts totaling $25,000. When he went into bankruptcy, it was found that he had only $15,000 available to pay his creditors. How many cents on the dollar does Bob have to pay each creditor? How much money was paid to a creditor who had a claim for $4,500?
+(A) 65 cents on the dollar, $2,925
+(B) 66 cents on the dollar, $2,970
+(C) 80 cents on the dollar, $3,600
+(D) 75 cents on the dollar, $3,375
+(E) 40 cents on the dollar, $1,800
+(F) 55 cents on the dollar, $2,475
+(G) 70 cents on the dollar, $3,150
+(H) 60 cents on the dollar, $2,700
+(I) 50 cents on the dollar, $2,250
+(J) 30 cents on the dollar, $1,350",(H)
+mmlupro-782,business,"QUESTION1825) A stock was sold at a gain of 13.5 percent on its original cost. Find the percent the selling price is of the original cost.
+(A) 110%
+(B) 103.5%
+(C) 108.5%
+(D) 123.5%
+(E) 130.5%
+(F) 100%
+(G) 113.5%
+(H) 90.5%
+(I) 126.5%
+(J) 115%",(G)
+mmlupro-713,business,"QUESTION1829) Given the below information, what is the return on invested capital (to the nearest tenth of 1%) ? Net investments (December 31, 1966) $250,000 Net investments (December 31, 1967) $350,000 Net sales year ended December 31, 1967 $600,000 Net income year ended December 31, 1967 $ 25,000
+(A) 8.7%
+(B) 7.1%
+(C) 7.6%
+(D) 9.1%
+(E) 5.8%
+(F) 8.3%
+(G) 10.2%
+(H) 6.3%
+(I) 9.8%
+(J) 6.5%",(F)
+mmlupro-216,business,"QUESTION1831) Parks Wholesalers are offering a chain discount of 25-10-5% on sofas. What is an equivalent single discount for this series?
+(A) 36.5%
+(B) 30%
+(C) 50%
+(D) 34%
+(E) 32.5%
+(F) 25%
+(G) 40%
+(H) 37.5%
+(I) 38%
+(J) 35.875%",(J)
+mmlupro-497,business,"QUESTION1842) Replacing supply chains with _______ enhances the importance of product _______as well as a fundamental redesign of every activity a firm engages in that produces _______.
+(A) Supply loops, Reuse, Profit
+(B) Global production networks, Redesign, Profit
+(C) Supply loops, Recapture, Waste
+(D) Local production networks, Recapture, Waste
+(E) Local production networks, Redesign, Profit
+(F) Supply chains, Redesign, Profit
+(G) Global production networks, Reuse, Waste
+(H) Global production networks, Recapture, Waste
+(I) Supply loops, Redesign, Profit
+(J) Supply chains, Recapture, Waste",(C)
+mmlupro-175,business,"QUESTION1843) The owner of a small store plans on purchasing $1,500 worth of goods to be marked up 40% based on the selling price. Of this he will have purchased $200 worth of ""floor goods"", which will sell for $250. If he is to maintain the desired 40% markup on the total purchase, what markup % is needed on the balance of the purchases?
+(A) 43.75%
+(B) 41%
+(C) 50%
+(D) 45%
+(E) 39.5%
+(F) 38%
+(G) 47.5%
+(H) 46.5%
+(I) 40%
+(J) 42.22%",(J)
+mmlupro-308,business,"QUESTION1846) According to Mitchell et al (1997) ______, the perceived ability of a stakeholder to influence organisational action, ________ whether the organisation perceives the stakeholder's actions as desirable, proper and appropriate and ________, the immediacy of attention the stakeholder claims require, determine stakeholder ________.
+(A) Salience, Power, Urgency, Legitimacy
+(B) Legitimacy, Urgency, Salience, Power
+(C) Power, Legitimacy, Urgency, Salience
+(D) Urgency, Legitimacy, Power, Salience
+(E) Salience, Legitimacy, Power, Urgency
+(F) Salience, Urgency, Power, Legitimacy
+(G) Power, Legitimacy, Salience Urgency
+(H) Power, Salience, Legitimacy, Urgency
+(I) Legitimacy, Power, Urgency, Salience
+(J) Urgency, Power, Salience, Legitimacy",(C)
+mmlupro-444,business,"QUESTION1852) Let’s assume Mutual Fund A has an annualized return of 15% and a downside deviation of 8%. Mutual Fund B has an annualized return of 12% and a downside deviation of 5%. The risk-free rate is 2.5%. What is the Sortino ratio for Fund A?
+(A) 1.2
+(B) 0.8
+(C) 2.0
+(D) 1.0
+(E) 1.4
+(F) 0.95
+(G) 1.8
+(H) 2.3
+(I) 1.56
+(J) 2.5",(I)
+mmlupro-590,business,"QUESTION1853) JamesHigleydeposits $2,000 for 2 years in an account that pays 4% per year, compounded quarterly. How much will accumulate, assuming James does not withdraw any of the interest?
+(A) $2,128.64
+(B) $2,080.00
+(C) $2,081.60
+(D) $2,200.00
+(E) $2,100.00
+(F) $2,250.00
+(G) $2,191.82
+(H) $2,243.36
+(I) $2,165.71
+(J) $2,160.00",(I)
+mmlupro-248,business,"QUESTION1860) A $250 stove can be purchased under the installment plan for a $25 down-payment and 12 monthly payments of $20. What is the financing charge?
+(A) $20
+(B) $10
+(C) $45
+(D) $25
+(E) $50
+(F) $30
+(G) $35
+(H) $40
+(I) $15
+(J) $55",(I)
+mmlupro-438,business,"QUESTION1861) In conducting international market research, there are three types of equivalence. Which of the following is NOT one of the equivalences?
+(A) Functional equivalence.
+(B) Translation equivalence.
+(C) Conceptual equivalence.
+(D) Market equivalence.",(D)
+mmlupro-326,business,"QUESTION1868) Pinson's Wholesale Hardware Company is taking a year-end inventory of all merchandise on hand. Among the items to be counted are steel bolts. There are 44,000 of these bolts on hand by actual count on December 31. The purchase and inventory records reveal the following information: Quantity Cost per M January 1 (beginning inventory) 27,000 $6.00 March 12 purchase 50,000 $6.50 September 11 purchase 35,000 $7.00 December 3 purchase 40,000 $7.50 Find the value of the December 31 inventory by (a) the average cost method, (b) the FIFO method, and (c) the LIFO method.
+(A) Average cost: $310.00, FIFO: $360, LIFO: $260.00
+(B) Average cost: $275.50, FIFO: $305, LIFO: $245.00
+(C) Average cost: $320.00, FIFO: $370, LIFO: $270.00
+(D) Average cost: $285.00, FIFO: $335, LIFO: $235.00
+(E) Average cost: $350.00, FIFO: $400, LIFO: $300.00
+(F) Average cost: $305.00, FIFO: $355, LIFO: $255.00
+(G) Average cost: $298.76, FIFO: $328, LIFO: $272.50
+(H) Average cost: $400.00, FIFO: $450, LIFO: $350.00
+(I) Average cost: $250.00, FIFO: $300, LIFO: $200.00
+(J) Average cost: $290.00, FIFO: $340, LIFO: $240.00",(G)
+mmlupro-138,business,"QUESTION1874) If at the beginning of each month a deposit of $500 is made in an account that pays 8% compounded monthly, what will the final amount be after five years?
+(A) 39000.00
+(B) 40500.00
+(C) 33000.00
+(D) 35000.00
+(E) 36983.35
+(F) 40000.00
+(G) 31000.00
+(H) 34500.00
+(I) 42000.00
+(J) 38500.00",(E)
+mmlupro-593,business,"QUESTION1876) How much interest will George pay on a 6-month loan of $300 at 8% interest?
+(A) $26
+(B) $16
+(C) $12
+(D) $20
+(E) $10
+(F) $30
+(G) $22
+(H) $14
+(I) $24
+(J) $18",(C)
+mmlupro-616,business,"QUESTION1886) Harrison's Bookstore has an inventory with an estimated value of $500,000. They wish to insure it with a policy covering 70% of its value. If the insurance company charges $.50 per $100, what annual premium will Harrison's pay for its coverage?
+(A) $2,500
+(B) $1,600
+(C) $1,750
+(D) $2,000
+(E) $1,950
+(F) $1,250
+(G) $2,250
+(H) $1,350
+(I) $2,100
+(J) $1,500",(C)
+mmlupro-203,business,"QUESTION1889) What is the term for organisational development through a formally designed organisational structure?
+(A) Mechanistic
+(B) Processual
+(C) Formal
+(D) Strategic
+(E) Organic
+(F) Operational
+(G) Hierarchical",(A)
+mmlupro-816,business,"QUESTION1890) Punk Magazine has a circulation of 2,000,000. They charge $20,000 for a full page ad in their magazine. What is the cost per thousand for a single ad?
+(A) $20
+(B) $50
+(C) $15
+(D) $12
+(E) $8
+(F) $10
+(G) $30
+(H) $40
+(I) $25
+(J) $5",(F)
+mmlupro-473,business,"QUESTION1893) A store sells two items for $10 each. One item costs $5.25, while the other costs $6.50. What ratio of items at each price must be purchased in order to have an average markup based on the selling price of 40%?
+(A) 3 to 1
+(B) 4 to 3
+(C) 1 to 2
+(D) 3 to 2
+(E) 2 to 3
+(F) 2 to 5
+(G) 1 to 4
+(H) 1 to 3
+(I) 4 to 1
+(J) 5 to 3",(D)
+mmlupro-856,business,"QUESTION1904) Four high school and college friends started a business of remodeling and selling old automobiles during the summer. For this purpose they paid $600 to rent an empty barn for the summer. They obtained the cars from a dealer for $250 each, and it takes an average of $410 in materials to remodel each car. How many automobiles must the students sell at $1,440. each to obtain a gross profit of $7,000?
+(A) 12
+(B) 15
+(C) 11
+(D) 7
+(E) 16
+(F) 13
+(G) 8
+(H) 9
+(I) 10
+(J) 14",(I)
+mmlupro-635,business,"QUESTION1915) Calculate the future value of an ordinary annuity of $800 per year for 4 years at 5% rate of return.
+(A) 3724.6
+(B) 3056.3
+(C) 2500.0
+(D) 4100.0
+(E) 3000.0
+(F) 3448.1
+(G) 3650.0
+(H) 4000.0
+(I) 2890.0
+(J) 3200.0",(F)
+mmlupro-748,business,"QUESTION1920) Johnstown Mills manufactures cotton fabrics. Overhead is allocated to each department according to the ratio of total overhead to the total prime cost. During February, total direct labor costs came to $216,000 and the cost of materials to $84,000. The total overhead for the month was $45,000. Find the overhead percent of prime cost to be charged to each department. Then find the amount of overhead to be charged to the Design Department with a prime cost of $18,500.
+(A) 20%, $3,700
+(B) 22%, $4,070
+(C) 18%, $3,330
+(D) 30%, $5,550
+(E) 10%, $1,850
+(F) 25%, $4,625
+(G) 28%, $5,180
+(H) 15%, $2,775
+(I) 35%, $6,475
+(J) 12%, $2,220",(H)
+mmlupro-852,business,"QUESTION1922) BeinstockInc. received a 6-months note on May 17 for $1500 bearing interest at 6%. It was discounted at 8% on September 22. What were the proceeds?
+(A) $1500.00
+(B) $1510.77
+(C) $1600.00
+(D) $1525.77
+(E) $1485.00
+(F) $1545.00
+(G) $1550.00
+(H) $1530.50
+(I) $1575.77
+(J) $1490.00",(D)
+mmlupro-373,business,"QUESTION1929) Mr. Joseph Miles and Mr. Gary Rose are partners in a manufacturing company. Mr. Miles receives a salary of $600 a month, and the balance of the profits is to be divided equally. During their first year, profits were $6,000. How much did each receive?
+(A) Mr. Miles received $7,800 and Mr. Rose received $1,800
+(B) Mr. Miles received $3,600 and Mr. Rose received $2,400
+(C) Mr. Miles received $6,000 and Mr. Rose received $600
+(D) Mr. Miles received $6,600 and Mr. Rose lost $600
+(E) Mr. Miles received $8,400 and Mr. Rose received $2,400
+(F) Mr. Miles received $9,000 and Mr. Rose received $3,000
+(G) Mr. Miles received $4,800 and Mr. Rose received $1,200
+(H) Mr. Miles received $5,400 and Mr. Rose received $600
+(I) Mr. Miles received $7,200 and Mr. Rose lost $600
+(J) Mr. Miles received $7,200 and Mr. Rose received $600",(D)
+mmlupro-281,business,"QUESTION1932) The distributors of oil from theMoloRepublic are willing to buy 60-p barrels per day, when p = dollars per barrel. The Republic's officials are willing to supply (p^2 / 10) barrels per day. i) What is the equilibrium price of oil? ii) How many barrels will be sold at the equilibrium price?
+(A) Equilibrium price is 18 dollars, Number of barrels sold is 54 per day
+(B) Equilibrium price is 12 dollars, Number of barrels sold is 72 per day
+(C) Equilibrium price is 10 dollars, Number of barrels sold is 70 per day
+(D) Equilibrium price is 8 dollars, Number of barrels sold is 64 per day
+(E) Equilibrium price is 25 dollars, Number of barrels sold is 50 per day
+(F) Equilibrium price is 40 dollars, Number of barrels sold is 10 per day
+(G) Equilibrium price is 30 dollars, Number of barrels sold is 50 per day
+(H) Equilibrium price is 15 dollars, Number of barrels sold is 45 per day
+(I) Equilibrium price is 5 dollars, Number of barrels sold is 30 per day
+(J) Equilibrium price is 20 dollars, Number of barrels sold is 40 per day",(J)
+mmlupro-777,business,"QUESTION1937) A pair of hiking boots costs $25 to produce. The Sure-grip Shoe Co. wishes to sell these booths for 15 percent more than they cost to produce. What is the manufacturer's increase over the cost?
+(A) $6.25
+(B) $7.00
+(C) $5.00
+(D) $2.50
+(E) $4.50
+(F) $2.25
+(G) $1.25
+(H) $4.00
+(I) $3.50
+(J) $3.75",(J)
+mmlupro-864,business,"QUESTION1940) Robert Rogers is a real estate salesman whose commission is 3.5% of his sales. He is married and claims three exemptions. Last month his sales were $256,225. What were Robert's gross earnings, standard deductions, and net earnings?
+(A) $8,967.88, $2,586.84, $7,381.04
+(B) $9,217.88, $2,586.84, $6,631.04
+(C) $8967.88, $2586.84, $6381.04
+(D) $9,000.00, $2,586.84, $6,413.16
+(E) $8967.88, $2075.67, $6381.04
+(F) $8,900.00, $2,075.67, $6,824.33
+(G) $256,225, $2075.67, $6381.04
+(H) $256,225, $2586.84, $6381.04
+(I) $8,967.88, $3,000.00, $5,967.88
+(J) $8,967.88, $2,500.00, $6,467.88",(C)
+mmlupro-384,business,"QUESTION1946) The public always holds the fraction C = (1 / 21) of its M (money supply) in cash and d = (20 / 21) of M in demand deposits, D. The bank is required by law to always have available a reserve ratio, r, of 1/5 of its deposits for withdrawal by bank customers. Verify that if D increases a) the change in the money supply, \DeltaM, will' be [1 / {(1 / 21) + [(1/5) × (20 / 21)]}] = (21 / 5)\DeltaD, b) the change in demand deposits will be = 4\DeltaD , and c) the change in cash will be .195 \DeltaD.
+(A) (21 / 5) \DeltaD, 4\DeltaD, .2\DeltaD
+(B) (21 / 9) \DeltaD, 8\DeltaD, .15\DeltaD
+(C) (21 / 3) \DeltaD, 7\DeltaD, .5\DeltaD
+(D) (21 / 6) \DeltaD, 3\DeltaD, .1\DeltaD
+(E) (21 / 4) \DeltaD, 5\DeltaD, .3\DeltaD
+(F) (21 / 10) \DeltaD, 10\DeltaD, .05\DeltaD
+(G) (21 / 8) \DeltaD, 6\DeltaD, .25\DeltaD
+(H) (21 / 11) \DeltaD, 1\DeltaD, .45\DeltaD
+(I) (21 / 2) \DeltaD, 9\DeltaD, .35\DeltaD
+(J) (21 / 7) \DeltaD, 2\DeltaD, .4\DeltaD",(A)
+mmlupro-609,business,"QUESTION1948) Mr. James is in the 50% income tax bracket. He can either buy, at par value, corporate bonds which yield 8% interest, ormunicipal bonds which yield 4(1/2)% interest. Which is the wiserinvestment?
+(A) corporate bonds with a different interest rate
+(B) municipal bonds with an additional state tax benefit
+(C) municipal bonds after considering potential changes in tax-exempt status
+(D) municipal bonds
+(E) both municipal and corporate bonds
+(F) real estate investment trusts as an alternative investment
+(G) corporate bonds
+(H) corporate bonds after considering a potential tax reform
+(I) neither municipal nor corporate bonds
+(J) investing in stocks instead",(D)
+mmlupro-287,business,"QUESTION1951) An automobile that cost $3,000 four years ago is now worth $1,000. What is the average yearly depreciation?
+(A) $300
+(B) $2,000
+(C) $250
+(D) $1,000
+(E) $800
+(F) $400
+(G) $500
+(H) $600
+(I) $750
+(J) $1,250",(G)
+mmlupro-562,business,"QUESTION1960) The Daily Beetle has a circulation of 400,000. If the newspaper'srate is $1.20 per agate line, find themillinerate.
+(A) $5.00
+(B) $2.50
+(C) $1.80
+(D) $2.80
+(E) $1.20
+(F) $6.00
+(G) $3.00
+(H) $4.00
+(I) $3.50
+(J) $4.50",(G)
+mmlupro-405,business,"QUESTION1961) A city has a tax budget totaling $2,455,335. The tax rate is comprised of 52$ per $100 for construction, 31$ per $100 for general health and welfare and $1.42 per $100 for education. What is the assessed valuation of the taxable property?
+(A) $245,533,500
+(B) $54,563,000
+(C) $2,455,335
+(D) $12,276,675
+(E) $4,500,000
+(F) $220,000,000
+(G) $5,000,000
+(H) $1,091,260
+(I) $2,250,000
+(J) $109,126,000",(J)
+mmlupro-768,business,"QUESTION1970) consider a forward contract on a non-dividend paying stock that matures in 6 months. The current stock price is $50 and the 6-month interest rate is 4% per annum. What is the forward price, F.
+(A) 52.0
+(B) 51.0
+(C) 48.0
+(D) 50.0
+(E) 54.0
+(F) 49.0
+(G) 55.0
+(H) 50.5
+(I) 47.5
+(J) 53.0",(B)
+mmlupro-832,business,"QUESTION1972) Clare manages a piano store. Her utility function is given by Utility = w - 100, where w is the total of all monetary payments to her and 100 represents the monetary equivalent of the disutility of exerting effort to run the store. Her next best alternative to managing the store gives her zero utility. The store's revenue depends on random factors, with an equal chance of being $1,000 or $400. If shareholders offered to share half of the store's revenue with her, what would her expected utility be?
+(A) 300
+(B) 225
+(C) 100
+(D) 450
+(E) 350
+(F) 250
+(G) 150
+(H) 200
+(I) 500
+(J) 400",(F)
+mmlupro-757,business,"QUESTION1973) These goods are bought infrequently, used repeatedly, and involve a reasonably high level of consumer risk:
+(A) Staple goods.
+(B) Specialty goods.
+(C) Luxury goods.
+(D) Perishable goods.
+(E) Impulse goods.
+(F) Durable goods.
+(G) Non-durable goods.
+(H) Services.
+(I) Unsought goods.
+(J) Complementary goods.",(F)
+mmlupro-511,business,"QUESTION1975) For a $1,000 investment, what is the future value of the investment if the interest rate is 8% compounded annually for 3 years?
+(A) 1400.00
+(B) 1152.00
+(C) 1188.00
+(D) 1261.00
+(E) 1259.71
+(F) 1100.00
+(G) 1200.00
+(H) 1350.00
+(I) 1320.00
+(J) 1300.00",(E)
+mmlupro-321,business,"QUESTION1977) Suppose there are 100 identical firms in a perfectly competitive industry. Each firm has a short-run total cost function of the form C(q) = \frac{1}{300}q^3 + 0.2q^2 + 4q + 10. Suppose market demand is given by Q = -200P + 8,000. What will be the short-run equilibrium price?
+(A) 25
+(B) 28
+(C) 30
+(D) 50
+(E) 20
+(F) 15
+(G) 35
+(H) 45
+(I) 10
+(J) 40",(A)

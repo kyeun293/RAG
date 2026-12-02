@@ -1,0 +1,16 @@
+manifest domains: {'Law': 1675, 'Psychology': 1269, 'Business': 1246, 'Philosophy': 1109, 'History': 283}
+[Law] 1675 docs -> 15972 chunks (unreadable raw files: 0, no content: 0)
+[Law] BM25: 50584 terms x 15972 chunks, nnz=1206975
+[Law] embedding 15972 chunks
+  embedded 2048/15972 (13%), 65s
+  embedded 4096/15972 (26%), 185s
+  embedded 6144/15972 (38%), 305s
+  embedded 8192/15972 (51%), 424s
+  embedded 10240/15972 (64%), 543s
+  embedded 12288/15972 (77%), 662s
+  embedded 14336/15972 (90%), 728s
+  embedded 15972/15972 (100%), 846s
+  vecs.npy: 15972 x 1024
+[Law] graph: 1675 articles, 18 hubs
+[Law] title_vecs.npy: (1675, 1024) (0 reused)
+done -> index/filtered
