@@ -26,7 +26,8 @@ from tree import path_of
 FORMULATOR_SYSTEM = """You plan retrieval from a library of college textbooks (psychology, philosophy, law and government, business/economics/accounting/finance, history). Do NOT answer the question. Output JSON only:
 {"domain": one of "law" | "psychology" | "business" | "philosophy" | "history",
  "concepts": [up to 6 key terms, theories, people, cases or events a textbook index would list],
- "queries": [up to 3 short search queries for the textbook passages needed to decide between the options]}"""
+ "queries": [up to 3 short search queries for the textbook passages needed to decide between the options],
+ "qtype": "calculation" if answering mainly requires numeric computation (finance, accounting, statistics, economics formulas), otherwise "concept"}"""
 
 ANSWER_SYSTEM = """You are an expert answering a multiple-choice exam question.
 Retrieved textbook passages are given as background; they may be incomplete or only partly relevant. Use them when they apply, otherwise rely on your own expert knowledge.
@@ -34,6 +35,12 @@ Retrieved textbook passages are given as background; they may be incomplete or o
 - Compare the options carefully and eliminate wrong ones.
 - Exactly one option is correct. Never answer "none" or "cannot be determined": if the passages do not settle it, pick the most plausible option from your own knowledge.
 Reason concisely, then finish with exactly one final line: [ANSWER]: (X)"""
+
+CALC_SYSTEM = """You are an expert solving a quantitative multiple-choice exam question.
+- Identify the formula or method, define each variable from the question, then compute step by step, keeping units and enough decimal places.
+- Re-check the arithmetic once, then match the result to the closest option.
+- Exactly one option is correct.
+Finish with exactly one final line: [ANSWER]: (X)"""
 
 LLM_ONLY_SYSTEM = """You are an expert answering a multiple-choice exam question.
 - For calculations, write out each step.
@@ -109,6 +116,10 @@ class BookRetriever:
         for k, s in enumerate(self.section):
             self.sec_index.setdefault(s, []).append(k)
         self.domain = np.array([self.tree[i]["domain"] for i in self.ids])
+        self.terms = None
+        if os.path.exists(P("terms.json")) and os.path.exists(P("term_vecs.npz")):
+            from terms import TermGraph
+            self.terms = TermGraph(self.tree)
 
     # ---- Formulator ----------------------------------------------------------
     def formulate(self, prompt, budget):
@@ -119,20 +130,26 @@ class BookRetriever:
         dom = plan.get("domain") if plan.get("domain") in config.DOMAINS else None
         concepts = [str(e) for e in plan.get("concepts", []) if str(e).strip()][:6]
         queries = [str(s) for s in plan.get("queries", []) if str(s).strip()][:3]
-        return {"domain": dom, "concepts": concepts, "queries": queries}
+        qtype = "calculation" if str(plan.get("qtype", "")).lower().startswith("calc") else "concept"
+        return {"domain": dom, "concepts": concepts, "queries": queries, "qtype": qtype}
 
     # ---- full pipeline -------------------------------------------------------
-    def retrieve(self, prompt, budget, use_formulator=True):
+    def retrieve(self, prompt, budget, use_formulator=True, plan=None, use_terms=False):
         stem, options = split_question(prompt)
-        plan = (self.formulate(prompt, budget) if use_formulator
-                else {"domain": None, "concepts": [], "queries": []})
+        if plan is None:
+            plan = (self.formulate(prompt, budget) if use_formulator
+                    else {"domain": None, "concepts": [], "queries": []})
+        use_terms = use_terms and self.terms is not None
 
         # Text_Reasoning: option-aware dense + lexical
         stem_q = stem[-2000:]
         queries = [stem_q] + [f"{stem_q[-600:]}\n{o}" for o in options] + plan["queries"]
         if plan["concepts"]:
             queries.append(", ".join(plan["concepts"]))
-        qv = _unit(llm.embed(queries, config.EMBED_QUERY_MODEL))
+        n_q = len(queries)
+        extra = plan["concepts"] if use_terms else []
+        allv = _unit(llm.embed(queries + extra, config.EMBED_QUERY_MODEL))
+        qv, cv = allv[:n_q], allv[n_q:]
         sims = self.vecs @ qv.T                         # (N, Q)
         dense = 0.5 * sims[:, 0] + 0.5 * sims.max(1)    # stem + best query
         lex = self.bm25.scores(" ".join([stem] + options + plan["concepts"] + plan["queries"]))
@@ -154,7 +171,15 @@ class BookRetriever:
         pool = {int(k) for k in np.argsort(-text)[:config.DENSE_POOL]}
         for s in top_secs:
             pool |= set(self.sec_index[s])
-        cands = {self.ids[k]: (sec_scores.get(self.section[k], 0.0) / hi, float(text[k]))
+        # Graph_Reasoning (term graph): key terms matched by concepts/options -> defining chunks
+        graph, hits = {}, {}
+        if use_terms:
+            hits = self.terms.match(plan["concepts"], options, stem, cv)
+            graph = self.terms.scores(hits, plan["domain"])
+            pool |= {self.pos[c] for c in sorted(graph, key=graph.get, reverse=True)[:config.TERM_POOL]
+                     if c in self.pos}
+        cands = {self.ids[k]: (max(sec_scores.get(self.section[k], 0.0) / hi,
+                                   graph.get(self.ids[k], 0.0)), float(text[k]))
                  for k in pool}
 
         # Skyline_Ranker, then fill by combined score
@@ -181,6 +206,8 @@ class BookRetriever:
             out.append(n)
             size += t
         trace = {"plan": plan, "skyline": len(sky),
+                 "terms": {self.terms.surface.get(k, k): round(w, 2) for k, w in
+                           sorted(hits.items(), key=lambda kv: -kv[1])[:8]} if hits else {},
                  "nodes": [{"id": n, "path": path_of(self.tree, n, short=True),
                             "tree": round(cands[n][0], 3), "text": round(cands[n][1], 3)}
                            for n in out]}
@@ -305,6 +332,24 @@ def answer(retriever, prompt, letters, budget, mode="bookrag"):
         raw = judge(retriever, prompt, letters, budget, raw_llm, raw_rag,
                     [n["id"] for n in trace["nodes"]])
         trace["judged"] = True
+        return raw, trace
+    if mode == "routed":    # question-type routing + term graph (<= 2 calls)
+        if re.search(config.PASSAGE_RE, prompt, re.I):        # source excerpt: closed-book
+            raw, _ = answer(retriever, prompt, letters, budget, mode="llm")
+            return raw, {"route": "passage"}
+        plan = retriever.formulate(prompt, budget)
+        if plan["qtype"] == "calculation":
+            raw = llm.chat([{"role": "system", "content": CALC_SYSTEM},
+                            {"role": "user", "content": f"Question:\n{prompt}\n\nValid options: {valid}"}],
+                           budget=budget)
+            return raw, {"route": "calculation", "plan": plan}
+        nids, plan, trace = retriever.retrieve(prompt, budget, plan=plan, use_terms=True)
+        trace["route"] = "concept"
+        context = retriever.render(nids)
+        raw = llm.chat([{"role": "system", "content": ANSWER_SYSTEM},
+                        {"role": "user", "content":
+                         f"Textbook passages:\n{context}\n\nQuestion:\n{prompt}\n\nValid options: {valid}"}],
+                       budget=budget)
         return raw, trace
     if mode == "llm":
         raw = llm.chat([{"role": "system", "content": LLM_ONLY_SYSTEM},

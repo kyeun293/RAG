@@ -27,7 +27,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", default="../data/mmlu_pro_subset.csv")
     ap.add_argument("--output", default=None)
-    ap.add_argument("--mode", default="bookrag", choices=["bookrag", "no-formulator", "llm", "arbiter", "verify"])
+    ap.add_argument("--mode", default="bookrag", choices=["bookrag", "no-formulator", "llm", "arbiter", "verify", "routed"])
     ap.add_argument("--per-category", type=int, default=None,
                     help="stratified sample: first N questions per category (seeded shuffle)")
     ap.add_argument("--limit", type=int, default=None)

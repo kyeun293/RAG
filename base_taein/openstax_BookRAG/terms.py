@@ -102,7 +102,7 @@ class TermGraph:
 
     def match(self, concepts, options, stem, concept_vecs=None):
         """-> {term key: weight}. exact concept 1.0 | embedding >= sim floor (sim) |
-        verbatim multi-word term in an option 0.8 / in the stem 0.6 (single words x0.5)."""
+        verbatim term in an option 0.8 (single words x0.5) / multi-word term in the stem 0.6."""
         hits = {}
 
         def put(k, w):
@@ -116,9 +116,9 @@ class TermGraph:
                 for i in np.argsort(-sims[:, j])[:3]:
                     if sims[i, j] >= config.TERM_MATCH_SIM:
                         put(self.keys[i], float(sims[i, j]))
-        for src, w in [(" ".join(options), 0.8), (stem, 0.6)]:
+        for src, w, single in [(" ".join(options), 0.8, True), (stem, 0.6, False)]:
             for g in self._ngrams(src):
-                if g in self.terms:
+                if g in self.terms and (" " in g or single):   # stem: multi-word terms only
                     put(g, w if " " in g else 0.5 * w)
         return hits
 
