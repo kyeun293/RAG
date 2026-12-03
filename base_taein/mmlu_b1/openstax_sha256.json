@@ -1,0 +1,197 @@
+{
+ "source": "Drive corpus/openstax/README.md (2026-12-03)",
+ "books": {
+  "american-government-4e": {
+   "uuid": "cf61aefd-61e9-4bee-8340-db083e1898d9",
+   "version": "1b83d64",
+   "pages": 204,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 5960252,
+   "sha256": "3beb380a06a0819008a2febc0a7325ac5041f059881f19da9e29c951458221df"
+  },
+  "business-law-i-essentials-2e": {
+   "uuid": "1e22d1f5-bfd0-4e4e-bbb1-71452f363d19",
+   "version": "0502c9f",
+   "pages": 90,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 1149219,
+   "sha256": "d914207dbee3bd124e31c11009ba50cc05eff8970d49b87a8cb345a361af63fa"
+  },
+  "introduction-intellectual-property": {
+   "uuid": "1b4ee0ce-ee89-44fa-a5e7-a0db9f0c94b1",
+   "version": "6dad547",
+   "pages": 65,
+   "license": "CC BY 4.0",
+   "bytes": 1463338,
+   "sha256": "cd6b7754d86fbfde59cd4624c08c43053ade530a0b73928f87c1146b3231a564"
+  },
+  "introduction-political-science": {
+   "uuid": "89060098-2918-4037-8ebe-d90622d7a6bf",
+   "version": "1550a68",
+   "pages": 173,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 6120627,
+   "sha256": "6b6748f96ceed30e13e3e5c2d1468b8a94d855fde2306b123abc5329766951ed"
+  },
+  "introduction-behavioral-neuroscience": {
+   "uuid": "44175f46-f8f3-41e4-ab0d-35c454db6db8",
+   "version": "6164a76",
+   "pages": 221,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 6903730,
+   "sha256": "fde70d9e2f4f1a0c257618315f79a86d0ba4f9e77d173068d7735b17fc2aaaba"
+  },
+  "introduction-sociology-3e": {
+   "uuid": "746f171e-0d6a-4ef2-b69d-367880872f4a",
+   "version": "ab8839c",
+   "pages": 243,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4363882,
+   "sha256": "7460817dad64f3997fbd60613b94d10527a5ee94b2dae33e0cbf1ebdeebd45bd"
+  },
+  "lifespan-development": {
+   "uuid": "03481f82-baf1-407d-9bac-e614dae0a694",
+   "version": "447a1bf",
+   "pages": 220,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 8723092,
+   "sha256": "cf9a0f7cb654eb988447e7d05aea2a3568f1ebd391838276b383be3357498b5d"
+  },
+  "psychology-2e": {
+   "uuid": "06aba565-9432-40f6-97ee-b8a361f118a8",
+   "version": "de7e40c",
+   "pages": 187,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4898639,
+   "sha256": "dad40c32c82c6fa90e3aead292fd714085e92952e0f7e6447c2177a615d81786"
+  },
+  "business-ethics": {
+   "uuid": "914ac66e-e1ec-486d-8a9c-97b0f7a99774",
+   "version": "eab8fda",
+   "pages": 113,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 2958836,
+   "sha256": "84ba060d908682d3a88cde9e83cbd0ad6cb0b352aa78e2888ae1a7e351088fd8"
+  },
+  "entrepreneurship": {
+   "uuid": "d380510e-6145-4625-b19a-4fa68204b6b1",
+   "version": "a299e6d",
+   "pages": 170,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4986760,
+   "sha256": "c08c6f098364572f6b8ec9011a755869041e44c68ac76653ae292bb5de22d50f"
+  },
+  "introduction-business-2e": {
+   "uuid": "71e876a1-22c3-4259-be71-f32796a23e8c",
+   "version": "78c9e7a",
+   "pages": 267,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4840408,
+   "sha256": "df782f4f14759f4c57aedabf227765120ad0269060949cc2b7cd3ed0caae72a2"
+  },
+  "introductory-business-statistics-2e": {
+   "uuid": "547026cb-a330-4809-94bf-126be5f62381",
+   "version": "1f6a358",
+   "pages": 169,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 5675502,
+   "sha256": "101f65badafe8629ed7726883c5ffacb47a591b44aacefb5f28addb9b7ead7ed"
+  },
+  "organizational-behavior": {
+   "uuid": "2d941ab9-ac5b-4eb8-b21c-965d36a4f296",
+   "version": "f2b7496",
+   "pages": 234,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4025775,
+   "sha256": "e293adc15c0aac59c47fdd62a02b1b0224fd99e20a4d49af7a3f975d8011a2b3"
+  },
+  "principles-financial-accounting": {
+   "uuid": "9ab4ba6d-1e48-486d-a2de-38ae1617ca84",
+   "version": "2165bf6",
+   "pages": 260,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 6772438,
+   "sha256": "fe9187c9d8fb875aa9889379013d1c3c3db3cc4b83a71d126557577e90dd0032"
+  },
+  "principles-managerial-accounting": {
+   "uuid": "920d1c8a-606c-4888-bfd4-d1ee27ce1795",
+   "version": "2165bf6",
+   "pages": 206,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4955290,
+   "sha256": "3fddb589b1a1c49fc04cce0279995e18d3e6677b98cfe7f50cb661b3802fdb34"
+  },
+  "principles-economics-3e": {
+   "uuid": "4c34671f-b057-4918-8796-38ca1b2f4151",
+   "version": "d5cadb4",
+   "pages": 419,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 7324690,
+   "sha256": "e87934480c09afd85f895b3d8c060a66b0532bb61351677f298be441ae645fef"
+  },
+  "principles-finance-2e": {
+   "uuid": "b8bda7b2-debc-47eb-8372-2639d8ef8b03",
+   "version": "e3e5135",
+   "pages": 261,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 5390453,
+   "sha256": "4267f6c27c1a22a200239285833ff1f5313d2b2639f01e95c96f00bba62ffbeb"
+  },
+  "principles-management": {
+   "uuid": "c3acb2ab-7d5c-45ad-b3cd-e59673fedd4e",
+   "version": "f2b7496",
+   "pages": 240,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4010396,
+   "sha256": "9e6d84b846b1a28fdf20895485e016275baf5ac4abd1cdb3ee19a9e85d086b13"
+  },
+  "principles-marketing": {
+   "uuid": "2731eee8-0eb1-4d80-ae83-01b4af642ff6",
+   "version": "c9cc191",
+   "pages": 311,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 7121398,
+   "sha256": "b584e49788ff065640a2f65d849fcf50dd81f78d827609ceb48661c6b8a04792"
+  },
+  "introduction-philosophy": {
+   "uuid": "fe58be6f-3b61-4e16-b3b6-db6924f0b2f2",
+   "version": "f1c2fbd",
+   "pages": 126,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 3129852,
+   "sha256": "4c6187696da3662e567bcdda5a2dffcae07070db216806ab99b85604c951f604"
+  },
+  "introduction-anthropology": {
+   "uuid": "cf0085c6-528c-4101-ad26-19c612c5a2fa",
+   "version": "52021fd",
+   "pages": 201,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 4850146,
+   "sha256": "6a3bdab738180ee1fd3660936abb748b4abb10947f01858bbca3977dcd39a985"
+  },
+  "us-history": {
+   "uuid": "a7ba2fb8-8925-4987-b182-5f4429d48daa",
+   "version": "4ec6fca",
+   "pages": 338,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 5895320,
+   "sha256": "888969d2d084bd88677a4a62e8c1e89cc1735f480fdeae9fbefb0d4b84a4f13c"
+  },
+  "world-history-volume-1": {
+   "uuid": "685e3163-1032-4529-bb3a-f97a54407214",
+   "version": "0cd2916",
+   "pages": 171,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 6931701,
+   "sha256": "1afbf0a20af86897a15903c7ad00fcbfde7e812f79635d7ff2df0e12c75dbc99"
+  },
+  "world-history-volume-2": {
+   "uuid": "685e3163-1032-4529-bb3a-f97a54412704",
+   "version": "0cd2916",
+   "pages": 156,
+   "license": "CC BY-NC-SA 4.0",
+   "bytes": 6782904,
+   "sha256": "814023ffd508cc242e3938a8875978af8f24b08e27de3ea4e120a73270349814"
+  }
+ }
+}
