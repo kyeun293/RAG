@@ -146,4 +146,10 @@ B0 = yeeun `openstax_BookRAG/logs/resp_mmlu_pro_full_llm.jsonl`(65.5%). 차이�
 - 파싱 실패는 검색 passage가 맞지 않을 때 보기를 고르지 않고 `[ANSWER]: None of the above (insufficient context)`처럼
   답한 경우다(B0는 5건). system prompt의 "otherwise rely on your own expert knowledge"에도 생긴다. B1은 튜닝하지 않으므로 기록만 한다.
 
-B0 실행 간 변동은 yeeun `--mode llm` 재실행으로 확인 중이다.
+B0 실행 간 변동(yeeun `d5a7244` `--mode llm`을 수정 없이 재실행, 2026-12-04, worker 6):
+- 재실행도 65.5%. 그러나 240문항(12%)의 정오가 바뀌었다(120↔120). 분야별로는 최대 3.7%p 움직였다
+  (Psychology 73.2 → 77.0, McNemar p=0.017). 같은 설정에서도 분야별 3~4%p 차이와 p<0.05가 우연히 나온다.
+- 따라서 B1의 문항별 "도움/손해"(B1-T 168/237) 중 상당수는 실행 간 변동이며, 둘 중 나은 쪽을 고른 상한(74%)은
+  과대평가다. 재실행 B0 기준 비교도 원래 B0 기준과 같은 결론이다(B1-T −3.5, p=0.0005; B1-W −2.2, p=0.032;
+  B1-TW −1.5, p=0.16).
+- 재실행 파일은 `RAG_yeeun/base_taein/openstax_BookRAG/{results,logs}/resp_mmlu_pro_full_llm_rerun1.*`(yeeun 브랜치에는 커밋하지 않음).
