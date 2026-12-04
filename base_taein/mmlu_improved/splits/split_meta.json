@@ -1,0 +1,30 @@
+{
+ "input": "../data/mmlu_pro_subset.csv",
+ "input_sha256": "66c6ab8517de7ee534963762b28c661a133e423b7f3899141d44bd17d0c41fab",
+ "seed": 20261204,
+ "n_dev": 500,
+ "n_test": 1477,
+ "per_category": {
+  "business": {
+   "dev": 101,
+   "test": 299
+  },
+  "history": {
+   "dev": 96,
+   "test": 281
+  },
+  "law": {
+   "dev": 101,
+   "test": 299
+  },
+  "philosophy": {
+   "dev": 101,
+   "test": 299
+  },
+  "psychology": {
+   "dev": 101,
+   "test": 299
+  }
+ },
+ "split_sha256": "c60df2c59fcdbd9c916fcd51b33c39d254470982669d881680808444165e1b79"
+}
