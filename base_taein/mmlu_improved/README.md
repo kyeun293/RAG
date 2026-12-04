@@ -40,7 +40,7 @@ dev와 test의 차이는 표본오차(dev 약 ±2%p) 안이다. 결과를 보고
 
 ### B0 다수결, dev 500, N=3, temperature {0, 0.7, 1.0} (12/04)
 
-실행: `logs/run_b0_temps_dev.sh`, 커밋 전 작업 트리(`b62eb17` + 이 폴더). 실행당 약 15분, 오류 0, fallback 0, 파싱 실패 샘플 4/4/7개(1,500개 중), 최대 api_attempts 5.
+실행: `logs/run_b0_temps_dev.sh`, 커밋 전 작업 트리(`b62eb17` + 이 폴더). 실행 코드는 커밋 `c3d7102`과 같다. 로그 meta의 `git_commit`은 `b62eb17`로 남았는데, mmlu_b1의 `git_commit()`이 `mmlu_b1/` 폴더 변경만 검사하기 때문이다(아래 B1-TW 실행도 같음). 실행당 약 15분, 오류 0, fallback 0, 파싱 실패 샘플 4/4/7개(1,500개 중), 최대 api_attempts 5.
 
 | T | 1st | mean1 | vote | oracle | unanim | vote − B0 [95% CI], McNemar p | vote − B0 재실행 |
 |---|---:|---:|---:|---:|---:|---|---|
