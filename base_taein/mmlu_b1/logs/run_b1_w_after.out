@@ -1,0 +1,4 @@
+[2026-12-04 12:55:50] waiting for B1-T (pid 80942)
+[2026-12-04 13:03:30] B1-T rows=1977;   LLM calls/question: max 1, mean 1.00; fallbacks 18; errors 0; parse failures 18; max api_attempts 2
+[2026-12-04 13:03:30] B1-W start
+[2026-12-04 13:23:41] B1-W exit 0

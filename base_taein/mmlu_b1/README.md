@@ -121,5 +121,27 @@ airlab에서 확인한 것 (2026-12-03, Python 3.10, pypdfium2 5.15.2, pandas 2.
 - Wiki 인덱스: 문서 22,068개 → 청크 988,535개, 약 6시간 10분(재시작 없음). 벡터 4.05GB, NaN 없음, 모두 정규화.
 - 비용: 임베딩(교재+Wiki 인덱스, 확인 호출 포함) 합계 $2.64. `solar-mini4` 채팅은 0원으로 청구됨.
 
+## 결과 (1,977문항, `../data/mmlu_pro_subset.csv`)
+
+코드 커밋 `2a2ddcf`. `meta.json`의 `-dirty`는 실행이 만든 로그 파일(untracked) 때문이며 코드 변경은 없다.
+B0 = yeeun `openstax_BookRAG/logs/resp_mmlu_pro_full_llm.jsonl`(65.5%). 차이는 `compare.py`(대응 bootstrap 95% CI, McNemar).
+
+| 실행 | 정확도 | B0 대비 | 95% CI | McNemar p | 파싱 실패(fallback) | 오류 |
+|---|---:|---:|---|---:|---:|---:|
+| B1-T (`results/b1_t.csv`) | 62.0% | −3.5 | [−5.5, −1.6] | 0.0007 | 18 | 0 |
+| B1-W (`results/b1_w.csv`) | 63.3% | −2.2 | [−4.1, −0.3] | 0.034 | 9 | 0 |
+
+| 분야 | B0 | B1-T | B1-W |
+|---|---:|---:|---:|
+| Business (400) | 80.2 | 76.0 | 76.5 |
+| History (377) | 60.5 | 57.8 | 51.5 |
+| Law (400) | 48.5 | 46.2 | 51.7 |
+| Philosophy (400) | 64.8 | 57.8 | 61.0 |
+| Psychology (400) | 73.2 | 72.0 | 75.2 |
+
+- 모든 실행에서 문항당 LLM 1회. B1-T 대 B1-W 차이 +1.3%p는 유의하지 않다(p=0.22).
+- 파싱 실패는 검색 passage가 맞지 않을 때 보기를 고르지 않고 `[ANSWER]: None of the above (insufficient context)`처럼
+  답한 경우다(B0는 5건). system prompt의 "otherwise rely on your own expert knowledge"에도 생긴다. B1은 튜닝하지 않으므로 기록만 한다.
+
 아직 확인하지 않은 것:
-- B1-T 1,977문항, B1-W, B1-TW.
+- B1-TW.

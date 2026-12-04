@@ -1,0 +1,44 @@
+{
+ "started": "2026-12-04T12:44:32+0900",
+ "git_commit": "2a2ddcfb81bef849371cccd05d08f74bfafd1c0c-dirty",
+ "args": {
+  "kb": "textbooks",
+  "input": "../data/mmlu_pro_subset.csv",
+  "output": "results/b1_t.csv",
+  "k": 5,
+  "limit": null,
+  "log": null,
+  "workers": 8,
+  "resume": false,
+  "textbooks_index": null,
+  "wiki_index": null
+ },
+ "input_rows": 1977,
+ "chat_model": "solar-mini4-260922",
+ "max_tokens": 4096,
+ "temperature": 0,
+ "reasoning_effort": "none",
+ "query_embed_model": "solar-embedding-2-query",
+ "top_k": 5,
+ "system_prompt": "You are an expert answering a multiple-choice exam question.\n- For calculations, write out each step.\n- Compare the options carefully and eliminate wrong ones.\nReason concisely, then finish with exactly one final line: [ANSWER]: (X)\nRetrieved passages are given as background; they may be incomplete or only partly relevant. Use them when they apply, otherwise rely on your own expert knowledge.",
+ "system_prompt_sha256": "0c44da9dfaf103a12aef455c0ab82471ca6d6bfbab66825a9f166b6416062a60",
+ "indexes": {
+  "textbooks": {
+   "kb": "textbooks",
+   "docs_file": "/home/airlab/nlp_rag_project/RAG/base_taein/mmlu_b1/data/docs_textbooks.jsonl",
+   "docs_sha256": "666881055c3ddffeb57cb104a63143c4707400b84b30a01f2b9a65b14efb5ab9",
+   "limit_docs": null,
+   "chunks_sha256": "6a783dfad21e89c9df3f5274c6964caa01f35c057e156e750bb4c849afa982cd",
+   "n_docs": 48,
+   "n_chunks": 173301,
+   "chunk_size": 500,
+   "chunk_overlap": 100,
+   "embed_model": "solar-embedding-2-passage",
+   "embed_batch": 32,
+   "shard_size": 4096,
+   "status": "complete",
+   "dim": 1024,
+   "completed": "2026-12-04T00:16:59+0900"
+  }
+ }
+}
