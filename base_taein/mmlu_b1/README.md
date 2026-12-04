@@ -152,4 +152,9 @@ B0 실행 간 변동(yeeun `d5a7244` `--mode llm`을 수정 없이 재실행, 20
 - 따라서 B1의 문항별 "도움/손해"(B1-T 168/237) 중 상당수는 실행 간 변동이며, 둘 중 나은 쪽을 고른 상한(74%)은
   과대평가다. 재실행 B0 기준 비교도 원래 B0 기준과 같은 결론이다(B1-T −3.5, p=0.0005; B1-W −2.2, p=0.032;
   B1-TW −1.5, p=0.16).
+- History 하락(B1-W −9.0%p): B0 두 실행 모두 맞힌 문항 중 B1-W가 틀린 비율이 History 24%(50/210)로
+  다른 분야(Business·Psychology 7%, Philosophy 17%, Law 19%)보다 크고, B1-T(16%)보다도 크다.
+  틀린 문항과 맞힌 문항의 top-1 점수 차이는 없고(0.623 대 0.626), 답 거부도 원인이 아니다.
+  사료형(History의 63%)과 그 밖의 문항 모두 떨어진다. 사례 12개를 보면 주제는 맞지만 정답 근거가 없는
+  Wiki 문서의 사실이 오답 보기 쪽으로 이끈다(예: "lacked currency" → "a system of money"). 정성 관찰이다.
 - 재실행 파일은 `RAG_yeeun/base_taein/openstax_BookRAG/{results,logs}/resp_mmlu_pro_full_llm_rerun1.*`(yeeun 브랜치에는 커밋하지 않음).
