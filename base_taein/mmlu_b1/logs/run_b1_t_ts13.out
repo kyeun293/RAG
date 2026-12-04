@@ -1,0 +1,18 @@
+index textbooks: 173,301 chunks (/home/airlab/nlp_rag_project/RAG/base_taein/mmlu_b1/index/textbooks)
+row-0001: (D)
+row-0002: (E)
+row-0003: (E)
+row-0004: (G)
+row-0005: (A)
+row-0006: (J)
+row-0007: (E)
+row-0008: (I)
+row-0009: (D)
+row-0010: (F)
+row-0011: (I)
+row-0012: (E)
+row-0013: (B)
+Saved 13 responses to results/b1_t_ts13.csv; log: logs/b1_t_ts13.jsonl
+  LLM calls/question: max 1, mean 1.00; fallbacks 0; errors 0; parse failures 0; max api_attempts 1
+  retrieved chunk share: textbooks 100.0%
+  acc all         :  69.2%  (13 q)

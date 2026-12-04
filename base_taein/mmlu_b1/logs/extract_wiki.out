@@ -1,0 +1,25 @@
+22068 documents, 393,234,342 chars -> /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_b1/data/docs_wiki.jsonl
+  repeated rows 99, duplicate pageids 921 (same revid 871, different 50), dropped copies 998, revid mismatches 0, empty 0
+	Command being timed: "env -u UPSTAGE_API_KEY /home/airlab/nlp_rag_project/.venv/bin/python extract.py --kb wiki --wiki-dir /home/airlab/nlp_rag_project/RAG_yunseo/wiki_bookrag/wiki_kb_full"
+	User time (seconds): 14.57
+	System time (seconds): 0.48
+	Percent of CPU this job got: 119%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 936736
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 11
+	Minor (reclaiming a frame) page faults: 229697
+	Voluntary context switches: 112
+	Involuntary context switches: 712
+	Swaps: 0
+	File system inputs: 10448
+	File system outputs: 789856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

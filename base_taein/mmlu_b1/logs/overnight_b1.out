@@ -1,0 +1,7 @@
+[2026-12-03 23:18:55] waiting for running textbook build (pid 21823)
+[2026-12-03 23:50:14] waiting for running textbook build (pid 21823)
+[2026-12-04 00:17:14] build_index textbooks attempt 1
+[2026-12-04 00:17:15] textbook index complete
+[2026-12-04 00:17:15] B1-T 13-question check start
+[2026-12-04 00:17:53] B1-T 13-question check exit 0
+[2026-12-04 00:17:53] done
