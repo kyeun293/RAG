@@ -6,6 +6,8 @@ Usage (from base_taein/mmlu_improved/):
 
 --mode llm: B0 prompt (yeeun LLM_ONLY_SYSTEM, user "Question:\\n{prompt}\\n\\nValid options: {letters}").
 --mode rag: B1 prompt and retrieval (mmlu_b1 config.SYSTEM_B1, build_messages, B1Retriever).
+--query full embeds the whole prompt (B1); --query stem embeds only the text before the
+first option line "(A)". The answer messages always contain the whole prompt.
 Retrieval runs once per question and the same messages are sent N times. Every call
 uses solar-mini4, reasoning_effort "none", max_tokens 4096 and --temperature.
 
@@ -52,6 +54,15 @@ def llm_messages(question, letters):
             {"role": "user", "content": f"Question:\n{question}\n\nValid options: {', '.join(letters)}"}]
 
 
+def search_query(question, how):
+    """Retrieval query: the whole prompt, or the stem before the first "\n(A)" option line."""
+    if how == "stem":
+        cut = question.find("\n(A)")
+        if cut > 0:
+            return question[:cut].strip()
+    return question
+
+
 def chat_with_retry(messages, temperature, max_attempts=6):
     """base_taein llm.chat() with a temperature, retried on rate-limit / connection /
     5xx errors. Returns (text, attempts); a retried request is one LLM invocation."""
@@ -86,7 +97,7 @@ def answer_one(question, retriever, args):
     record = {"valid_letters": letters, "llm_calls": 0, "samples": []}
     try:
         if args.mode == "rag":
-            hits = retriever.search(question, k=args.k)
+            hits = retriever.search(search_query(question, args.query), k=args.k)
             record["retrieved"] = hits
             messages = build_messages(question, letters, hits)
         else:
@@ -121,6 +132,8 @@ def main():
     parser.add_argument("--n", type=int, default=3, help="answer calls per question")
     parser.add_argument("--temperature", type=float, required=True)
     parser.add_argument("--early-stop", action="store_true")
+    parser.add_argument("--query", choices=["full", "stem"], default="full",
+                        help="--mode rag only: retrieval query (whole prompt or stem without options)")
     parser.add_argument("--k", type=int, default=config.TOP_K)
     parser.add_argument("--limit", type=int, default=None, help="only the first N questions")
     parser.add_argument("--log", default=None, help="jsonl log path")
@@ -163,7 +176,7 @@ def main():
             "system_prompt": system,
             "system_prompt_sha256": hashlib.sha256(system.encode()).hexdigest()}
     if retriever is not None:
-        meta.update(query_embed_model=config.EMBED_QUERY_MODEL, top_k=args.k,
+        meta.update(query_embed_model=config.EMBED_QUERY_MODEL, top_k=args.k, query=args.query,
                     indexes={kb: ix.meta for kb, ix in retriever.indexes.items()})
     if args.split != "all":
         meta["split_sha256"] = hashlib.sha256(open(SPLIT_CSV, "rb").read()).hexdigest()
@@ -173,6 +186,7 @@ def main():
     def complete(rec):
         return ("error" not in rec and rec.get("mode") == args.mode
                 and rec.get("temperature") == args.temperature
+                and rec.get("query", "full") == (args.query if args.mode == "rag" else "full")
                 and (args.early_stop or len(rec.get("samples", [])) == args.n))
 
     done = {}
@@ -196,7 +210,8 @@ def main():
         start = time.time()
         letter, record = answer_one(question, retriever, args)
         record = dict(question_id=qid, mode=args.mode,
-                      kb=args.kb if args.mode == "rag" else None, model=config.CHAT_MODEL,
+                      kb=args.kb if args.mode == "rag" else None,
+                      query=args.query if args.mode == "rag" else "full", model=config.CHAT_MODEL,
                       temperature=args.temperature, **record,
                       seconds=round(time.time() - start, 2))
         votes = "".join(s["letter"] or "-" for s in record["samples"])
