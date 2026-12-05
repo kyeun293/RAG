@@ -10,6 +10,8 @@ competitors), 1 (on topic, not decisive), 0 (irrelevant). This is not part of th
 it uses the gold answer and only measures how much retrieval could help.
 Retrieval variants are compared by the share of questions with at least one label 2.
 --qids FILE replaces the 150-question sample (e.g. the questions whose reasonings were all cut off);
+--blind: the judge does NOT see the gold answer (BLIND_SYSTEM). This is the evidence filter a
+system could run (one LLM call per question); its labels are not used with the gold answer.
 --wrong-log LOG also reports the rate on questions that G (that log + combined salvage) got wrong.
 """
 import argparse
@@ -35,6 +37,14 @@ For each passage give one label:
 Reply with one short sentence per passage, then a final line exactly like: LABELS: [x, x, x, x, x]"""
 
 
+BLIND_SYSTEM = """You check retrieved passages for a multiple-choice exam question. You are given the question and numbered passages, but not the answer.
+For each passage give one label:
+2 = the passage states a specific fact, definition, rule or figure that would let an expert decide between the options (it points to one option or rules out the main competitors);
+1 = the passage is on the same topic but would not decide between the options;
+0 = irrelevant.
+Do not answer the question. Reply with one short sentence per passage, then a final line exactly like: LABELS: [x, x, x, x, x]"""
+
+
 def sample_ids(df):
     split = pd.read_csv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                                      "mmlu_improved", "splits", "split.csv"), dtype=str)
@@ -54,6 +64,7 @@ def main():
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--qids", default=None)
     parser.add_argument("--wrong-log", default=None)
+    parser.add_argument("--blind", action="store_true")
     args = parser.parse_args()
 
     df = pd.read_csv(os.path.join(config.BASE_DIR, "data", "mmlu_pro_subset.csv"), dtype={"question_id": str})
@@ -71,12 +82,12 @@ def main():
 
     def work(qid):
         passages = "\n\n".join(f"[{i}] {h['text']}" for i, h in enumerate(hits[qid], 1))
-        user = (f"Question:\n{row.at[qid, 'prompts']}\n\nCorrect answer: {row.at[qid, 'answers']}\n\n"
-                f"Passages:\n{passages}")
+        user = (f"Question:\n{row.at[qid, 'prompts']}\n\n" +
+                ("" if args.blind else f"Correct answer: {row.at[qid, 'answers']}\n\n") + f"Passages:\n{passages}")
         rec = {"question_id": qid, "category": row.at[qid, "category"], "n_passages": len(hits[qid]),
                "kbs": [h["kb"] for h in hits[qid]]}
         try:
-            raw, *_ = chat([{"role": "system", "content": JUDGE_SYSTEM}, {"role": "user", "content": user}], 0.0, "none")
+            raw, *_ = chat([{"role": "system", "content": BLIND_SYSTEM if args.blind else JUDGE_SYSTEM}, {"role": "user", "content": user}], 0.0, "none")
             m = re.search(r"LABELS:\s*\[([0-9,\s]+)\]", raw)
             labels = [int(x) for x in m.group(1).replace(" ", "").split(",") if x] if m else None
             if labels is not None and len(labels) != len(hits[qid]):

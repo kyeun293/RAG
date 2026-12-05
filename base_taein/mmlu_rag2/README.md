@@ -168,3 +168,24 @@ Truncated 703/1500 (no change). Vote 73.4%: vs G runs without retrieval 74.6 / 7
 → +25/−31 (p=0.50), +22/−35 (p=0.11), +20/−34 (p=0.08). By field (HyDE vs mean of the 3 G runs):
 business 92.1/89.1, history 64.6/69.4, law 61.4/67.0, philosophy 70.3/72.9, psychology 78.2/79.2.
 Better retrieval (D1) does not turn into accuracy here either; law and history are lower with context.
+
+### Evidence filter: use context only when a blind judge finds decisive passages (12/05)
+`evidence.py --blind`: one call per question, the judge sees question + passages but not the answer
+(this is a step a system could run). Labels "decisive" on 64.6% (HyDE) / 60.7% (B1-TW) of dev questions.
+Against the gold-aware judge (B1-TW, 150 q): precision 68%, recall 86%.
+
+Offline routing with existing runs: if the filter finds decisive passages, take the answer of the
+run with context, otherwise the run without context (same effort, both with combined salvage).
+B1-TW pairs with medium (filter + 3 + salvage = 5 calls); HyDE pairs with low (6 calls: over the
+limit, reference only). Rules fixed in advance: any passage labelled 2 / at least two / top-1.
+
+| pair | no context | always context | any 2 | ≥2 × 2 | top-1 = 2 |
+|---|---:|---:|---:|---:|---:|
+| B1-TW, medium | 72.8 | 71.8 | 71.6 | 72.8 | 71.8 |
+| HyDE, low (vs G first / rerun / minimal) | 74.6 / 76.0 / 76.2 | 73.4 | 73.4 | 74.0 | 73.0 |
+
+Routing brings accuracy back toward no-context but never above it. On the routed questions
+context still loses more than it wins (e.g. B1-TW any-2: +13/−19; HyDE top-1 vs rerun +3/−13).
+History stays lower than without context under every rule (B1-TW 64.6–66.7 vs 67.7;
+HyDE 65.6–67.7 vs 68.8–69.8). Choosing questions by a blind judge does not prevent the loss in
+law and history. (Not tested: passing only the judged passages instead of all five.)

@@ -1,0 +1,19 @@
+=== filter hyde start 2026-12-05T19:28:59+09:00
+500/500 labeled (errors 0)
+  all         n=500  any decisive  64.6%  any on-topic  92.6%
+  business    n=101  any decisive  51.5%  any on-topic  92.1%
+  history     n= 96  any decisive  67.7%  any on-topic  93.8%
+  law         n=101  any decisive  70.3%  any on-topic  95.0%
+  philosophy  n=101  any decisive  62.4%  any on-topic  88.1%
+  psychology  n=101  any decisive  71.3%  any on-topic  94.1%
+  decisive passages by KB: {'wiki': 348, 'textbooks': 270}
+=== filter b1tw start 2026-12-05T19:33:11+09:00
+499/500 labeled (errors 0)
+  all         n=499  any decisive  60.7%  any on-topic  88.2%
+  business    n=100  any decisive  40.0%  any on-topic  76.0%
+  history     n= 96  any decisive  68.8%  any on-topic  94.8%
+  law         n=101  any decisive  66.3%  any on-topic  92.1%
+  philosophy  n=101  any decisive  53.5%  any on-topic  86.1%
+  psychology  n=101  any decisive  75.2%  any on-topic  92.1%
+  decisive passages by KB: {'wiki': 276, 'textbooks': 242}
+=== filter end 2026-12-05T19:38:09+09:00
