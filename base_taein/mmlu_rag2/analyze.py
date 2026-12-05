@@ -97,9 +97,10 @@ def main():
                 return keep + [comb[r["question_id"]]] * (n_cut if repeat else 1), len(r["samples"]) + 1
             report("all-rep", recs, lambda r: combined(r, True), b0)
             report("all-one", recs, lambda r: combined(r, False), b0)
-        for extra in ("_ev", "_rerun"):
-            xpath = os.path.splitext(path)[0] + f".salvage_all{extra}.jsonl"
-            if os.path.exists(xpath):
+        import glob
+        for xpath in sorted(glob.glob(os.path.splitext(path)[0] + ".salvage_all_*.jsonl")):
+            extra = xpath[len(os.path.splitext(path)[0] + ".salvage_all"):-len(".jsonl")]
+            if True:
                 comb = {r["question_id"]: r["letter"] for r in map(json.loads, open(xpath, encoding="utf-8"))
                         if "error" not in r}
                 report("all-one" + extra, recs, lambda r: combined(r, False), b0)

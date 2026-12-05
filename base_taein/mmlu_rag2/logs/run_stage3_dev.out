@@ -1,0 +1,728 @@
+=== salvage effort minimal start 2026-12-05T17:19:30+09:00
+296 questions to salvage (0 already done)
+mmlupro-10843#[0, 1, 2]: C
+mmlupro-10998#[0, 1, 2]: C
+mmlupro-2790#[0, 2]: H
+mmlupro-10923#[0, 1, 2]: C
+mmlupro-1549#[0]: F
+mmlupro-2658#[2]: C
+mmlupro-4918#[2]: I
+mmlupro-4991#[0, 1, 2]: A
+mmlupro-5048#[0, 1]: A
+mmlupro-10909#[0, 1, 2]: B
+mmlupro-4862#[1, 2]: A
+mmlupro-1384#[0, 1, 2]: H
+mmlupro-4954#[0]: J
+mmlupro-4790#[0, 1, 2]: C
+mmlupro-2309#[0, 2]: H
+mmlupro-2145#[0, 1, 2]: C
+mmlupro-4774#[2]: C
+mmlupro-11080#[0]: G
+mmlupro-1745#[0, 1, 2]: A
+mmlupro-484#[1]: C
+mmlupro-2767#[0, 1, 2]: E
+mmlupro-1377#[1, 2]: C
+mmlupro-1324#[0, 1, 2]: D
+mmlupro-1196#[0, 1, 2]: I
+mmlupro-988#[1, 2]: G
+mmlupro-11201#[0, 1, 2]: J
+mmlupro-172#[0, 2]: I
+mmlupro-10974#[2]: C
+mmlupro-4768#[0, 1]: B
+mmlupro-4998#[0]: B
+mmlupro-1706#[0, 1, 2]: C
+mmlupro-72#[0, 1, 2]: J
+mmlupro-11200#[0, 1, 2]: C
+mmlupro-1419#[0, 1, 2]: A
+mmlupro-1382#[0, 1, 2]: D
+mmlupro-10817#[0, 1, 2]: G
+mmlupro-955#[0, 1, 2]: A
+mmlupro-921#[0, 1, 2]: F
+mmlupro-4866#[0]: E
+mmlupro-4982#[0, 1, 2]: D
+mmlupro-1844#[0, 1, 2]: C
+mmlupro-1392#[0, 1, 2]: B
+mmlupro-2282#[1, 2]: H
+mmlupro-2157#[1, 2]: H
+mmlupro-1424#[0, 1, 2]: F
+mmlupro-4857#[0, 1]: A
+mmlupro-1438#[0, 1, 2]: C
+mmlupro-4695#[0, 1, 2]: D
+mmlupro-1191#[0, 1, 2]: H
+mmlupro-2095#[0, 1, 2]: H
+mmlupro-2185#[0, 2]: D
+mmlupro-10893#[1, 2]: G
+mmlupro-137#[1, 2]: F
+mmlupro-2635#[1]: D
+mmlupro-10940#[0, 1, 2]: G
+mmlupro-4772#[0, 1, 2]: G
+mmlupro-11036#[0, 1, 2]: C
+mmlupro-11094#[0, 1, 2]: H
+mmlupro-1026#[0, 2]: H
+mmlupro-10994#[1, 2]: B
+mmlupro-407#[0, 1, 2]: F
+mmlupro-818#[2]: E
+mmlupro-11107#[0, 1, 2]: F
+mmlupro-11009#[0, 1, 2]: C
+mmlupro-11165#[0, 1, 2]: J
+mmlupro-4835#[0, 1, 2]: A
+mmlupro-934#[0, 1, 2]: I
+mmlupro-1391#[2]: None
+mmlupro-11119#[0, 1, 2]: D
+mmlupro-4726#[0, 1, 2]: C
+mmlupro-1110#[1]: C
+mmlupro-1218#[0, 1, 2]: E
+mmlupro-11135#[2]: I
+mmlupro-10851#[0, 1, 2]: I
+mmlupro-1587#[0]: E
+mmlupro-5021#[0, 1, 2]: H
+mmlupro-4963#[1]: G
+mmlupro-2184#[1]: E
+mmlupro-1320#[0, 1, 2]: A
+mmlupro-2737#[0, 1, 2]: F
+mmlupro-1998#[0]: B
+mmlupro-10860#[0]: C
+mmlupro-5023#[0, 1, 2]: A
+mmlupro-555#[0, 1, 2]: B
+mmlupro-525#[0, 1, 2]: H
+mmlupro-10782#[0, 1, 2]: D
+mmlupro-1340#[0, 1, 2]: I
+mmlupro-1463#[0, 1, 2]: J
+mmlupro-2692#[0, 1, 2]: G
+mmlupro-11166#[0, 1, 2]: C
+mmlupro-2128#[1]: I
+mmlupro-2344#[1]: A
+mmlupro-237#[0, 1, 2]: F
+mmlupro-2754#[0, 1, 2]: H
+mmlupro-10802#[0, 2]: G
+mmlupro-11104#[0, 1]: A
+mmlupro-10915#[0, 2]: D
+mmlupro-1589#[0, 1, 2]: D
+mmlupro-1179#[0]: F
+mmlupro-1753#[0, 1, 2]: B
+mmlupro-1210#[0, 1, 2]: C
+mmlupro-2795#[0, 1, 2]: B
+mmlupro-1304#[0, 1, 2]: A
+mmlupro-10906#[1, 2]: F
+mmlupro-1449#[0, 1, 2]: I
+mmlupro-5018#[1, 2]: G
+mmlupro-1091#[0, 1, 2]: A
+mmlupro-1146#[0, 1, 2]: E
+mmlupro-4950#[0]: F
+mmlupro-10814#[2]: A
+mmlupro-10871#[0, 1, 2]: F
+mmlupro-11150#[0, 1, 2]: D
+mmlupro-1414#[0, 1, 2]: D
+mmlupro-1796#[0, 1, 2]: E
+mmlupro-833#[0, 1, 2]: H
+mmlupro-11263#[0, 1, 2]: A
+mmlupro-1426#[0, 2]: B
+mmlupro-5005#[1, 2]: A
+mmlupro-1499#[0, 1, 2]: D
+mmlupro-1153#[0, 1, 2]: C
+mmlupro-2010#[0, 1, 2]: I
+mmlupro-571#[0, 1, 2]: C
+mmlupro-4945#[0, 1, 2]: H
+mmlupro-10924#[0, 1, 2]: C
+mmlupro-791#[2]: J
+mmlupro-1643#[0, 1, 2]: E
+mmlupro-5042#[0]: J
+mmlupro-5003#[2]: C
+mmlupro-4745#[0, 1, 2]: B
+mmlupro-1946#[0, 1, 2]: B
+mmlupro-4841#[1]: D
+mmlupro-4692#[2]: B
+mmlupro-925#[0, 1, 2]: J
+mmlupro-4935#[0, 1, 2]: D
+mmlupro-844#[0, 1, 2]: I
+mmlupro-1429#[0, 1, 2]: A
+mmlupro-121#[0, 2]: F
+mmlupro-1048#[0, 1, 2]: I
+mmlupro-4956#[0]: C
+mmlupro-10884#[0, 1, 2]: A
+mmlupro-951#[0, 1, 2]: A
+mmlupro-2190#[0]: F
+mmlupro-11108#[0, 1, 2]: D
+mmlupro-293#[0, 1, 2]: D
+mmlupro-1858#[0, 1, 2]: C
+mmlupro-1966#[0, 1]: D
+mmlupro-1459#[0, 1, 2]: A
+mmlupro-370#[0, 1, 2]: H
+mmlupro-10877#[2]: E
+mmlupro-2649#[0]: I
+mmlupro-2660#[0]: D
+mmlupro-1635#[0, 1, 2]: F
+mmlupro-2682#[1, 2]: E
+mmlupro-599#[0, 1, 2]: F
+mmlupro-2637#[0, 1, 2]: B
+mmlupro-463#[0]: I
+mmlupro-1108#[2]: G
+mmlupro-1722#[0, 1, 2]: J
+mmlupro-518#[0, 1, 2]: C
+mmlupro-1730#[0, 1]: E
+mmlupro-5032#[0, 1, 2]: G
+mmlupro-2507#[0, 1, 2]: E
+mmlupro-4776#[1]: C
+mmlupro-4849#[2]: A
+mmlupro-1337#[0, 1, 2]: G
+mmlupro-4831#[0, 1, 2]: G
+mmlupro-4720#[0, 1, 2]: D
+mmlupro-1252#[0, 1, 2]: A
+mmlupro-1849#[0]: E
+mmlupro-4883#[1]: A
+mmlupro-1208#[0, 1, 2]: A
+mmlupro-11061#[2]: B
+mmlupro-5013#[0, 1, 2]: B
+mmlupro-1759#[2]: D
+mmlupro-1550#[0]: G
+mmlupro-2508#[1, 2]: F
+mmlupro-10981#[0, 1, 2]: E
+mmlupro-1137#[0, 1, 2]: C
+mmlupro-152#[0]: E
+mmlupro-1224#[0, 1, 2]: B
+mmlupro-299#[0, 1, 2]: J
+mmlupro-435#[0, 1]: F
+mmlupro-1152#[0, 1, 2]: B
+mmlupro-4784#[0, 1, 2]: C
+mmlupro-4893#[0, 1, 2]: G
+mmlupro-11040#[0, 1, 2]: D
+mmlupro-4844#[0, 1]: J
+mmlupro-877#[0, 1, 2]: I
+mmlupro-1557#[0, 1, 2]: C
+mmlupro-2723#[0, 1, 2]: E
+mmlupro-10799#[0, 1, 2]: A
+mmlupro-762#[0]: I
+mmlupro-1897#[0, 1, 2]: G
+mmlupro-4795#[0, 1, 2]: D
+mmlupro-10792#[0, 2]: A
+mmlupro-2590#[0, 2]: B
+mmlupro-11028#[0, 1, 2]: G
+mmlupro-4693#[0, 1, 2]: D
+mmlupro-1526#[0, 1, 2]: A
+mmlupro-5015#[0, 2]: H
+mmlupro-2389#[0, 1, 2]: E
+mmlupro-1052#[1]: A
+mmlupro-10992#[0, 1, 2]: A
+mmlupro-734#[0, 1, 2]: F
+mmlupro-1645#[0]: H
+mmlupro-906#[0, 1, 2]: I
+mmlupro-4968#[0, 1, 2]: G
+mmlupro-10952#[0, 1, 2]: H
+mmlupro-196#[1]: E
+mmlupro-10979#[0, 2]: A
+mmlupro-900#[2]: A
+mmlupro-76#[0, 1, 2]: D
+mmlupro-306#[0, 1, 2]: I
+mmlupro-11114#[0, 1, 2]: J
+mmlupro-1483#[0, 1, 2]: E
+mmlupro-11275#[1]: C
+mmlupro-113#[0, 1, 2]: I
+mmlupro-4789#[0, 1, 2]: G
+mmlupro-139#[0, 1, 2]: G
+mmlupro-2509#[0, 1, 2]: B
+mmlupro-1574#[0, 1, 2]: C
+mmlupro-2312#[2]: E
+mmlupro-2540#[0, 1, 2]: A
+mmlupro-4806#[0, 1]: A
+mmlupro-4673#[0, 1, 2]: G
+mmlupro-10828#[1]: G
+mmlupro-2574#[0, 2]: C
+mmlupro-4737#[0, 1, 2]: A
+mmlupro-5019#[0, 1, 2]: I
+mmlupro-4932#[0, 1]: B
+mmlupro-5006#[0, 1, 2]: E
+mmlupro-4848#[0, 1]: C
+mmlupro-2516#[1, 2]: G
+mmlupro-1408#[0, 1, 2]: F
+mmlupro-4952#[1]: A
+mmlupro-4738#[0, 1]: C
+mmlupro-11283#[0, 2]: A
+mmlupro-309#[0]: G
+mmlupro-10964#[0, 1, 2]: H
+mmlupro-897#[0, 1, 2]: G
+mmlupro-974#[0, 1, 2]: B
+mmlupro-4880#[2]: G
+mmlupro-922#[0, 1, 2]: D
+mmlupro-11194#[0, 1, 2]: A
+mmlupro-2570#[0]: F
+mmlupro-1667#[0, 1, 2]: C
+mmlupro-10791#[0, 1, 2]: E
+mmlupro-403#[0]: J
+mmlupro-4812#[0, 1]: B
+mmlupro-2735#[0, 1, 2]: B
+mmlupro-892#[0, 1, 2]: F
+mmlupro-4853#[0, 2]: I
+mmlupro-10944#[0, 1]: A
+mmlupro-1605#[0, 1, 2]: D
+mmlupro-4816#[0, 1, 2]: A
+mmlupro-4824#[0, 1, 2]: C
+mmlupro-2046#[0, 1]: D
+mmlupro-10844#[0, 1]: J
+mmlupro-646#[1]: B
+mmlupro-11060#[0, 1, 2]: J
+mmlupro-88#[0, 2]: B
+mmlupro-758#[1, 2]: D
+mmlupro-4786#[2]: I
+mmlupro-822#[0, 1, 2]: A
+mmlupro-2327#[1]: E
+mmlupro-2087#[2]: G
+mmlupro-1525#[2]: B
+mmlupro-10953#[0, 2]: A
+mmlupro-1242#[0, 1, 2]: A
+mmlupro-11063#[0, 1, 2]: I
+mmlupro-10904#[1, 2]: G
+mmlupro-497#[1, 2]: C
+mmlupro-4791#[0]: A
+mmlupro-2554#[0, 1, 2]: A
+mmlupro-898#[0, 1, 2]: C
+mmlupro-4779#[0, 1, 2]: C
+mmlupro-1246#[0, 1, 2]: B
+mmlupro-2261#[1]: D
+mmlupro-326#[0]: G
+mmlupro-2069#[0, 1, 2]: B
+mmlupro-856#[0, 2]: I
+mmlupro-10895#[0, 1, 2]: B
+mmlupro-879#[0, 1]: I
+mmlupro-11197#[2]: D
+mmlupro-1543#[0, 1, 2]: D
+mmlupro-2019#[0]: I
+mmlupro-1552#[0, 1, 2]: J
+mmlupro-11082#[0, 1, 2]: I
+mmlupro-1157#[0, 1, 2]: H
+mmlupro-11037#[0, 2]: A
+mmlupro-1074#[0, 1]: J
+mmlupro-1598#[0, 1, 2]: A
+mmlupro-4711#[1, 2]: H
+mmlupro-4916#[1, 2]: E
+mmlupro-1114#[0, 1, 2]: B
+mmlupro-4885#[0]: J
+Saved to logs/g_re-low_vote_t10_dev.salvage_all_eff-minimal.jsonl
+=== salvage effort minimal end 2026-12-05T17:21:40+09:00 exit 0
+=== salvage effort low start 2026-12-05T17:21:40+09:00
+296 questions to salvage (0 already done)
+mmlupro-1549#[0]: F
+mmlupro-2658#[2]: None
+mmlupro-10843#[0, 1, 2]: None
+mmlupro-1324#[0, 1, 2]: None
+mmlupro-4991#[0, 1, 2]: None
+mmlupro-4918#[2]: None
+mmlupro-10998#[0, 1, 2]: None
+mmlupro-10923#[0, 1, 2]: None
+mmlupro-2309#[0, 2]: H
+mmlupro-2790#[0, 2]: None
+mmlupro-4862#[1, 2]: None
+mmlupro-2145#[0, 1, 2]: None
+mmlupro-10909#[0, 1, 2]: None
+mmlupro-4954#[0]: J
+mmlupro-4774#[2]: C
+mmlupro-1384#[0, 1, 2]: None
+mmlupro-484#[1]: None
+mmlupro-11080#[0]: G
+mmlupro-5048#[0, 1]: None
+mmlupro-1745#[0, 1, 2]: A
+mmlupro-988#[1, 2]: None
+mmlupro-10974#[2]: C
+mmlupro-4998#[0]: B
+mmlupro-4790#[0, 1, 2]: None
+mmlupro-1377#[1, 2]: None
+mmlupro-11201#[0, 1, 2]: None
+mmlupro-172#[0, 2]: I
+mmlupro-1706#[0, 1, 2]: None
+mmlupro-2767#[0, 1, 2]: None
+mmlupro-4768#[0, 1]: None
+mmlupro-1196#[0, 1, 2]: None
+mmlupro-72#[0, 1, 2]: None
+mmlupro-1419#[0, 1, 2]: None
+mmlupro-4982#[0, 1, 2]: None
+mmlupro-11200#[0, 1, 2]: None
+mmlupro-1382#[0, 1, 2]: None
+mmlupro-4866#[0]: E
+mmlupro-1424#[0, 1, 2]: None
+mmlupro-10817#[0, 1, 2]: G
+mmlupro-955#[0, 1, 2]: None
+mmlupro-1844#[0, 1, 2]: None
+mmlupro-4695#[0, 1, 2]: None
+mmlupro-921#[0, 1, 2]: None
+mmlupro-4857#[0, 1]: None
+mmlupro-2157#[1, 2]: None
+mmlupro-2282#[1, 2]: None
+mmlupro-1392#[0, 1, 2]: None
+mmlupro-11036#[0, 1, 2]: None
+mmlupro-1438#[0, 1, 2]: None
+mmlupro-1191#[0, 1, 2]: None
+mmlupro-137#[1, 2]: F
+mmlupro-2635#[1]: D
+mmlupro-2185#[0, 2]: D
+mmlupro-10893#[1, 2]: G
+mmlupro-1026#[0, 2]: H
+mmlupro-10940#[0, 1, 2]: None
+mmlupro-2095#[0, 1, 2]: None
+mmlupro-4772#[0, 1, 2]: None
+mmlupro-818#[2]: None
+mmlupro-11094#[0, 1, 2]: None
+mmlupro-11107#[0, 1, 2]: None
+mmlupro-11009#[0, 1, 2]: C
+mmlupro-407#[0, 1, 2]: None
+mmlupro-11165#[0, 1, 2]: None
+mmlupro-4835#[0, 1, 2]: None
+mmlupro-934#[0, 1, 2]: None
+mmlupro-1110#[1]: None
+mmlupro-11135#[2]: I
+mmlupro-10994#[1, 2]: None
+mmlupro-2184#[1]: E
+mmlupro-1391#[2]: None
+mmlupro-4726#[0, 1, 2]: None
+mmlupro-1218#[0, 1, 2]: E
+mmlupro-1587#[0]: E
+mmlupro-11119#[0, 1, 2]: None
+mmlupro-10851#[0, 1, 2]: None
+mmlupro-237#[0, 1, 2]: F
+mmlupro-1998#[0]: B
+mmlupro-2737#[0, 1, 2]: None
+mmlupro-4963#[1]: None
+mmlupro-1320#[0, 1, 2]: None
+mmlupro-5021#[0, 1, 2]: None
+mmlupro-10860#[0]: C
+mmlupro-525#[0, 1, 2]: None
+mmlupro-1463#[0, 1, 2]: None
+mmlupro-1340#[0, 1, 2]: None
+mmlupro-5023#[0, 1, 2]: None
+mmlupro-2128#[1]: I
+mmlupro-2754#[0, 1, 2]: H
+mmlupro-2344#[1]: None
+mmlupro-555#[0, 1, 2]: None
+mmlupro-10782#[0, 1, 2]: None
+mmlupro-1210#[0, 1, 2]: None
+mmlupro-10802#[0, 2]: None
+mmlupro-11166#[0, 1, 2]: None
+mmlupro-2692#[0, 1, 2]: None
+mmlupro-1179#[0]: None
+mmlupro-11104#[0, 1]: None
+mmlupro-2795#[0, 1, 2]: None
+mmlupro-1589#[0, 1, 2]: None
+mmlupro-10915#[0, 2]: None
+mmlupro-1304#[0, 1, 2]: None
+mmlupro-1091#[0, 1, 2]: None
+mmlupro-10814#[2]: A
+mmlupro-1449#[0, 1, 2]: None
+mmlupro-10906#[1, 2]: None
+mmlupro-1414#[0, 1, 2]: D
+mmlupro-1753#[0, 1, 2]: None
+mmlupro-4950#[0]: F
+mmlupro-1796#[0, 1, 2]: None
+mmlupro-5018#[1, 2]: None
+mmlupro-1146#[0, 1, 2]: None
+mmlupro-10871#[0, 1, 2]: None
+mmlupro-833#[0, 1, 2]: None
+mmlupro-1426#[0, 2]: B
+mmlupro-11150#[0, 1, 2]: None
+mmlupro-10924#[0, 1, 2]: None
+mmlupro-5005#[1, 2]: None
+mmlupro-11263#[0, 1, 2]: None
+mmlupro-4945#[0, 1, 2]: None
+mmlupro-2010#[0, 1, 2]: I
+mmlupro-571#[0, 1, 2]: None
+mmlupro-121#[0, 2]: None
+mmlupro-1643#[0, 1, 2]: E
+mmlupro-1153#[0, 1, 2]: None
+mmlupro-5042#[0]: None
+mmlupro-1499#[0, 1, 2]: None
+mmlupro-4841#[1]: D
+mmlupro-5003#[2]: C
+mmlupro-4692#[2]: B
+mmlupro-844#[0, 1, 2]: I
+mmlupro-1946#[0, 1, 2]: None
+mmlupro-925#[0, 1, 2]: None
+mmlupro-791#[2]: None
+mmlupro-1048#[0, 1, 2]: None
+mmlupro-1429#[0, 1, 2]: None
+mmlupro-4745#[0, 1, 2]: None
+mmlupro-4935#[0, 1, 2]: None
+mmlupro-2190#[0]: F
+mmlupro-4776#[1]: C
+mmlupro-293#[0, 1, 2]: None
+mmlupro-4849#[2]: A
+mmlupro-951#[0, 1, 2]: None
+mmlupro-4956#[0]: None
+mmlupro-11108#[0, 1, 2]: None
+mmlupro-10877#[2]: E
+mmlupro-10884#[0, 1, 2]: None
+mmlupro-1858#[0, 1, 2]: None
+mmlupro-370#[0, 1, 2]: None
+mmlupro-2507#[0, 1, 2]: None
+mmlupro-1459#[0, 1, 2]: None
+mmlupro-4831#[0, 1, 2]: None
+mmlupro-463#[0]: I
+mmlupro-11061#[2]: B
+mmlupro-1966#[0, 1]: None
+mmlupro-2649#[0]: I
+mmlupro-2637#[0, 1, 2]: None
+mmlupro-2682#[1, 2]: None
+mmlupro-1722#[0, 1, 2]: J
+mmlupro-599#[0, 1, 2]: F
+mmlupro-1108#[2]: None
+mmlupro-2660#[0]: None
+mmlupro-1635#[0, 1, 2]: None
+mmlupro-2389#[0, 1, 2]: E
+mmlupro-518#[0, 1, 2]: None
+mmlupro-1337#[0, 1, 2]: None
+mmlupro-4883#[1]: A
+mmlupro-1849#[0]: E
+mmlupro-1152#[0, 1, 2]: None
+mmlupro-1730#[0, 1]: None
+mmlupro-5032#[0, 1, 2]: None
+mmlupro-1252#[0, 1, 2]: None
+mmlupro-1208#[0, 1, 2]: None
+mmlupro-5013#[0, 1, 2]: None
+mmlupro-1550#[0]: G
+mmlupro-2508#[1, 2]: None
+mmlupro-4720#[0, 1, 2]: None
+mmlupro-1759#[2]: D
+mmlupro-4844#[0, 1]: None
+mmlupro-1645#[0]: None
+mmlupro-10981#[0, 1, 2]: None
+mmlupro-11275#[1]: None
+mmlupro-1137#[0, 1, 2]: None
+mmlupro-152#[0]: None
+mmlupro-1224#[0, 1, 2]: None
+mmlupro-762#[0]: I
+mmlupro-435#[0, 1]: None
+mmlupro-11040#[0, 1, 2]: None
+mmlupro-2723#[0, 1, 2]: E
+mmlupro-4784#[0, 1, 2]: None
+mmlupro-299#[0, 1, 2]: None
+mmlupro-10799#[0, 1, 2]: None
+mmlupro-10792#[0, 2]: A
+mmlupro-1557#[0, 1, 2]: None
+mmlupro-196#[1]: None
+mmlupro-2590#[0, 2]: B
+mmlupro-877#[0, 1, 2]: None
+mmlupro-4893#[0, 1, 2]: None
+mmlupro-11028#[0, 1, 2]: None
+mmlupro-1897#[0, 1, 2]: None
+mmlupro-11114#[0, 1, 2]: None
+mmlupro-4795#[0, 1, 2]: None
+mmlupro-11063#[0, 1, 2]: None
+mmlupro-4693#[0, 1, 2]: None
+mmlupro-5015#[0, 2]: H
+mmlupro-1526#[0, 1, 2]: None
+mmlupro-1052#[1]: A
+mmlupro-403#[0]: None
+mmlupro-4968#[0, 1, 2]: None
+mmlupro-734#[0, 1, 2]: None
+mmlupro-76#[0, 1, 2]: None
+mmlupro-900#[2]: A
+mmlupro-906#[0, 1, 2]: None
+mmlupro-10992#[0, 1, 2]: None
+mmlupro-10952#[0, 1, 2]: None
+mmlupro-1483#[0, 1, 2]: None
+mmlupro-306#[0, 1, 2]: None
+mmlupro-1408#[0, 1, 2]: None
+mmlupro-4789#[0, 1, 2]: None
+mmlupro-4673#[0, 1, 2]: None
+mmlupro-113#[0, 1, 2]: None
+mmlupro-10979#[0, 2]: None
+mmlupro-1552#[0, 1, 2]: None
+mmlupro-2312#[2]: E
+mmlupro-139#[0, 1, 2]: None
+mmlupro-2540#[0, 1, 2]: None
+mmlupro-4806#[0, 1]: None
+mmlupro-10828#[1]: None
+mmlupro-2509#[0, 1, 2]: None
+mmlupro-1574#[0, 1, 2]: None
+mmlupro-11283#[0, 2]: None
+mmlupro-5006#[0, 1, 2]: E
+mmlupro-2574#[0, 2]: None
+mmlupro-4737#[0, 1, 2]: None
+mmlupro-5019#[0, 1, 2]: None
+mmlupro-4848#[0, 1]: None
+mmlupro-309#[0]: G
+mmlupro-2516#[1, 2]: G
+mmlupro-897#[0, 1, 2]: None
+mmlupro-4932#[0, 1]: None
+mmlupro-4738#[0, 1]: None
+mmlupro-10964#[0, 1, 2]: None
+mmlupro-4952#[1]: None
+mmlupro-10944#[0, 1]: None
+mmlupro-974#[0, 1, 2]: None
+mmlupro-11194#[0, 1, 2]: None
+mmlupro-1667#[0, 1, 2]: None
+mmlupro-4880#[2]: G
+mmlupro-2570#[0]: None
+mmlupro-10791#[0, 1, 2]: None
+mmlupro-922#[0, 1, 2]: None
+mmlupro-4853#[0, 2]: I
+mmlupro-10953#[0, 2]: None
+mmlupro-4711#[1, 2]: None
+mmlupro-1605#[0, 1, 2]: A
+mmlupro-2735#[0, 1, 2]: B
+mmlupro-1242#[0, 1, 2]: None
+mmlupro-646#[1]: B
+mmlupro-2046#[0, 1]: D
+mmlupro-4812#[0, 1]: None
+mmlupro-892#[0, 1, 2]: None
+mmlupro-88#[0, 2]: B
+mmlupro-4824#[0, 1, 2]: None
+mmlupro-10844#[0, 1]: None
+mmlupro-2261#[1]: D
+mmlupro-2087#[2]: G
+mmlupro-1525#[2]: B
+mmlupro-11060#[0, 1, 2]: None
+mmlupro-4816#[0, 1, 2]: None
+mmlupro-4786#[2]: None
+mmlupro-758#[1, 2]: None
+mmlupro-497#[1, 2]: C
+mmlupro-2327#[1]: E
+mmlupro-4791#[0]: None
+mmlupro-822#[0, 1, 2]: None
+mmlupro-2554#[0, 1, 2]: A
+mmlupro-1598#[0, 1, 2]: None
+mmlupro-1543#[0, 1, 2]: D
+mmlupro-879#[0, 1]: None
+mmlupro-1246#[0, 1, 2]: None
+mmlupro-10904#[1, 2]: None
+mmlupro-898#[0, 1, 2]: None
+mmlupro-4916#[1, 2]: E
+mmlupro-326#[0]: None
+mmlupro-4885#[0]: J
+mmlupro-4779#[0, 1, 2]: None
+mmlupro-2069#[0, 1, 2]: None
+mmlupro-2019#[0]: I
+mmlupro-10895#[0, 1, 2]: None
+mmlupro-11197#[2]: D
+mmlupro-1074#[0, 1]: J
+mmlupro-1114#[0, 1, 2]: None
+mmlupro-1157#[0, 1, 2]: H
+mmlupro-856#[0, 2]: None
+mmlupro-11082#[0, 1, 2]: I
+mmlupro-11037#[0, 2]: None
+Saved to logs/g_re-low_vote_t10_dev.salvage_all_eff-low.jsonl
+=== salvage effort low end 2026-12-05T17:37:33+09:00 exit 0
+  all-one   74.6%  vs B0 vote +55/-18 p=0.000  calls mean 3.59 max 4  | busi 89.1 hist 69.8 law 63.4 phil 72.3 psyc 78.2
+  all-one_eff-low  64.4%  vs B0 vote +39/-53 p=0.175  calls mean 3.59 max 4  | busi 81.2 hist 59.4 law 43.6 phil 63.4 psyc 74.3
+  all-one_eff-minimal  76.2%  vs B0 vote +61/-16 p=0.000  calls mean 3.59 max 4  | busi 90.1 hist 69.8 law 68.3 phil 73.3 psyc 79.2
+  all-one_ev  76.6%  vs B0 vote +64/-17 p=0.000  calls mean 3.59 max 4  | busi 90.1 hist 68.8 law 70.3 phil 74.3 psyc 79.2
+  all-one_rerun  76.0%  vs B0 vote +62/-18 p=0.000  calls mean 3.59 max 4  | busi 88.1 hist 68.8 law 69.3 phil 73.3 psyc 80.2
+=== retr full start 2026-12-05T17:37:33+09:00
+Saved 170 to /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_rag2/logs/retr_full.jsonl
+170/170 labeled (errors 0)
+  all         n=170  any decisive  30.6%  any on-topic  66.5%
+  business    n= 19  any decisive   0.0%  any on-topic  57.9%
+  history     n= 29  any decisive  34.5%  any on-topic  69.0%
+  law         n= 68  any decisive  39.7%  any on-topic  70.6%
+  philosophy  n= 37  any decisive  27.0%  any on-topic  67.6%
+  psychology  n= 17  any decisive  29.4%  any on-topic  52.9%
+  G wrong     n= 89  any decisive  27.0%
+  decisive passages by KB: {'wiki': 45, 'textbooks': 29}
+=== retr full end 2026-12-05T17:38:18+09:00 exit 0
+=== retr stem start 2026-12-05T17:38:18+09:00
+10/170
+20/170
+30/170
+40/170
+50/170
+60/170
+70/170
+80/170
+90/170
+100/170
+110/170
+120/170
+130/170
+140/170
+150/170
+160/170
+170/170
+Saved 170 to /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_rag2/logs/retr_stem.jsonl
+170/170 labeled (errors 0)
+  all         n=170  any decisive  25.9%  any on-topic  67.6%
+  business    n= 19  any decisive   5.3%  any on-topic  42.1%
+  history     n= 29  any decisive  34.5%  any on-topic  79.3%
+  law         n= 68  any decisive  30.9%  any on-topic  75.0%
+  philosophy  n= 37  any decisive  21.6%  any on-topic  64.9%
+  psychology  n= 17  any decisive  23.5%  any on-topic  52.9%
+  G wrong     n= 89  any decisive  21.3%
+  decisive passages by KB: {'wiki': 27, 'textbooks': 31}
+=== retr stem end 2026-12-05T17:40:44+09:00 exit 0
+=== retr option start 2026-12-05T17:40:44+09:00
+Saved 170 to /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_rag2/logs/retr_option.jsonl
+166/170 labeled (errors 0)
+  all         n=166  any decisive  35.5%  any on-topic  68.1%
+  business    n= 19  any decisive   5.3%  any on-topic  57.9%
+  history     n= 28  any decisive  42.9%  any on-topic  71.4%
+  law         n= 67  any decisive  41.8%  any on-topic  76.1%
+  philosophy  n= 35  any decisive  31.4%  any on-topic  54.3%
+  psychology  n= 17  any decisive  41.2%  any on-topic  70.6%
+  G wrong     n= 86  any decisive  32.6%
+  decisive passages by KB: {'wiki': 48, 'textbooks': 30}
+=== retr option end 2026-12-05T17:41:59+09:00 exit 0
+=== retr rtail start 2026-12-05T17:41:59+09:00
+10/170
+20/170
+30/170
+40/170
+50/170
+60/170
+70/170
+80/170
+90/170
+100/170
+110/170
+120/170
+130/170
+140/170
+150/170
+160/170
+170/170
+Saved 170 to /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_rag2/logs/retr_rtail.jsonl
+170/170 labeled (errors 0)
+  all         n=170  any decisive  33.5%  any on-topic  67.1%
+  business    n= 19  any decisive  10.5%  any on-topic  47.4%
+  history     n= 29  any decisive  27.6%  any on-topic  79.3%
+  law         n= 68  any decisive  50.0%  any on-topic  73.5%
+  philosophy  n= 37  any decisive  18.9%  any on-topic  51.4%
+  psychology  n= 17  any decisive  35.3%  any on-topic  76.5%
+  G wrong     n= 89  any decisive  28.1%
+  decisive passages by KB: {'wiki': 51, 'textbooks': 39}
+=== retr rtail end 2026-12-05T17:43:27+09:00 exit 0
+=== retr nbr start 2026-12-05T17:43:27+09:00
+Saved 170 to /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_rag2/logs/retr_nbr.jsonl
+167/170 labeled (errors 0)
+  all         n=167  any decisive  27.5%  any on-topic  64.1%
+  business    n= 19  any decisive  15.8%  any on-topic  52.6%
+  history     n= 29  any decisive  24.1%  any on-topic  58.6%
+  law         n= 66  any decisive  33.3%  any on-topic  75.8%
+  philosophy  n= 36  any decisive  25.0%  any on-topic  55.6%
+  psychology  n= 17  any decisive  29.4%  any on-topic  58.8%
+  G wrong     n= 87  any decisive  23.0%
+  decisive passages by KB: {'textbooks': 27, 'wiki': 28}
+=== retr nbr end 2026-12-05T17:45:33+09:00 exit 0
+=== retr hyde start 2026-12-05T17:45:33+09:00
+10/170
+20/170
+30/170
+40/170
+50/170
+60/170
+70/170
+80/170
+90/170
+100/170
+110/170
+120/170
+130/170
+140/170
+150/170
+160/170
+170/170
+Saved 170 to /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_rag2/logs/retr_hyde.jsonl
+169/170 labeled (errors 0)
+  all         n=169  any decisive  45.0%  any on-topic  74.0%
+  business    n= 19  any decisive  21.1%  any on-topic  57.9%
+  history     n= 28  any decisive  39.3%  any on-topic  75.0%
+  law         n= 68  any decisive  58.8%  any on-topic  88.2%
+  philosophy  n= 37  any decisive  40.5%  any on-topic  56.8%
+  psychology  n= 17  any decisive  35.3%  any on-topic  70.6%
+  G wrong     n= 88  any decisive  43.2%
+  decisive passages by KB: {'textbooks': 47, 'wiki': 63}
+=== retr hyde end 2026-12-05T17:49:57+09:00 exit 0

@@ -9,6 +9,8 @@ passage 2 (decisive: states what makes the gold option correct or rules out its 
 competitors), 1 (on topic, not decisive), 0 (irrelevant). This is not part of the QA system:
 it uses the gold answer and only measures how much retrieval could help.
 Retrieval variants are compared by the share of questions with at least one label 2.
+--qids FILE replaces the 150-question sample (e.g. the questions whose reasonings were all cut off);
+--wrong-log LOG also reports the rate on questions that G (that log + combined salvage) got wrong.
 """
 import argparse
 import json
@@ -50,10 +52,12 @@ def main():
     parser.add_argument("--hits-from", required=True, help="log whose records have 'retrieved'")
     parser.add_argument("--output", required=True)
     parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--qids", default=None)
+    parser.add_argument("--wrong-log", default=None)
     args = parser.parse_args()
 
     df = pd.read_csv(os.path.join(config.BASE_DIR, "data", "mmlu_pro_subset.csv"), dtype={"question_id": str})
-    ids = sample_ids(df)
+    ids = open(args.qids).read().split() if args.qids else sample_ids(df)
     row = df.set_index("question_id")
     hits = {}
     for line in open(args.hits_from, encoding="utf-8"):
@@ -100,6 +104,14 @@ def main():
         dec = sum(2 in r["labels"] for r in rs)
         top = sum(max(r["labels"]) >= 1 for r in rs)
         print(f"  {cat:11s} n={len(rs):3d}  any decisive {100 * dec / len(rs):5.1f}%  any on-topic {100 * top / len(rs):5.1f}%")
+    if args.wrong_log:
+        import analyze as A
+        from option_compare import base_votes
+        g = A.load(args.wrong_log)
+        comb = {r["question_id"]: r["letter"] for r in map(json.loads, open(
+            os.path.splitext(args.wrong_log)[0] + ".salvage_all.jsonl", encoding="utf-8"))}
+        wrong = [r for r in ok if f"({A.vote(base_votes(g[r['question_id']], comb)) or 'A'})" != g[r["question_id"]]["gold"]]
+        print(f"  G wrong     n={len(wrong):3d}  any decisive {100 * sum(2 in r['labels'] for r in wrong) / max(1, len(wrong)):5.1f}%")
     kb2 = Counter(kb for r in ok for kb, lab in zip(r["kbs"], r["labels"]) if lab == 2)
     print(f"  decisive passages by KB: {dict(kb2)}")
 

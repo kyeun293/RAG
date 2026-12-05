@@ -19,6 +19,9 @@ Output logs/<log name>.salvage_all.jsonl; "sample" is the list of truncated samp
 option, textbooks + wiki, cached in logs/<log name>.option_hits.jsonl) are put before the
 question, with the B1 passage sentence; output .salvage_all_ev.jsonl. --tag adds a suffix to
 the output name (e.g. a repeated run without evidence, to measure run-to-run noise).
+--hits-file F (with --combined): passages from a retrieve_variants.py file ({question_id, retrieved})
+are put before the question in the B1 format ("Context: [1] ...") with the B1 passage sentence.
+--effort sets reasoning_effort of the salvage call (default none); a cut-off salvage answer has no vote.
 """
 import argparse
 import json
@@ -27,7 +30,7 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 
 from option_compare import EVIDENCE_SENTENCE, option_hits, split_options
-from run_gen import chat, make_messages
+from run_gen import chat, config, make_messages
 from utils import extract_letter
 
 SALVAGE_PROMPT = ("Your earlier reasoning on this question was cut off before you gave an answer:\n"
@@ -49,6 +52,8 @@ def main():
     parser.add_argument("--combined", action="store_true")
     parser.add_argument("--option-evidence", action="store_true")
     parser.add_argument("--tag", default="")
+    parser.add_argument("--hits-file", default=None)
+    parser.add_argument("--effort", default="none", help="reasoning_effort of the salvage call")
     args = parser.parse_args()
     assert args.combined or not args.option_evidence
 
@@ -86,6 +91,10 @@ def main():
             attempts = "\n".join(f"<attempt {k}>\n{rec['samples'][j]['reasoning'] or ''}\n</attempt {k}>"
                                  for k, j in enumerate(i, 1))
             extra = COMBINED_PROMPT.format(attempts=attempts)
+            if args.hits_file:
+                ctx = "\n\n".join(f"[{n}] {h['text']}" for n, h in enumerate(file_hits[rec["question_id"]], 1))
+                messages[0] = {"role": "system", "content": messages[0]["content"] + "\n" + config.PASSAGE_SENTENCE}
+                messages[-1] = {"role": "user", "content": f"Context:\n{ctx}\n\n" + messages[-1]["content"]}
             if args.option_evidence:
                 _, opts = split_options(question)
                 blocks = ["Passages for ({}) {}:\n{}".format(c, opts.get(c, ""), "\n".join(
@@ -98,7 +107,7 @@ def main():
         messages[-1] = {"role": "user", "content": messages[-1]["content"] + "\n\n" + extra}
         row = {"question_id": rec["question_id"], "sample": i}
         try:
-            raw, _, finish, usage, attempts = chat(messages, args.temperature, "none")
+            raw, _, finish, usage, attempts = chat(messages, args.temperature, args.effort)
             row.update(raw=raw, letter=extract_letter(raw, letters), finish_reason=finish,
                        usage=usage, api_attempts=attempts)
         except Exception as exc:
@@ -109,9 +118,12 @@ def main():
             print(f"{row['question_id']}#{i}: {row.get('letter')}{' ERROR' if 'error' in row else ''}", flush=True)
 
     import pandas as pd
-    from run_gen import config
     df = pd.read_csv(os.path.join(config.BASE_DIR, "data", "mmlu_pro_subset.csv"), dtype={"question_id": str})
     rec_question = dict(zip(df["question_id"], df["prompts"].astype(str)))
+    file_hits = {}
+    if args.hits_file:
+        file_hits = {r["question_id"]: r["retrieved"] for r in map(json.loads, open(args.hits_file, encoding="utf-8"))}
+        assert all(rec["question_id"] in file_hits for rec, _ in jobs), "--hits-file lacks questions"
     hits = {}
     if args.option_evidence:
         hits = option_hits([rec["question_id"] for rec, _ in jobs], rec_question, 2,

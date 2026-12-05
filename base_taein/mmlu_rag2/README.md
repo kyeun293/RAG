@@ -133,3 +133,31 @@ A reasoning-none re-decision is worse than the salvage answer it replaces; passa
 | with per-option passages | 76.6% | vs rerun +12/−9, p=0.66; vs first +16/−6, p=0.052 |
 
 Passages may add ~1%p at most; not distinguishable from run-to-run noise on dev.
+
+## Stage 3 (12/05): hard questions and retrieval quality
+
+### Effort of the combined salvage call (low G log)
+none 74.6% (rerun 76.0%), minimal 76.2% (1/296 cut), low 64.4% (214/296 cut, so no answer).
+The salvage call must not reason long; none and minimal are the same within noise.
+
+### Retrieval variants, D1 on the 170 questions with all 3 samples truncated (`retrieve_variants.py`)
+5 passages each (textbooks + wiki), judged with the gold answer (`evidence.py --qids`).
+
+| variant | any decisive (170) | on G-wrong questions (~89) |
+|---|---:|---:|
+| full prompt (B1) | 30.6% | 27.0% |
+| stem only | 25.9% | 21.3% |
+| per-option (top by score) | 35.5% | 32.6% |
+| stem + tail of truncated reasoning | 33.5% | 28.1% |
+| top-3 widened with neighbours | 27.5% | 23.0% |
+| **HyDE (1 call, passage without the answer)** | **45.0%** | **43.2%** |
+
+### HyDE passages in the combined salvage call
+296 questions with any truncation: HyDE (1 call) → top-5 → combined salvage with them (B1 format).
+75.0% (calls: 3 + HyDE + salvage, mean ≈4.2, max 5), same as salvage without passages
+(74.6 / 76.0 / 76.2%). On the 76 hard questions where the judge found a decisive HyDE passage,
+salvage with passages 52.6% vs 50.0–59.2% without. Two HyDE generations share only 69% of
+their passages. Inspected failures: decisive chunk missing after regeneration, lenient judge,
+and the reasoning-none salvage call misreading the question despite the passage.
+Retrieval quality improved, but a reasoning-none decision does not use the evidence.
+Next: HyDE passages in the reasoning calls themselves (`logs/run_hyde_rag_dev.sh`).
