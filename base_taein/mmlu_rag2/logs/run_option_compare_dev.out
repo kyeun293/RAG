@@ -1,0 +1,43 @@
+=== compare ev-none start 2026-12-05T15:44:57+09:00
+retrieved 25/231
+retrieved 50/231
+retrieved 75/231
+retrieved 100/231
+retrieved 125/231
+retrieved 150/231
+retrieved 175/231
+retrieved 200/231
+retrieved 225/231
+231 weak-vote questions (of 500)
+Saved 231 to logs/g_re-low_vote_t10_dev.compare_ev-none.jsonl; errors 0, truncated 2, unparsed 0
+G (vote + combined salvage): weak-vote questions 231
+  G           74.6%  weak-q  55.8%  vs B0 vote +55/-18 p=0.000  vs G +0/-0 p=1.000  calls mean 3.59
+  ev-none     69.0%  weak-q  43.7%  vs B0 vote +45/-36 p=0.374  vs G +13/-41 p=0.000  calls mean 4.05
+=== compare ev-none end 2026-12-05T15:50:37+09:00 exit 0
+=== compare noev-none start 2026-12-05T15:50:37+09:00
+231 weak-vote questions (of 500)
+Saved 231 to logs/g_re-low_vote_t10_dev.compare_noev-none.jsonl; errors 0, truncated 0, unparsed 0
+G (vote + combined salvage): weak-vote questions 231
+  G           74.6%  weak-q  55.8%  vs B0 vote +55/-18 p=0.000  vs G +0/-0 p=1.000  calls mean 3.59
+  ev-none     69.0%  weak-q  43.7%  vs B0 vote +45/-36 p=0.374  vs G +13/-41 p=0.000  calls mean 4.05
+  noev-none   69.2%  weak-q  44.2%  vs B0 vote +37/-27 p=0.260  vs G +12/-39 p=0.000  calls mean 4.05
+=== compare noev-none end 2026-12-05T15:53:00+09:00 exit 0
+=== compare ev-low start 2026-12-05T15:53:00+09:00
+231 weak-vote questions (of 500)
+Saved 231 to logs/g_re-low_vote_t10_dev.compare_ev-low.jsonl; errors 0, truncated 206, unparsed 206
+G (vote + combined salvage): weak-vote questions 231
+  G           74.6%  weak-q  55.8%  vs B0 vote +55/-18 p=0.000  vs G +0/-0 p=1.000  calls mean 3.59
+  ev-none     69.0%  weak-q  43.7%  vs B0 vote +45/-36 p=0.374  vs G +13/-41 p=0.000  calls mean 4.05
+  noev-none   69.2%  weak-q  44.2%  vs B0 vote +37/-27 p=0.260  vs G +12/-39 p=0.000  calls mean 4.05
+  ev-low      74.8%  weak-q  56.3%  vs B0 vote +56/-18 p=0.000  vs G +1/-0 p=1.000  calls mean 4.05
+=== compare ev-low end 2026-12-05T16:06:29+09:00 exit 0
+=== compare noev-low start 2026-12-05T16:06:29+09:00
+231 weak-vote questions (of 500)
+Saved 231 to logs/g_re-low_vote_t10_dev.compare_noev-low.jsonl; errors 0, truncated 201, unparsed 201
+G (vote + combined salvage): weak-vote questions 231
+  G           74.6%  weak-q  55.8%  vs B0 vote +55/-18 p=0.000  vs G +0/-0 p=1.000  calls mean 3.59
+  ev-none     69.0%  weak-q  43.7%  vs B0 vote +45/-36 p=0.374  vs G +13/-41 p=0.000  calls mean 4.05
+  noev-none   69.2%  weak-q  44.2%  vs B0 vote +37/-27 p=0.260  vs G +12/-39 p=0.000  calls mean 4.05
+  ev-low      74.8%  weak-q  56.3%  vs B0 vote +56/-18 p=0.000  vs G +1/-0 p=1.000  calls mean 4.05
+  noev-low    74.6%  weak-q  55.8%  vs B0 vote +55/-18 p=0.000  vs G +0/-0 p=1.000  calls mean 4.05
+=== compare noev-low end 2026-12-05T16:19:50+09:00 exit 0

@@ -1,0 +1,914 @@
+=== salvage_all g_re-low_vote_t10_dev start 2026-12-05T15:38:38+09:00
+296 questions to salvage (0 already done)
+mmlupro-1549#[0]: F
+mmlupro-2658#[2]: C
+mmlupro-4918#[2]: I
+mmlupro-10843#[0, 1, 2]: C
+mmlupro-10998#[0, 1, 2]: C
+mmlupro-10923#[0, 1, 2]: C
+mmlupro-2790#[0, 2]: H
+mmlupro-1324#[0, 1, 2]: D
+mmlupro-4991#[0, 1, 2]: A
+mmlupro-10909#[0, 1, 2]: B
+mmlupro-5048#[0, 1]: D
+mmlupro-4862#[1, 2]: A
+mmlupro-4790#[0, 1, 2]: C
+mmlupro-2309#[0, 2]: H
+mmlupro-2145#[0, 1, 2]: C
+mmlupro-1384#[0, 1, 2]: H
+mmlupro-4954#[0]: J
+mmlupro-988#[1, 2]: G
+mmlupro-4774#[2]: C
+mmlupro-1196#[0, 1, 2]: I
+mmlupro-1745#[0, 1, 2]: A
+mmlupro-11080#[0]: G
+mmlupro-484#[1]: A
+mmlupro-1377#[1, 2]: C
+mmlupro-10974#[2]: C
+mmlupro-2767#[0, 1, 2]: E
+mmlupro-4998#[0]: B
+mmlupro-1706#[0, 1, 2]: C
+mmlupro-11201#[0, 1, 2]: J
+mmlupro-4768#[0, 1]: B
+mmlupro-72#[0, 1, 2]: J
+mmlupro-172#[0, 2]: I
+mmlupro-4982#[0, 1, 2]: D
+mmlupro-11200#[0, 1, 2]: C
+mmlupro-1382#[0, 1, 2]: A
+mmlupro-1419#[0, 1, 2]: D
+mmlupro-921#[0, 1, 2]: F
+mmlupro-955#[0, 1, 2]: A
+mmlupro-10817#[0, 1, 2]: G
+mmlupro-1424#[0, 1, 2]: F
+mmlupro-4857#[0, 1]: A
+mmlupro-4866#[0]: E
+mmlupro-1392#[0, 1, 2]: B
+mmlupro-2282#[1, 2]: H
+mmlupro-2157#[1, 2]: H
+mmlupro-4695#[0, 1, 2]: D
+mmlupro-1844#[0, 1, 2]: C
+mmlupro-1438#[0, 1, 2]: C
+mmlupro-11036#[0, 1, 2]: C
+mmlupro-2185#[0, 2]: D
+mmlupro-10893#[1, 2]: G
+mmlupro-4772#[0, 1, 2]: G
+mmlupro-10940#[0, 1, 2]: G
+mmlupro-137#[1, 2]: F
+mmlupro-1191#[0, 1, 2]: H
+mmlupro-2635#[1]: D
+mmlupro-407#[0, 1, 2]: F
+mmlupro-11094#[0, 1, 2]: I
+mmlupro-2095#[0, 1, 2]: E
+mmlupro-818#[2]: E
+mmlupro-1026#[0, 2]: H
+mmlupro-10994#[1, 2]: B
+mmlupro-4835#[0, 1, 2]: A
+mmlupro-11165#[0, 1, 2]: J
+mmlupro-11009#[0, 1, 2]: C
+mmlupro-11107#[0, 1, 2]: F
+mmlupro-11119#[0, 1, 2]: D
+mmlupro-4726#[0, 1, 2]: C
+mmlupro-934#[0, 1, 2]: H
+mmlupro-11135#[2]: I
+mmlupro-1391#[2]: E
+mmlupro-2184#[1]: E
+mmlupro-1218#[0, 1, 2]: E
+mmlupro-1110#[1]: C
+mmlupro-5021#[0, 1, 2]: F
+mmlupro-1587#[0]: E
+mmlupro-525#[0, 1, 2]: H
+mmlupro-10851#[0, 1, 2]: I
+mmlupro-2737#[0, 1, 2]: F
+mmlupro-4963#[1]: G
+mmlupro-237#[0, 1, 2]: F
+mmlupro-1320#[0, 1, 2]: A
+mmlupro-1998#[0]: B
+mmlupro-10860#[0]: C
+mmlupro-5023#[0, 1, 2]: B
+mmlupro-555#[0, 1, 2]: A
+mmlupro-2344#[1]: A
+mmlupro-1463#[0, 1, 2]: I
+mmlupro-2128#[1]: I
+mmlupro-10782#[0, 1, 2]: D
+mmlupro-2692#[0, 1, 2]: G
+mmlupro-1340#[0, 1, 2]: I
+mmlupro-2754#[0, 1, 2]: H
+mmlupro-1179#[0]: F
+mmlupro-10802#[0, 2]: D
+mmlupro-11166#[0, 1, 2]: C
+mmlupro-11104#[0, 1]: A
+mmlupro-2795#[0, 1, 2]: J
+mmlupro-1210#[0, 1, 2]: G
+mmlupro-5018#[1, 2]: G
+mmlupro-1589#[0, 1, 2]: D
+mmlupro-10915#[0, 2]: D
+mmlupro-4950#[0]: F
+mmlupro-1753#[0, 1, 2]: G
+mmlupro-1304#[0, 1, 2]: A
+mmlupro-10906#[1, 2]: F
+mmlupro-10814#[2]: A
+mmlupro-1091#[0, 1, 2]: A
+mmlupro-1146#[0, 1, 2]: E
+mmlupro-1449#[0, 1, 2]: G
+mmlupro-1796#[0, 1, 2]: E
+mmlupro-1414#[0, 1, 2]: D
+mmlupro-4945#[0, 1, 2]: H
+mmlupro-5005#[1, 2]: A
+mmlupro-1426#[0, 2]: B
+mmlupro-1499#[0, 1, 2]: D
+mmlupro-833#[0, 1, 2]: H
+mmlupro-11263#[0, 1, 2]: A
+mmlupro-10871#[0, 1, 2]: F
+mmlupro-11150#[0, 1, 2]: D
+mmlupro-10924#[0, 1, 2]: C
+mmlupro-571#[0, 1, 2]: C
+mmlupro-5042#[0]: J
+mmlupro-1946#[0, 1, 2]: B
+mmlupro-2010#[0, 1, 2]: I
+mmlupro-1643#[0, 1, 2]: E
+mmlupro-1153#[0, 1, 2]: E
+mmlupro-4692#[2]: B
+mmlupro-791#[2]: J
+mmlupro-121#[0, 2]: F
+mmlupro-5003#[2]: C
+mmlupro-4745#[0, 1, 2]: B
+mmlupro-4841#[1]: D
+mmlupro-4935#[0, 1, 2]: E
+mmlupro-1048#[0, 1, 2]: I
+mmlupro-844#[0, 1, 2]: I
+mmlupro-4956#[0]: C
+mmlupro-925#[0, 1, 2]: E
+mmlupro-1429#[0, 1, 2]: A
+mmlupro-951#[0, 1, 2]: A
+mmlupro-11108#[0, 1, 2]: D
+mmlupro-2190#[0]: F
+mmlupro-4776#[1]: C
+mmlupro-10884#[0, 1, 2]: A
+mmlupro-293#[0, 1, 2]: D
+mmlupro-1966#[0, 1]: D
+mmlupro-1858#[0, 1, 2]: C
+mmlupro-10877#[2]: E
+mmlupro-4849#[2]: A
+mmlupro-2507#[0, 1, 2]: E
+mmlupro-1459#[0, 1, 2]: A
+mmlupro-2660#[0]: D
+mmlupro-4831#[0, 1, 2]: G
+mmlupro-370#[0, 1, 2]: H
+mmlupro-2649#[0]: I
+mmlupro-2637#[0, 1, 2]: B
+mmlupro-2682#[1, 2]: E
+mmlupro-599#[0, 1, 2]: F
+mmlupro-11061#[2]: B
+mmlupro-1635#[0, 1, 2]: F
+mmlupro-463#[0]: I
+mmlupro-1108#[2]: G
+mmlupro-518#[0, 1, 2]: A
+mmlupro-5032#[0, 1, 2]: G
+mmlupro-1722#[0, 1, 2]: J
+mmlupro-1730#[0, 1]: E
+mmlupro-1337#[0, 1, 2]: G
+mmlupro-1208#[0, 1, 2]: A
+mmlupro-1252#[0, 1, 2]: A
+mmlupro-5013#[0, 1, 2]: B
+mmlupro-2508#[1, 2]: F
+mmlupro-1759#[2]: D
+mmlupro-4844#[0, 1]: J
+mmlupro-11275#[1]: C
+mmlupro-10981#[0, 1, 2]: E
+mmlupro-1550#[0]: G
+mmlupro-1645#[0]: H
+mmlupro-2389#[0, 1, 2]: E
+mmlupro-4720#[0, 1, 2]: D
+mmlupro-4883#[1]: A
+mmlupro-1224#[0, 1, 2]: B
+mmlupro-435#[0, 1]: I
+mmlupro-11040#[0, 1, 2]: D
+mmlupro-4784#[0, 1, 2]: C
+mmlupro-877#[0, 1, 2]: I
+mmlupro-299#[0, 1, 2]: J
+mmlupro-4893#[0, 1, 2]: G
+mmlupro-10799#[0, 1, 2]: A
+mmlupro-196#[1]: E
+mmlupro-11063#[0, 1, 2]: I
+mmlupro-1557#[0, 1, 2]: C
+mmlupro-10792#[0, 2]: A
+mmlupro-4795#[0, 1, 2]: D
+mmlupro-2590#[0, 2]: B
+mmlupro-1152#[0, 1, 2]: B
+mmlupro-11114#[0, 1, 2]: J
+mmlupro-1897#[0, 1, 2]: G
+mmlupro-4693#[0, 1, 2]: D
+mmlupro-1137#[0, 1, 2]: C
+mmlupro-1526#[0, 1, 2]: E
+mmlupro-5015#[0, 2]: H
+mmlupro-1052#[1]: A
+mmlupro-10992#[0, 1, 2]: A
+mmlupro-11028#[0, 1, 2]: G
+mmlupro-906#[0, 1, 2]: F
+mmlupro-734#[0, 1, 2]: F
+mmlupro-2723#[0, 1, 2]: E
+mmlupro-4968#[0, 1, 2]: G
+mmlupro-900#[2]: A
+mmlupro-10979#[0, 2]: E
+mmlupro-10952#[0, 1, 2]: H
+mmlupro-1483#[0, 1, 2]: E
+mmlupro-4673#[0, 1, 2]: G
+mmlupro-306#[0, 1, 2]: I
+mmlupro-403#[0]: J
+mmlupro-4789#[0, 1, 2]: J
+mmlupro-1408#[0, 1, 2]: A
+mmlupro-2509#[0, 1, 2]: B
+mmlupro-139#[0, 1, 2]: G
+mmlupro-1574#[0, 1, 2]: G
+mmlupro-76#[0, 1, 2]: D
+mmlupro-2540#[0, 1, 2]: B
+mmlupro-2312#[2]: E
+mmlupro-2574#[0, 2]: C
+mmlupro-4806#[0, 1]: B
+mmlupro-152#[0]: E
+mmlupro-113#[0, 1, 2]: C
+mmlupro-4737#[0, 1, 2]: A
+mmlupro-4848#[0, 1]: C
+mmlupro-1552#[0, 1, 2]: C
+mmlupro-5006#[0, 1, 2]: E
+mmlupro-10964#[0, 1, 2]: A
+mmlupro-11283#[0, 2]: A
+mmlupro-897#[0, 1, 2]: G
+mmlupro-5019#[0, 1, 2]: I
+mmlupro-4952#[1]: A
+mmlupro-10828#[1]: G
+mmlupro-309#[0]: G
+mmlupro-4738#[0, 1]: C
+mmlupro-2516#[1, 2]: G
+mmlupro-11194#[0, 1, 2]: A
+mmlupro-922#[0, 1, 2]: D
+mmlupro-1667#[0, 1, 2]: C
+mmlupro-4880#[2]: G
+mmlupro-10944#[0, 1]: A
+mmlupro-2570#[0]: H
+mmlupro-2735#[0, 1, 2]: B
+mmlupro-4932#[0, 1]: B
+mmlupro-4812#[0, 1]: B
+mmlupro-892#[0, 1, 2]: F
+mmlupro-10953#[0, 2]: A
+mmlupro-974#[0, 1, 2]: F
+mmlupro-4853#[0, 2]: I
+mmlupro-4816#[0, 1, 2]: A
+mmlupro-1242#[0, 1, 2]: A
+mmlupro-10791#[0, 1, 2]: I
+mmlupro-10844#[0, 1]: J
+mmlupro-4711#[1, 2]: H
+mmlupro-646#[1]: B
+mmlupro-2046#[0, 1]: D
+mmlupro-11060#[0, 1, 2]: J
+mmlupro-88#[0, 2]: B
+mmlupro-1849#[0]: E
+mmlupro-2261#[1]: D
+mmlupro-822#[0, 1, 2]: A
+mmlupro-1605#[0, 1, 2]: D
+mmlupro-879#[0, 1]: I
+mmlupro-2087#[2]: G
+mmlupro-4824#[0, 1, 2]: C
+mmlupro-10904#[1, 2]: I
+mmlupro-2327#[1]: E
+mmlupro-497#[1, 2]: C
+mmlupro-4791#[0]: G
+mmlupro-1598#[0, 1, 2]: A
+mmlupro-2554#[0, 1, 2]: A
+mmlupro-758#[1, 2]: D
+mmlupro-1543#[0, 1, 2]: D
+mmlupro-326#[0]: G
+mmlupro-1525#[2]: B
+mmlupro-1246#[0, 1, 2]: B
+mmlupro-856#[0, 2]: I
+mmlupro-4779#[0, 1, 2]: C
+mmlupro-10895#[0, 1, 2]: B
+mmlupro-762#[0]: I
+mmlupro-898#[0, 1, 2]: C
+mmlupro-2019#[0]: I
+mmlupro-4885#[0]: J
+mmlupro-1157#[0, 1, 2]: H
+mmlupro-11037#[0, 2]: A
+mmlupro-4916#[1, 2]: E
+mmlupro-11197#[2]: D
+mmlupro-1114#[0, 1, 2]: B
+mmlupro-11082#[0, 1, 2]: I
+mmlupro-1074#[0, 1]: J
+mmlupro-2069#[0, 1, 2]: B
+mmlupro-4786#[2]: I
+Saved to logs/g_re-low_vote_t10_dev.salvage_all.jsonl
+=== salvage_all g_re-low_vote_t10_dev end 2026-12-05T15:42:39+09:00 exit 0
+=== salvage_all g_re-medium_vote_t10_dev start 2026-12-05T15:42:39+09:00
+297 questions to salvage (0 already done)
+mmlupro-10923#[0, 1, 2]: C
+mmlupro-10843#[0, 1, 2]: G
+mmlupro-10998#[0, 1, 2]: C
+mmlupro-10909#[0, 1, 2]: B
+mmlupro-1324#[0, 1, 2]: D
+mmlupro-4918#[0, 2]: I
+mmlupro-2790#[0, 1, 2]: H
+mmlupro-4991#[0, 1, 2]: A
+mmlupro-11057#[1]: B
+mmlupro-2145#[0, 1, 2]: C
+mmlupro-1384#[0, 1, 2]: H
+mmlupro-4862#[0, 1, 2]: A
+mmlupro-4954#[0, 1, 2]: J
+mmlupro-484#[0, 1]: C
+mmlupro-5048#[0, 1]: D
+mmlupro-11018#[1]: H
+mmlupro-973#[1]: H
+mmlupro-988#[1]: B
+mmlupro-4774#[0]: C
+mmlupro-11080#[0, 2]: G
+mmlupro-1196#[0, 1, 2]: I
+mmlupro-4790#[0, 1, 2]: H
+mmlupro-2767#[0, 1, 2]: A
+mmlupro-11201#[0, 1, 2]: J
+mmlupro-1745#[0, 1, 2]: A
+mmlupro-1339#[1]: A
+mmlupro-1706#[0, 1, 2]: C
+mmlupro-4768#[0, 1]: B
+mmlupro-1377#[0, 1, 2]: A
+mmlupro-1419#[0, 1, 2]: A
+mmlupro-11200#[0, 1, 2]: C
+mmlupro-72#[0, 1, 2]: J
+mmlupro-172#[1, 2]: I
+mmlupro-10817#[1, 2]: G
+mmlupro-4982#[0, 1, 2]: J
+mmlupro-2488#[2]: E
+mmlupro-1382#[0, 1, 2]: D
+mmlupro-4857#[1, 2]: A
+mmlupro-955#[0, 1, 2]: A
+mmlupro-2157#[0, 1]: H
+mmlupro-921#[0, 1, 2]: F
+mmlupro-4695#[1, 2]: D
+mmlupro-2282#[0, 1]: H
+mmlupro-1424#[0, 1, 2]: F
+mmlupro-937#[1]: D
+mmlupro-1438#[0, 1, 2]: C
+mmlupro-137#[0, 1, 2]: F
+mmlupro-2095#[0, 1, 2]: F
+mmlupro-10940#[0, 1, 2]: F
+mmlupro-4772#[0, 1, 2]: G
+mmlupro-2185#[0]: D
+mmlupro-1844#[0, 1, 2]: B
+mmlupro-11036#[1, 2]: C
+mmlupro-1392#[0, 1, 2]: A
+mmlupro-10893#[1, 2]: G
+mmlupro-4763#[0]: J
+mmlupro-1191#[0, 1, 2]: H
+mmlupro-11094#[0, 2]: I
+mmlupro-11107#[0, 1, 2]: F
+mmlupro-4978#[0, 1]: B
+mmlupro-407#[1, 2]: E
+mmlupro-4835#[0, 1]: C
+mmlupro-11009#[0, 1, 2]: C
+mmlupro-10994#[0, 1, 2]: B
+mmlupro-1026#[0, 1, 2]: H
+mmlupro-934#[0, 2]: H
+mmlupro-1110#[0, 1, 2]: C
+mmlupro-11165#[0, 2]: J
+mmlupro-10851#[0, 1, 2]: G
+mmlupro-4726#[1]: C
+mmlupro-5021#[0, 2]: F
+mmlupro-1218#[0, 1, 2]: E
+mmlupro-11119#[0, 1, 2]: A
+mmlupro-1391#[0, 1, 2]: E
+mmlupro-2472#[0]: I
+mmlupro-2184#[0]: A
+mmlupro-2737#[2]: F
+mmlupro-2639#[1]: H
+mmlupro-1587#[0, 1]: E
+mmlupro-237#[0, 1, 2]: F
+mmlupro-1340#[0, 1, 2]: I
+mmlupro-10860#[2]: C
+mmlupro-555#[0, 1, 2]: C
+mmlupro-4704#[0]: H
+mmlupro-1079#[0, 2]: G
+mmlupro-10782#[0, 1, 2]: D
+mmlupro-5023#[0, 1, 2]: A
+mmlupro-2692#[0, 1]: G
+mmlupro-2344#[2]: A
+mmlupro-11166#[0, 1, 2]: C
+mmlupro-1179#[2]: F
+mmlupro-2754#[0, 1, 2]: H
+mmlupro-1210#[0, 1, 2]: A
+mmlupro-525#[0, 1, 2]: H
+mmlupro-1320#[1, 2]: A
+mmlupro-4963#[0, 1, 2]: G
+mmlupro-10802#[0, 2]: D
+mmlupro-2795#[0, 1, 2]: A
+mmlupro-1666#[1]: I
+mmlupro-1753#[0, 1, 2]: B
+mmlupro-10915#[0, 1, 2]: D
+mmlupro-4974#[0]: I
+mmlupro-5018#[0, 1]: G
+mmlupro-1463#[0, 1, 2]: J
+mmlupro-1091#[0, 1, 2]: I
+mmlupro-2128#[0, 2]: I
+mmlupro-577#[1]: G
+mmlupro-1449#[0, 1, 2]: I
+mmlupro-4950#[2]: F
+mmlupro-1796#[0, 1, 2]: C
+mmlupro-10906#[0, 1, 2]: F
+mmlupro-1146#[0, 1, 2]: E
+mmlupro-1414#[0, 1]: D
+mmlupro-1578#[0, 2]: G
+mmlupro-833#[0, 1, 2]: H
+mmlupro-1589#[0, 1, 2]: D
+mmlupro-5005#[0, 1, 2]: G
+mmlupro-1426#[0, 1, 2]: B
+mmlupro-11150#[0, 1, 2]: D
+mmlupro-11263#[0, 1, 2]: A
+mmlupro-10924#[1, 2]: C
+mmlupro-4945#[0, 1, 2]: E
+mmlupro-2010#[1, 2]: I
+mmlupro-1304#[0, 1, 2]: A
+mmlupro-571#[0, 1, 2]: C
+mmlupro-5042#[0]: J
+mmlupro-1153#[0, 1, 2]: E
+mmlupro-10871#[0, 1, 2]: G
+mmlupro-1643#[0, 1]: E
+mmlupro-1946#[0, 1, 2]: D
+mmlupro-4745#[0, 1, 2]: A
+mmlupro-4692#[1, 2]: B
+mmlupro-925#[0, 1, 2]: J
+mmlupro-4935#[0, 1, 2]: D
+mmlupro-844#[0, 1, 2]: I
+mmlupro-2496#[2]: B
+mmlupro-1429#[0, 1, 2]: F
+mmlupro-11104#[0, 2]: A
+mmlupro-1048#[0, 1, 2]: F
+mmlupro-10884#[0, 1, 2]: A
+mmlupro-121#[0, 1]: F
+mmlupro-10903#[1]: B
+mmlupro-4956#[0, 1, 2]: C
+mmlupro-2190#[0, 1]: F
+mmlupro-370#[0, 1, 2]: E
+mmlupro-11108#[0, 1, 2]: D
+mmlupro-1966#[2]: D
+mmlupro-4849#[0, 2]: A
+mmlupro-293#[0, 1, 2]: D
+mmlupro-1858#[0, 1, 2]: C
+mmlupro-791#[1, 2]: J
+mmlupro-11078#[1, 2]: A
+mmlupro-4831#[0, 1, 2]: G
+mmlupro-2507#[0, 1, 2]: E
+mmlupro-2649#[0, 2]: C
+mmlupro-2637#[0, 1, 2]: B
+mmlupro-951#[0, 1, 2]: A
+mmlupro-1635#[0, 1, 2]: F
+mmlupro-2660#[2]: D
+mmlupro-1108#[0, 1]: G
+mmlupro-2682#[0]: E
+mmlupro-518#[0, 1, 2]: B
+mmlupro-1722#[1, 2]: J
+mmlupro-5032#[0, 1, 2]: A
+mmlupro-1730#[0]: F
+mmlupro-2389#[0, 1, 2]: F
+mmlupro-1152#[0, 1, 2]: B
+mmlupro-1337#[0, 1, 2]: G
+mmlupro-4720#[0, 1, 2]: D
+mmlupro-1459#[0, 1, 2]: A
+mmlupro-5013#[0, 1, 2]: J
+mmlupro-1208#[0, 1, 2]: A
+mmlupro-2508#[0, 1, 2]: F
+mmlupro-1252#[0, 1, 2]: J
+mmlupro-4844#[0, 2]: C
+mmlupro-11275#[0]: C
+mmlupro-1759#[1, 2]: D
+mmlupro-10981#[0, 1, 2]: J
+mmlupro-1550#[0, 1, 2]: G
+mmlupro-4951#[1]: C
+mmlupro-599#[2]: F
+mmlupro-1137#[0, 1, 2]: C
+mmlupro-299#[0, 1, 2]: B
+mmlupro-4784#[0, 1, 2]: C
+mmlupro-435#[0, 1, 2]: I
+mmlupro-1224#[0, 1, 2]: B
+mmlupro-877#[0, 1, 2]: I
+mmlupro-4893#[0, 1, 2]: None
+mmlupro-4883#[0, 1]: A
+mmlupro-2723#[0, 1, 2]: E
+mmlupro-11063#[0, 1, 2]: I
+mmlupro-1897#[1, 2]: F
+mmlupro-1557#[0, 1, 2]: C
+mmlupro-10792#[2]: A
+mmlupro-10877#[1, 2]: E
+mmlupro-11114#[1, 2]: J
+mmlupro-2590#[2]: D
+mmlupro-4795#[0, 1, 2]: E
+mmlupro-11040#[0, 1, 2]: D
+mmlupro-4693#[0, 1, 2]: A
+mmlupro-11028#[0, 1, 2]: E
+mmlupro-5015#[0, 1]: H
+mmlupro-1526#[0, 1, 2]: E
+mmlupro-1052#[1, 2]: A
+mmlupro-1499#[0, 1, 2]: D
+mmlupro-10992#[0, 1, 2]: A
+mmlupro-10952#[0, 1, 2]: H
+mmlupro-734#[0, 1, 2]: F
+mmlupro-900#[1, 2]: A
+mmlupro-566#[2]: F
+mmlupro-4968#[2]: G
+mmlupro-76#[1, 2]: A
+mmlupro-10979#[0, 1, 2]: E
+mmlupro-1408#[0, 1, 2]: F
+mmlupro-306#[0, 1, 2]: J
+mmlupro-4673#[0, 2]: D
+mmlupro-113#[0, 1, 2]: B
+mmlupro-4789#[0, 1, 2]: G
+mmlupro-139#[0, 1, 2]: G
+mmlupro-906#[0, 1, 2]: D
+mmlupro-2509#[0, 1, 2]: C
+mmlupro-1574#[0, 1, 2]: C
+mmlupro-11283#[0, 1, 2]: A
+mmlupro-2540#[0, 1, 2]: A
+mmlupro-4813#[0, 2]: A
+mmlupro-4806#[0, 1, 2]: A
+mmlupro-2574#[1, 2]: C
+mmlupro-11182#[2]: A
+mmlupro-1483#[0, 1, 2]: E
+mmlupro-5019#[0, 1, 2]: D
+mmlupro-4932#[0, 2]: B
+mmlupro-10799#[0, 1, 2]: C
+mmlupro-4848#[0, 2]: C
+mmlupro-762#[0, 2]: I
+mmlupro-897#[0, 1, 2]: G
+mmlupro-5006#[0, 1, 2]: E
+mmlupro-1552#[0, 1, 2]: J
+mmlupro-10964#[0, 1, 2]: H
+mmlupro-309#[2]: G
+mmlupro-4738#[0, 1, 2]: C
+mmlupro-10944#[1, 2]: A
+mmlupro-2570#[1]: F
+mmlupro-922#[0, 1, 2]: D
+mmlupro-974#[0, 1, 2]: B
+mmlupro-1667#[0, 1, 2]: C
+mmlupro-4737#[1]: A
+mmlupro-11194#[0, 1, 2]: A
+mmlupro-10791#[0, 1, 2]: G
+mmlupro-2516#[1, 2]: G
+mmlupro-10828#[0, 1]: G
+mmlupro-10953#[0, 1, 2]: A
+mmlupro-892#[0, 1, 2]: C
+mmlupro-4711#[1]: H
+mmlupro-4812#[0, 1, 2]: B
+mmlupro-1605#[1, 2]: D
+mmlupro-4816#[0, 1, 2]: A
+mmlupro-4952#[1]: A
+mmlupro-4758#[0]: I
+mmlupro-1242#[0]: A
+mmlupro-2046#[0, 1, 2]: D
+mmlupro-4880#[0, 2]: G
+mmlupro-10844#[0, 1, 2]: J
+mmlupro-11060#[0, 1, 2]: J
+mmlupro-2261#[1]: A
+mmlupro-758#[0, 1, 2]: D
+mmlupro-2735#[0, 2]: B
+mmlupro-4786#[0, 2]: I
+mmlupro-88#[2]: B
+mmlupro-2327#[0]: E
+mmlupro-879#[0, 1, 2]: A
+mmlupro-1525#[2]: B
+mmlupro-822#[0, 1, 2]: A
+mmlupro-4853#[0, 1, 2]: I
+mmlupro-10904#[0, 1, 2]: I
+mmlupro-898#[0, 1, 2]: C
+mmlupro-4791#[1, 2]: C
+mmlupro-4824#[0, 1, 2]: C
+mmlupro-1598#[0, 1, 2]: A
+mmlupro-2554#[1]: A
+mmlupro-1246#[0, 1, 2]: B
+mmlupro-4779#[1, 2]: C
+mmlupro-4916#[2]: E
+mmlupro-4748#[1]: F
+mmlupro-1543#[0, 1, 2]: D
+mmlupro-856#[0, 1, 2]: I
+mmlupro-11197#[0, 1]: D
+mmlupro-409#[2]: E
+mmlupro-2069#[0, 1, 2]: B
+mmlupro-11082#[0, 1, 2]: I
+mmlupro-1114#[0, 2]: C
+mmlupro-1074#[0, 1, 2]: J
+mmlupro-497#[0]: C
+mmlupro-11037#[0, 1, 2]: J
+mmlupro-1157#[0, 1, 2]: H
+mmlupro-326#[2]: G
+mmlupro-10895#[0, 1, 2]: A
+mmlupro-2420#[0, 1]: A
+Saved to logs/g_re-medium_vote_t10_dev.salvage_all.jsonl
+=== salvage_all g_re-medium_vote_t10_dev end 2026-12-05T15:45:15+09:00 exit 0
+=== salvage_all rag_tw_re-medium_vote_t10_dev start 2026-12-05T15:45:15+09:00
+309 questions to salvage (0 already done)
+mmlupro-2790#[0]: H
+mmlupro-2658#[0]: G
+mmlupro-1549#[0, 1]: F
+mmlupro-2417#[0, 1, 2]: E
+mmlupro-10998#[0]: C
+mmlupro-10843#[0, 1, 2]: E
+mmlupro-4991#[0, 1, 2]: A
+mmlupro-1384#[0, 1, 2]: B
+mmlupro-5048#[1]: D
+mmlupro-4862#[0, 1, 2]: G
+mmlupro-10909#[0, 1, 2]: B
+mmlupro-973#[0, 1]: H
+mmlupro-1324#[0, 1, 2]: D
+mmlupro-11057#[0, 1, 2]: B
+mmlupro-2145#[1, 2]: C
+mmlupro-4774#[0, 2]: C
+mmlupro-4954#[0, 2]: E
+mmlupro-484#[0, 2]: C
+mmlupro-4790#[1]: B
+mmlupro-1745#[0, 1, 2]: A
+mmlupro-11080#[0]: G
+mmlupro-988#[0, 1, 2]: B
+mmlupro-1196#[0, 1, 2]: I
+mmlupro-1339#[1, 2]: A
+mmlupro-11201#[0, 1, 2]: J
+mmlupro-4998#[0, 2]: B
+mmlupro-2767#[0, 1, 2]: C
+mmlupro-4768#[1, 2]: B
+mmlupro-2488#[1, 2]: E
+mmlupro-172#[0, 1, 2]: I
+mmlupro-1706#[0, 1, 2]: C
+mmlupro-4982#[0, 1, 2]: I
+mmlupro-1424#[0, 1, 2]: F
+mmlupro-955#[0, 1, 2]: A
+mmlupro-1382#[0, 1, 2]: D
+mmlupro-4866#[0]: E
+mmlupro-1392#[0, 1, 2]: D
+mmlupro-921#[0, 1, 2]: F
+mmlupro-1844#[0, 1, 2]: C
+mmlupro-2157#[0, 1]: H
+mmlupro-4695#[0, 1, 2]: D
+mmlupro-1377#[0, 2]: A
+mmlupro-2282#[1, 2]: B
+mmlupro-72#[0, 1, 2]: J
+mmlupro-10940#[0, 1, 2]: B
+mmlupro-2185#[1]: D
+mmlupro-1191#[0, 1, 2]: H
+mmlupro-11036#[0, 1]: C
+mmlupro-11200#[0, 1, 2]: B
+mmlupro-10893#[0]: G
+mmlupro-4978#[1, 2]: A
+mmlupro-137#[0, 1]: F
+mmlupro-4763#[2]: J
+mmlupro-2635#[0, 2]: J
+mmlupro-4772#[1, 2]: G
+mmlupro-1026#[0, 1, 2]: H
+mmlupro-4835#[0, 1, 2]: A
+mmlupro-10994#[0, 1, 2]: E
+mmlupro-11009#[0, 1, 2]: A
+mmlupro-1201#[0]: B
+mmlupro-11107#[0, 1, 2]: J
+mmlupro-582#[1, 2]: G
+mmlupro-11119#[0, 1, 2]: D
+mmlupro-11165#[0, 1, 2]: E
+mmlupro-11094#[0, 1, 2]: I
+mmlupro-10851#[0]: I
+mmlupro-1391#[0, 1, 2]: E
+mmlupro-1110#[0, 1]: C
+mmlupro-5021#[0, 1]: I
+mmlupro-2287#[0, 1, 2]: G
+mmlupro-2184#[0, 1, 2]: A
+mmlupro-2472#[0, 2]: I
+mmlupro-1419#[0, 1, 2]: F
+mmlupro-1587#[0, 1, 2]: E
+mmlupro-2639#[0]: H
+mmlupro-237#[0, 1, 2]: F
+mmlupro-525#[0, 1, 2]: H
+mmlupro-4963#[0, 1, 2]: C
+mmlupro-934#[0, 1, 2]: H
+mmlupro-10860#[0, 1, 2]: C
+mmlupro-1998#[2]: B
+mmlupro-4679#[0]: H
+mmlupro-1340#[0, 1, 2]: I
+mmlupro-5023#[0, 1, 2]: A
+mmlupro-555#[0, 1, 2]: B
+mmlupro-1320#[0, 1, 2]: A
+mmlupro-1463#[0, 1, 2]: J
+mmlupro-10782#[0, 1, 2]: D
+mmlupro-1438#[0, 1, 2]: F
+mmlupro-2128#[2]: I
+mmlupro-1079#[0, 1, 2]: G
+mmlupro-11166#[0, 1, 2]: A
+mmlupro-1179#[0, 1, 2]: F
+mmlupro-1210#[0, 1, 2]: G
+mmlupro-11104#[0]: A
+mmlupro-2754#[0, 2]: H
+mmlupro-2795#[0]: B
+mmlupro-1753#[0, 1, 2]: C
+mmlupro-4704#[1, 2]: H
+mmlupro-10858#[2]: A
+mmlupro-10915#[0, 1, 2]: D
+mmlupro-1589#[0, 1, 2]: D
+mmlupro-1304#[0, 1, 2]: A
+mmlupro-5018#[0, 1, 2]: F
+mmlupro-4974#[0, 1, 2]: I
+mmlupro-2692#[0, 1]: G
+mmlupro-1091#[0, 1, 2]: I
+mmlupro-1449#[0, 1, 2]: G
+mmlupro-10906#[1]: F
+mmlupro-4950#[0]: F
+mmlupro-1414#[0]: D
+mmlupro-10871#[0, 1, 2]: A
+mmlupro-1146#[0, 2]: E
+mmlupro-1578#[0]: H
+mmlupro-1796#[0, 1, 2]: H
+mmlupro-5005#[0, 1, 2]: G
+mmlupro-1426#[0, 1]: B
+mmlupro-4945#[0, 1, 2]: E
+mmlupro-11263#[0, 1, 2]: G
+mmlupro-100#[1]: E
+mmlupro-1499#[0, 1, 2]: D
+mmlupro-10924#[0, 1, 2]: C
+mmlupro-571#[0, 1, 2]: C
+mmlupro-1153#[0, 1, 2]: C
+mmlupro-2010#[0, 1, 2]: E
+mmlupro-11150#[0, 1, 2]: D
+mmlupro-5042#[0, 1, 2]: J
+mmlupro-1946#[0, 1, 2]: D
+mmlupro-1643#[2]: F
+mmlupro-4692#[1, 2]: J
+mmlupro-121#[0, 1, 2]: F
+mmlupro-833#[0, 1, 2]: H
+mmlupro-791#[1, 2]: J
+mmlupro-5003#[0, 2]: I
+mmlupro-4745#[0, 1, 2]: B
+mmlupro-2344#[0, 1, 2]: A
+mmlupro-4935#[0, 1, 2]: D
+mmlupro-2520#[1]: G
+mmlupro-844#[0, 2]: I
+mmlupro-1429#[0, 1, 2]: A
+mmlupro-10884#[0, 1, 2]: A
+mmlupro-4956#[0]: C
+mmlupro-1048#[0, 1, 2]: I
+mmlupro-370#[0, 1, 2]: B
+mmlupro-293#[0, 1, 2]: D
+mmlupro-2190#[0, 1]: F
+mmlupro-11108#[1, 2]: D
+mmlupro-951#[0, 1, 2]: B
+mmlupro-1486#[0, 1, 2]: E
+mmlupro-1966#[1, 2]: D
+mmlupro-4849#[1, 2]: A
+mmlupro-2507#[0, 1, 2]: D
+mmlupro-11078#[1, 2]: A
+mmlupro-1459#[0, 1, 2]: A
+mmlupro-720#[0]: B
+mmlupro-1858#[0, 1, 2]: C
+mmlupro-2649#[0, 2]: E
+mmlupro-2637#[0, 1, 2]: B
+mmlupro-10877#[0, 1, 2]: E
+mmlupro-4841#[1]: D
+mmlupro-4831#[0, 1, 2]: D
+mmlupro-2660#[0, 2]: D
+mmlupro-1108#[2]: G
+mmlupro-1722#[1, 2]: J
+mmlupro-1635#[0, 1, 2]: F
+mmlupro-2682#[0, 1, 2]: E
+mmlupro-1730#[0, 1, 2]: E
+mmlupro-599#[0, 2]: F
+mmlupro-518#[0, 1, 2]: C
+mmlupro-5032#[0, 1, 2]: D
+mmlupro-2389#[0, 1, 2]: C
+mmlupro-10820#[0]: G
+mmlupro-1252#[0, 1, 2]: F
+mmlupro-1152#[0, 1, 2]: B
+mmlupro-1645#[0, 1]: H
+mmlupro-1337#[0, 1, 2]: G
+mmlupro-925#[0, 1, 2]: A
+mmlupro-4720#[0, 1, 2]: D
+mmlupro-10802#[1, 2]: G
+mmlupro-2241#[2]: I
+mmlupro-2508#[0]: H
+mmlupro-1208#[0, 1, 2]: A
+mmlupro-10816#[0, 2]: B
+mmlupro-11275#[0, 1, 2]: C
+mmlupro-4844#[0, 1, 2]: C
+mmlupro-1759#[0, 1, 2]: D
+mmlupro-10838#[0]: C
+mmlupro-1550#[1]: G
+mmlupro-10981#[0, 1, 2]: E
+mmlupro-1137#[0, 1, 2]: C
+mmlupro-1224#[0, 1, 2]: A
+mmlupro-299#[0, 1, 2]: A
+mmlupro-11040#[0, 1, 2]: D
+mmlupro-1849#[0, 1, 2]: E
+mmlupro-877#[0, 1, 2]: I
+mmlupro-5013#[0, 1, 2]: J
+mmlupro-11233#[0]: C
+mmlupro-4784#[0, 1, 2]: C
+mmlupro-762#[0, 1, 2]: I
+mmlupro-1557#[0, 1, 2]: C
+mmlupro-2368#[2]: C
+mmlupro-152#[2]: E
+mmlupro-2723#[2]: E
+mmlupro-1897#[0, 1, 2]: G
+mmlupro-4795#[0, 1, 2]: E
+mmlupro-2590#[0, 1, 2]: F
+mmlupro-11028#[0, 1, 2]: A
+mmlupro-11114#[0, 1, 2]: J
+mmlupro-1526#[0, 1, 2]: A
+mmlupro-4693#[0, 1, 2]: A
+mmlupro-5015#[0, 2]: H
+mmlupro-734#[1, 2]: F
+mmlupro-4893#[0, 1, 2]: C
+mmlupro-1052#[0, 1]: A
+mmlupro-10992#[0, 1, 2]: A
+mmlupro-11063#[0, 1, 2]: I
+mmlupro-10792#[0, 1]: A
+mmlupro-906#[0, 1, 2]: F
+mmlupro-900#[0, 1, 2]: A
+mmlupro-566#[0]: I
+mmlupro-4968#[0, 1]: G
+mmlupro-10799#[0, 1, 2]: D
+mmlupro-76#[0, 1, 2]: D
+mmlupro-1408#[0, 1, 2]: F
+mmlupro-4673#[0, 1, 2]: D
+mmlupro-1483#[0, 1, 2]: E
+mmlupro-113#[0, 1, 2]: A
+mmlupro-4789#[0, 1, 2]: B
+mmlupro-139#[0, 1, 2]: G
+mmlupro-1218#[0, 1, 2]: E
+mmlupro-1552#[0, 1, 2]: C
+mmlupro-11283#[0, 1, 2]: A
+mmlupro-306#[0, 1, 2]: I
+mmlupro-4813#[0, 2]: A
+mmlupro-4806#[0, 2]: A
+mmlupro-2574#[0, 1, 2]: E
+mmlupro-10952#[0, 1, 2]: H
+mmlupro-5019#[0, 1, 2]: D
+mmlupro-4932#[0, 1, 2]: B
+mmlupro-10979#[0, 1, 2]: E
+mmlupro-4737#[0, 1, 2]: J
+mmlupro-2509#[0, 1, 2]: B
+mmlupro-4848#[0, 1, 2]: C
+mmlupro-10964#[0, 1, 2]: H
+mmlupro-2540#[0, 1, 2]: C
+mmlupro-1574#[0, 1, 2]: B
+mmlupro-309#[0, 2]: G
+mmlupro-10828#[0]: G
+mmlupro-2570#[1]: F
+mmlupro-922#[1, 2]: D
+mmlupro-5006#[1]: B
+mmlupro-2531#[1]: B
+mmlupro-4738#[0, 2]: C
+mmlupro-11194#[0, 2]: A
+mmlupro-10944#[0, 1, 2]: A
+mmlupro-10791#[0, 1, 2]: A
+mmlupro-974#[0, 1, 2]: F
+mmlupro-180#[0]: E
+mmlupro-10840#[2]: B
+mmlupro-4711#[0]: H
+mmlupro-4812#[0, 1, 2]: B
+mmlupro-4853#[0, 1, 2]: C
+mmlupro-11182#[0, 1, 2]: A
+mmlupro-897#[0, 1, 2]: G
+mmlupro-10953#[0, 1, 2]: A
+mmlupro-2735#[0, 1, 2]: H
+mmlupro-1605#[0, 1]: D
+mmlupro-1242#[0, 1, 2]: A
+mmlupro-4824#[2]: C
+mmlupro-10844#[0, 1, 2]: A
+mmlupro-646#[0, 2]: B
+mmlupro-4758#[2]: I
+mmlupro-2320#[0]: F
+mmlupro-4816#[0, 1, 2]: I
+mmlupro-2261#[1, 2]: A
+mmlupro-822#[0, 1, 2]: D
+mmlupro-1667#[0, 1, 2]: C
+mmlupro-2087#[0, 2]: G
+mmlupro-2046#[0, 1, 2]: D
+mmlupro-2420#[1]: A
+mmlupro-10904#[1]: I
+mmlupro-879#[0, 1]: A
+mmlupro-11060#[0, 1, 2]: J
+mmlupro-1525#[1, 2]: B
+mmlupro-898#[0, 1, 2]: C
+mmlupro-497#[0, 2]: C
+mmlupro-2327#[0, 1]: E
+mmlupro-2554#[0, 1, 2]: A
+mmlupro-1246#[0, 1, 2]: B
+mmlupro-4748#[0, 1, 2]: F
+mmlupro-1543#[0, 1, 2]: D
+mmlupro-4916#[0, 1]: F
+mmlupro-326#[0, 1, 2]: G
+mmlupro-2069#[0, 1, 2]: B
+mmlupro-4717#[0, 1, 2]: A
+mmlupro-10895#[1, 2]: J
+mmlupro-4791#[1, 2]: A
+mmlupro-1114#[1]: B
+mmlupro-2079#[0]: B
+mmlupro-758#[0, 1, 2]: E
+mmlupro-11082#[0, 1, 2]: I
+mmlupro-1074#[0, 1, 2]: J
+mmlupro-1157#[0, 1, 2]: H
+mmlupro-856#[0, 1, 2]: I
+mmlupro-892#[0, 1, 2]: F
+mmlupro-2430#[0]: G
+mmlupro-4779#[2]: C
+mmlupro-11197#[0]: E
+mmlupro-2160#[0]: E
+Saved to logs/rag_tw_re-medium_vote_t10_dev.salvage_all.jsonl
+=== salvage_all rag_tw_re-medium_vote_t10_dev end 2026-12-05T15:49:05+09:00 exit 0

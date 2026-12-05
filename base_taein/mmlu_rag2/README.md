@@ -89,3 +89,47 @@ By field (RAG vs G): business 87.1/86.1, history 61.5/64.6, law 64.4/65.3, philo
 psychology 77.2/76.2. On slots untruncated in both runs (627), sample acc 93.5 vs 92.8.
 With reasoning, naive context no longer costs much (attempt 1 without reasoning: −3.4%p), but it does
 not help either; history is again the field where it is lowest.
+
+## Stage 2 (12/05): one salvage call, D1 evidence, per-option retrieval
+
+### Combined salvage (`salvage.py --combined`)
+One call per question shows all of its truncated reasonings at once (max 4 calls instead of 5).
+Its answer counted once (`all-one`) matches per-sample salvage: low 74.6% (3.59 calls),
+medium 72.8%, RAG-TW medium 71.8%. Counting it once per truncated sample (`all-rep`) is ~1%p lower.
+A repeated run without changes (`_rerun`) gave 76.0% on low: **run-to-run noise of this step alone is ~1.4%p**.
+
+### D1 evidence rate (`evidence.py`, analysis only, uses the gold answer)
+150 dev questions (30 per field), B1-TW top-5, solar-mini4 judge (none, T=0). Any decisive passage
+(label 2): 46.7% (business 30, history 46.7, law 56.7, philosophy 43.3, psychology 56.7); on topic 74%.
+Decisive passages: wiki 60, textbooks 34. Spot check of 6 label-2 cases: 4–5 justified, 1 lenient.
+Decisive evidence sits mostly on questions the model already gets right: G (low + salvage) is
+82.9% with vs 67.5% without; of G's 38 wrong answers in the sample, 12 (8% of questions) had a
+decisive passage, an upper bound for current retrieval.
+
+### Where G is wrong
+G (low + combined salvage) by truncated samples: 0/3: 204 q, 6% wrong; 1/3: 69 q, 19%;
+2/3: 57 q, 23%; **3/3: 170 q, 52% wrong (89 of 127 errors)**. Split votes among finished samples
+are rare (18 q), so candidate narrowing among votes has little to act on.
+
+### 5th call on weak votes (`option_compare.py`)
+Weak vote = fewer than two finished samples agree (231 q). For every option, "stem + option"
+retrieves top-2 passages (textbooks + wiki). One more call re-decides; its answer replaces the vote.
+
+| variant | acc | vs G 74.6% | note |
+|---|---:|---|---|
+| ev-none (passages, reasoning none) | 69.0% | +13/−41 | |
+| noev-none (no passages) | 69.2% | +12/−39 | |
+| ev-low | 74.8% | +1/−0 | 206/231 truncated → vote kept |
+| noev-low | 74.6% | +0/−0 | 201/231 truncated |
+
+A reasoning-none re-decision is worse than the salvage answer it replaces; passages change nothing.
+
+### Per-option passages inside the combined salvage call (0 extra calls)
+
+| low, combined salvage | acc | paired |
+|---|---:|---|
+| first run, no passages | 74.6% | |
+| rerun, no passages | 76.0% | vs first +13/−6, p=0.17 |
+| with per-option passages | 76.6% | vs rerun +12/−9, p=0.66; vs first +16/−6, p=0.052 |
+
+Passages may add ~1%p at most; not distinguishable from run-to-run noise on dev.

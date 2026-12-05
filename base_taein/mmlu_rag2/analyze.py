@@ -8,6 +8,8 @@ Designs per log (calls counted per question, never above 5):
 - plain:   the run's own vote; truncated samples have no vote (3 calls).
 - salvage: each truncated sample is replaced by its salvage answer (salvage.py), at most
            5 - n salvage calls in sample order; a truncated sample beyond that has no vote.
+- all-rep / all-one: one combined salvage call per question (salvage.py --combined), its
+           answer replacing every truncated sample (rep) or counted once (one); n + 1 calls.
 gold and category are read only here, after answering.
 """
 import json
@@ -80,6 +82,27 @@ def main():
             print(f"  salvage answers: {len(salv)} (missing {missing}), acc {100 * ok[True] / max(1, len(rows)):.1f}%, "
                   f"unparsed {sum(r['letter'] is None for r in rows)}")
             report("salvage", recs, lambda r: salvage_votes(r, salv), b0)
+        apath = os.path.splitext(path)[0] + ".salvage_all.jsonl"
+        if os.path.exists(apath):
+            comb = {r["question_id"]: r["letter"] for r in map(json.loads, open(apath, encoding="utf-8"))
+                    if "error" not in r}
+            need = sum(any(s["finish_reason"] == "length" for s in r["samples"]) for r in recs.values())
+            print(f"  combined salvage: {len(comb)} questions (needed {need})")
+
+            def combined(r, repeat):
+                keep = [s["letter"] for s in r["samples"] if s["finish_reason"] != "length"]
+                n_cut = len(r["samples"]) - len(keep)
+                if not n_cut or r["question_id"] not in comb:
+                    return keep, len(r["samples"])
+                return keep + [comb[r["question_id"]]] * (n_cut if repeat else 1), len(r["samples"]) + 1
+            report("all-rep", recs, lambda r: combined(r, True), b0)
+            report("all-one", recs, lambda r: combined(r, False), b0)
+        for extra in ("_ev", "_rerun"):
+            xpath = os.path.splitext(path)[0] + f".salvage_all{extra}.jsonl"
+            if os.path.exists(xpath):
+                comb = {r["question_id"]: r["letter"] for r in map(json.loads, open(xpath, encoding="utf-8"))
+                        if "error" not in r}
+                report("all-one" + extra, recs, lambda r: combined(r, False), b0)
 
 
 if __name__ == "__main__":
