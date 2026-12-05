@@ -160,4 +160,11 @@ salvage with passages 52.6% vs 50.0–59.2% without. Two HyDE generations share 
 their passages. Inspected failures: decisive chunk missing after regeneration, lenient judge,
 and the reasoning-none salvage call misreading the question despite the passage.
 Retrieval quality improved, but a reasoning-none decision does not use the evidence.
-Next: HyDE passages in the reasoning calls themselves (`logs/run_hyde_rag_dev.sh`).
+
+### HyDE passages in the reasoning calls (`logs/run_hyde_rag_dev.sh`)
+HyDE (1 call, all 500 dev) → top-5 textbooks + wiki as B1 context of the 3 reasoning-low calls →
+combined salvage (context included). Max 5 calls (HyDE + 3 + 1), mean ≈4.6.
+Truncated 703/1500 (no change). Vote 73.4%: vs G runs without retrieval 74.6 / 76.0 / 76.2%
+→ +25/−31 (p=0.50), +22/−35 (p=0.11), +20/−34 (p=0.08). By field (HyDE vs mean of the 3 G runs):
+business 92.1/89.1, history 64.6/69.4, law 61.4/67.0, philosophy 70.3/72.9, psychology 78.2/79.2.
+Better retrieval (D1) does not turn into accuracy here either; law and history are lower with context.

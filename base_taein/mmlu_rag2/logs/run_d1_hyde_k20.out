@@ -1,0 +1,43 @@
+top-5 identical to saved: 154/170
+saved
+=== ranks 1-5 2026-12-05T18:19:29+09:00
+170/170 labeled (errors 0)
+  all         n=170  any decisive  37.6%  any on-topic  74.1%
+  business    n= 19  any decisive   5.3%  any on-topic  42.1%
+  history     n= 29  any decisive  31.0%  any on-topic  79.3%
+  law         n= 68  any decisive  52.9%  any on-topic  82.4%
+  philosophy  n= 37  any decisive  35.1%  any on-topic  73.0%
+  psychology  n= 17  any decisive  29.4%  any on-topic  70.6%
+  G wrong     n= 89  any decisive  33.7%
+  decisive passages by KB: {'wiki': 46, 'textbooks': 41}
+=== ranks 6-10 2026-12-05T18:20:58+09:00
+169/170 labeled (errors 0)
+  all         n=169  any decisive  26.6%  any on-topic  64.5%
+  business    n= 19  any decisive   5.3%  any on-topic  42.1%
+  history     n= 29  any decisive  24.1%  any on-topic  72.4%
+  law         n= 67  any decisive  35.8%  any on-topic  68.7%
+  philosophy  n= 37  any decisive  18.9%  any on-topic  59.5%
+  psychology  n= 17  any decisive  35.3%  any on-topic  70.6%
+  G wrong     n= 89  any decisive  23.6%
+  decisive passages by KB: {'textbooks': 25, 'wiki': 31}
+=== ranks 11-15 2026-12-05T18:22:37+09:00
+170/170 labeled (errors 0)
+  all         n=170  any decisive  28.8%  any on-topic  71.2%
+  business    n= 19  any decisive  21.1%  any on-topic  52.6%
+  history     n= 29  any decisive  17.2%  any on-topic  65.5%
+  law         n= 68  any decisive  36.8%  any on-topic  80.9%
+  philosophy  n= 37  any decisive  21.6%  any on-topic  59.5%
+  psychology  n= 17  any decisive  41.2%  any on-topic  88.2%
+  G wrong     n= 89  any decisive  24.7%
+  decisive passages by KB: {'wiki': 35, 'textbooks': 27}
+=== ranks 16-20 2026-12-05T18:24:54+09:00
+170/170 labeled (errors 0)
+  all         n=170  any decisive  30.6%  any on-topic  65.9%
+  business    n= 19  any decisive  15.8%  any on-topic  42.1%
+  history     n= 29  any decisive  34.5%  any on-topic  75.9%
+  law         n= 68  any decisive  39.7%  any on-topic  70.6%
+  philosophy  n= 37  any decisive  29.7%  any on-topic  67.6%
+  psychology  n= 17  any decisive   5.9%  any on-topic  52.9%
+  G wrong     n= 89  any decisive  28.1%
+  decisive passages by KB: {'wiki': 44, 'textbooks': 25}
+=== done 2026-12-05T18:27:10+09:00
