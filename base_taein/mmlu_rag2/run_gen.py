@@ -115,6 +115,7 @@ def main():
     parser.add_argument("--hits-from", default=None, help="B1 mode: reuse retrieved passages from this log")
     parser.add_argument("--short", action="store_true")
     parser.add_argument("--qids", default=None, help="file with one question_id per line")
+    parser.add_argument("--log-dir", default=os.path.join(HERE, "logs"), help="where the jsonl log goes")
     args = parser.parse_args()
     assert 1 <= args.n <= MAX_LLM_CALLS
 
@@ -141,7 +142,7 @@ def main():
                                           for h in r["retrieved"]]
         assert all(q in hits for q in ids), "--hits-from log lacks some questions"
 
-    log_path = os.path.join(HERE, "logs", os.path.splitext(os.path.basename(args.output))[0] + ".jsonl")
+    log_path = os.path.join(args.log_dir, os.path.splitext(os.path.basename(args.output))[0] + ".jsonl")
     os.makedirs(os.path.dirname(log_path), exist_ok=True)
     os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
     system = (config.SYSTEM_B1 if hits is not None else config.LLM_ONLY_SYSTEM) + \
