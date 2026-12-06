@@ -1,0 +1,509 @@
+mmlupro-11190: (G) [GGG] 10.49s
+mmlupro-2658: (G) [GGG] 13.19s
+mmlupro-11249: (A) [AAA] 20.51s
+mmlupro-10998: (C) [C-C] 49.26s CUT1
+mmlupro-2790: (H) [HHH] 53.89s
+mmlupro-11007: (J) [JJJ] 5.44s
+mmlupro-2417: (E) [-EE] 66.88s CUT1
+mmlupro-4918: (A) [---] 81.11s (fallback) CUT3
+mmlupro-4991: (A) [---] 81.83s (fallback) CUT3
+mmlupro-10843: (A) [---] 89.98s (fallback) CUT3
+mmlupro-10923: (A) [---] 88.11s (fallback) CUT3
+mmlupro-4862: (G) [GGG] 9.74s
+mmlupro-602: (A) [AAA] 6.22s
+mmlupro-1549: (A) [---] 104.34s (fallback) CUT3
+mmlupro-11064: (A) [AAA] 24.87s
+mmlupro-10948: (H) [HHH] 10.66s
+mmlupro-973: (H) [HHH] 7.76s
+mmlupro-10909: (A) [---] 80.58s (fallback) CUT3
+mmlupro-2309: (H) [H-H] 33.15s CUT1
+mmlupro-1324: (A) [---] 111.4s (fallback) CUT3
+mmlupro-1384: (A) [---] 99.33s (fallback) CUT3
+mmlupro-11057: (A) [---] 92.98s (fallback) CUT3
+mmlupro-5048: (A) [---] 93.7s (fallback) CUT3
+mmlupro-4774: (C) [CCC] 11.69s
+mmlupro-2518: (F) [FFF] 16.79s
+mmlupro-11018: (H) [HHH] 22.94s
+mmlupro-4790: (F) [F-B] 73.84s CUT2
+mmlupro-2442: (G) [GGG] 15.77s
+mmlupro-4954: (J) [-J-] 85.12s CUT2
+mmlupro-2719: (D) [DDD] 5.63s
+mmlupro-2145: (A) [---] 116.22s (fallback) CUT3
+mmlupro-484: (A) [---] 82.67s (fallback) CUT3
+mmlupro-4800: (J) [JJJ] 12.7s
+mmlupro-10974: (C) [CCC] 4.11s
+mmlupro-988: (A) [---] 86.22s (fallback) CUT3
+mmlupro-1745: (A) [---] 83.56s (fallback) CUT3
+mmlupro-11080: (A) [---] 103.59s (fallback) CUT3
+mmlupro-1196: (A) [---] 83.44s (fallback) CUT3
+mmlupro-1377: (A) [---] 82.53s (fallback) CUT3
+mmlupro-2767: (A) [---] 93.61s (fallback) CUT3
+mmlupro-11201: (A) [---] 93.07s (fallback) CUT3
+mmlupro-172: (A) [---] 90.93s (fallback) CUT3
+mmlupro-4998: (A) [---] 92.88s (fallback) CUT3
+mmlupro-2188: (J) [JJJ] 7.67s
+mmlupro-1706: (A) [---] 85.74s (fallback) CUT3
+mmlupro-1339: (A) [---] 101.59s (fallback) CUT3
+mmlupro-2796: (D) [DDD] 9.1s
+mmlupro-4768: (A) [---] 91.05s (fallback) CUT3
+mmlupro-72: (A) [---] 86.31s (fallback) CUT3
+mmlupro-583: (I) [III] 6.35s
+mmlupro-2488: (E) [EEE] 49.27s
+mmlupro-10817: (G) [G-G] 57.57s CUT1
+mmlupro-4982: (H) [H--] 75.16s CUT2
+mmlupro-1419: (A) [---] 105.47s (fallback) CUT3
+mmlupro-11200: (A) [---] 137.44s (fallback) CUT3
+mmlupro-1382: (A) [---] 88.1s (fallback) CUT3
+mmlupro-4857: (A) [---] 87.85s (fallback) CUT3
+mmlupro-1424: (A) [---] 95.72s (fallback) CUT3
+mmlupro-1392: (A) [---] 83.26s (fallback) CUT3
+mmlupro-955: (A) [---] 99.02s (fallback) CUT3
+mmlupro-921: (A) [---] 89.14s (fallback) CUT3
+mmlupro-4866: (E) [EEE] 73.21s
+mmlupro-101: (H) [HHH] 10.35s
+mmlupro-4695: (D) [-D-] 67.14s CUT2
+mmlupro-797: (C) [CCC] 7.79s
+mmlupro-11217: (G) [GGG] 25.7s
+mmlupro-937: (D) [DDD] 14.86s
+mmlupro-1844: (A) [---] 90.42s (fallback) CUT3
+mmlupro-2282: (B) [BB-] 52.67s CUT1
+mmlupro-2157: (H) [--H] 74.64s CUT2
+mmlupro-2766: (I) [III] 7.05s
+mmlupro-4939: (A) [AAA] 20.39s
+mmlupro-137: (F) [-F-] 76.26s CUT2
+mmlupro-1438: (A) [---] 81.22s (fallback) CUT3
+mmlupro-1201: (B) [-B-] 75.75s CUT2
+mmlupro-11036: (C) [--C] 76.5s CUT2
+mmlupro-10940: (A) [---] 83.03s (fallback) CUT3
+mmlupro-4763: (J) [JJJ] 20.79s
+mmlupro-2185: (D) [--D] 77.41s CUT2
+mmlupro-2095: (F) [FF-] 100.77s CUT1
+mmlupro-1191: (A) [---] 108.0s (fallback) CUT3
+mmlupro-10815: (E) [EEE] 12.7s
+mmlupro-4978: (B) [-BB] 40.66s CUT1
+mmlupro-818: (E) [EEE] 9.09s
+mmlupro-4772: (A) [---] 88.89s (fallback) CUT3
+mmlupro-10893: (G) [G--] 87.84s CUT2
+mmlupro-2258: (A) [AAA] 15.2s
+mmlupro-11094: (A) [---] 85.7s (fallback) CUT3
+mmlupro-4835: (A) [-AA] 41.9s CUT1
+mmlupro-1026: (A) [---] 85.21s (fallback) CUT3
+mmlupro-11009: (A) [AAA] 44.3s
+mmlupro-2635: (A) [---] 94.28s (fallback) CUT3
+mmlupro-407: (A) [---] 94.0s (fallback) CUT3
+mmlupro-2287: (G) [GGG] 5.49s
+mmlupro-2278: (I) [III] 3.48s
+mmlupro-4938: (H) [HHH] 12.3s
+mmlupro-402: (A) [AAA] 20.48s
+mmlupro-10994: (A) [---] 87.23s (fallback) CUT3
+mmlupro-11107: (A) [---] 101.24s (fallback) CUT3
+mmlupro-4726: (C) [CCC] 13.5s
+mmlupro-934: (A) [---] 87.03s (fallback) CUT3
+mmlupro-11165: (A) [---] 106.36s (fallback) CUT3
+mmlupro-11119: (A) [---] 90.12s (fallback) CUT3
+mmlupro-582: (A) [---] 119.48s (fallback) CUT3
+mmlupro-526: (D) [DDD] 10.84s
+mmlupro-1110: (C) [C-C] 75.68s CUT1
+mmlupro-1587: (E) [EEE] 12.37s
+mmlupro-1218: (E) [-E-] 81.31s CUT2
+mmlupro-11135: (I) [-II] 47.73s CUT1
+mmlupro-1391: (A) [---] 95.63s (fallback) CUT3
+mmlupro-10851: (A) [---] 90.23s (fallback) CUT3
+mmlupro-2639: (H) [HHH] 13.87s
+mmlupro-2184: (A) [A--] 73.38s CUT2
+mmlupro-2062: (C) [CCC] 14.49s
+mmlupro-2490: (C) [CCC] 7.03s
+mmlupro-770: (A) [AA-] 57.45s CUT1
+mmlupro-5021: (A) [---] 96.34s (fallback) CUT3
+mmlupro-237: (A) [---] 93.04s (fallback) CUT3
+mmlupro-2472: (I) [--I] 67.39s CUT2
+mmlupro-10920: (F) [FFF] 6.61s
+mmlupro-4814: (C) [CCC] 27.97s
+mmlupro-2279: (A) [AAA] 11.42s
+mmlupro-2174: (A) [AAA] 19.93s
+mmlupro-4963: (G) [GG-] 67.27s CUT1
+mmlupro-2737: (F) [F--] 83.65s CUT2
+mmlupro-5036: (A) [AAA] 6.92s
+mmlupro-525: (A) [---] 86.72s (fallback) CUT3
+mmlupro-4723: (G) [GGG] 39.01s
+mmlupro-4679: (H) [H--] 77.73s CUT2
+mmlupro-1998: (B) [BB-] 55.1s CUT1
+mmlupro-10860: (C) [-C-] 74.46s CUT2
+mmlupro-1320: (A) [---] 91.76s (fallback) CUT3
+mmlupro-4686: (J) [JJJ] 6.32s
+mmlupro-1340: (A) [---] 86.21s (fallback) CUT3
+mmlupro-1463: (A) [---] 90.24s (fallback) CUT3
+mmlupro-2126: (A) [AAA] 27.91s
+mmlupro-5023: (A) [---] 100.05s (fallback) CUT3
+mmlupro-555: (A) [---] 118.38s (fallback) CUT3
+mmlupro-4704: (A) [---] 101.79s (fallback) CUT3
+mmlupro-11077: (D) [-DD] 49.81s CUT1
+mmlupro-10782: (A) [---] 99.24s (fallback) CUT3
+mmlupro-2128: (I) [--I] 63.4s CUT2
+mmlupro-283: (F) [FFF] 11.56s
+mmlupro-1079: (A) [---] 81.3s (fallback) CUT3
+mmlupro-10976: (D) [DDD] 5.01s
+mmlupro-790: (C) [CCC] 7.37s
+mmlupro-443: (F) [FFF] 4.6s
+mmlupro-2754: (H) [--H] 70.27s CUT2
+mmlupro-2344: (A) [--A] 100.71s CUT2
+mmlupro-10802: (D) [D-D] 47.51s CUT1
+mmlupro-2692: (A) [---] 93.07s (fallback) CUT3
+mmlupro-2667: (J) [JJJ] 4.71s
+mmlupro-11166: (A) [---] 94.81s (fallback) CUT3
+mmlupro-2496: (C) [CCC] 29.18s
+mmlupro-1210: (A) [---] 92.26s (fallback) CUT3
+mmlupro-606: (H) [HHH] 31.54s
+mmlupro-2579: (A) [--A] 94.82s CUT3
+mmlupro-11250: (A) [AAA] 13.31s
+mmlupro-4905: (H) [HHH] 15.5s
+mmlupro-11104: (A) [AAA] 39.53s
+mmlupro-1179: (A) [---] 118.88s (fallback) CUT3
+mmlupro-1666: (I) [III] 48.02s
+mmlupro-10858: (A) [AAA] 35.39s
+mmlupro-10915: (D) [D-D] 56.01s CUT1
+mmlupro-4974: (I) [-IF] 57.15s CUT1
+mmlupro-1589: (A) [---] 100.88s (fallback) CUT3
+mmlupro-2795: (A) [---] 107.11s (fallback) CUT3
+mmlupro-1753: (A) [---] 81.79s (fallback) CUT3
+mmlupro-577: (G) [GGG] 20.09s
+mmlupro-1304: (A) [---] 93.48s (fallback) CUT3
+mmlupro-4950: (F) [F-F] 63.3s CUT1
+mmlupro-10906: (J) [J-J] 58.24s CUT1
+mmlupro-1091: (A) [---] 99.41s (fallback) CUT3
+mmlupro-5018: (A) [---] 101.95s (fallback) CUT3
+mmlupro-2595: (C) [CCC] 7.5s
+mmlupro-10814: (A) [AAA] 58.85s
+mmlupro-1414: (D) [DDD] 37.03s
+mmlupro-1146: (E) [--E] 68.41s CUT2
+mmlupro-1449: (A) [---] 87.89s (fallback) CUT3
+mmlupro-1578: (G) [GGG] 36.93s
+mmlupro-1796: (A) [---] 81.47s (fallback) CUT3
+mmlupro-2063: (G) [GGG] 8.71s
+mmlupro-637: (G) [GGG] 10.03s
+mmlupro-591: (G) [GGG] 9.72s
+mmlupro-10945: (B) [BBB] 18.64s
+mmlupro-207: (A) [AAA] 14.56s
+mmlupro-739: (F) [FFF] 7.88s
+mmlupro-11150: (A) [---] 84.57s (fallback) CUT3
+mmlupro-10871: (A) [---] 84.48s (fallback) CUT3
+mmlupro-2259: (B) [BBB] 5.31s
+mmlupro-833: (A) [---] 83.02s (fallback) CUT3
+mmlupro-1426: (A) [---] 82.12s (fallback) CUT3
+mmlupro-136: (H) [HHH] 9.16s
+mmlupro-5005: (A) [---] 96.87s (fallback) CUT3
+mmlupro-10924: (H) [-HC] 46.28s CUT1
+mmlupro-4691: (H) [HHH] 33.16s
+mmlupro-11263: (A) [---] 126.82s (fallback) CUT3
+mmlupro-11148: (C) [CCC] 4.37s
+mmlupro-4945: (A) [---] 89.33s (fallback) CUT3
+mmlupro-1499: (A) [---] 84.17s (fallback) CUT3
+mmlupro-1153: (C) [C--] 67.3s CUT2
+mmlupro-11211: (F) [FFF] 13.02s
+mmlupro-100: (E) [E--] 91.19s CUT2
+mmlupro-1353: (D) [DDD] 14.82s
+mmlupro-2010: (A) [---] 103.55s (fallback) CUT3
+mmlupro-2437: (B) [--B] 97.83s CUT2
+mmlupro-571: (A) [---] 106.05s (fallback) CUT3
+mmlupro-710: (B) [BBB] 52.35s
+mmlupro-121: (A) [---] 97.4s (fallback) CUT3
+mmlupro-5042: (A) [---] 86.77s (fallback) CUT3
+mmlupro-791: (J) [-JJ] 66.54s CUT1
+mmlupro-2564: (D) [DDD] 18.91s
+mmlupro-4959: (A) [AAA] 8.5s
+mmlupro-1946: (A) [---] 117.51s (fallback) CUT3
+mmlupro-2520: (G) [GG-] 55.16s CUT1
+mmlupro-2760: (A) [AAA] 161.91s
+mmlupro-4692: (A) [---] 97.21s (fallback) CUT3
+mmlupro-4841: (D) [DDD] 36.54s
+mmlupro-4683: (F) [FFF] 12.09s
+mmlupro-4745: (A) [---] 103.16s (fallback) CUT3
+mmlupro-103: (I) [III] 20.16s
+mmlupro-5003: (A) [---] 114.74s (fallback) CUT3
+mmlupro-4935: (A) [---] 75.36s (fallback) CUT3
+mmlupro-1643: (A) [---] 136.65s (fallback) CUT3
+mmlupro-2293: (D) [DDD] 31.24s
+mmlupro-2271: (C) [CCC] 16.57s
+mmlupro-925: (A) [---] 113.47s (fallback) CUT3
+mmlupro-1429: (A) [---] 70.54s (fallback) CUT3
+mmlupro-844: (A) [---] 87.65s (fallback) CUT3
+mmlupro-4956: (C) [C--] 79.65s CUT2
+mmlupro-1048: (A) [---] 85.53s (fallback) CUT3
+mmlupro-10903: (B) [-BB] 32.05s CUT1
+mmlupro-10884: (A) [---] 84.57s (fallback) CUT3
+mmlupro-437: (C) [CCC] 9.61s
+mmlupro-293: (A) [---] 95.63s (fallback) CUT3
+mmlupro-370: (A) [---] 71.69s (fallback) CUT3
+mmlupro-280: (F) [FFF] 19.75s
+mmlupro-99: (C) [CCC] 11.67s
+mmlupro-10774: (A) [AAA] 4.22s
+mmlupro-4718: (D) [DDD] 21.49s
+mmlupro-11108: (D) [DDD] 43.73s
+mmlupro-2130: (E) [EEE] 6.55s
+mmlupro-2190: (F) [-FF] 74.95s CUT1
+mmlupro-4776: (C) [CCC] 50.56s
+mmlupro-951: (A) [---] 130.34s (fallback) CUT3
+mmlupro-720: (E) [EEE] 11.8s
+mmlupro-10877: (I) [III] 5.32s
+mmlupro-4849: (A) [-A-] 64.68s CUT2
+mmlupro-1486: (A) [---] 97.52s (fallback) CUT3
+mmlupro-2507: (A) [---] 90.67s (fallback) CUT3
+mmlupro-1966: (A) [---] 84.15s (fallback) CUT3
+mmlupro-2660: (D) [DDD] 10.59s
+mmlupro-463: (I) [III] 16.71s
+mmlupro-4754: (B) [BBB] 29.05s
+mmlupro-1459: (A) [---] 96.13s (fallback) CUT3
+mmlupro-1858: (A) [---] 110.78s (fallback) CUT3
+mmlupro-532: (J) [JJJ] 12.9s
+mmlupro-215: (A) [AAA] 17.64s
+mmlupro-2649: (I) [I--] 70.87s CUT2
+mmlupro-11078: (A) [A--] 90.52s CUT2
+mmlupro-11061: (B) [BBB] 14.08s
+mmlupro-4831: (A) [---] 88.7s (fallback) CUT3
+mmlupro-10881: (I) [III] 38.4s
+mmlupro-2637: (A) [---] 102.59s (fallback) CUT3
+mmlupro-1635: (A) [---] 78.07s (fallback) CUT3
+mmlupro-2362: (D) [DDD] 7.3s
+mmlupro-2718: (H) [HHH] 7.55s
+mmlupro-599: (F) [-F-] 86.54s CUT2
+mmlupro-1730: (F) [-F-] 69.17s CUT2
+mmlupro-2682: (A) [---] 97.6s (fallback) CUT3
+mmlupro-1108: (A) [---] 91.35s (fallback) CUT3
+mmlupro-10805: (B) [BBB] 5.95s
+mmlupro-504: (G) [GGG] 48.17s
+mmlupro-1722: (A) [---] 99.09s (fallback) CUT3
+mmlupro-5032: (D) [-D-] 80.66s CUT2
+mmlupro-518: (A) [---] 103.93s (fallback) CUT3
+mmlupro-10820: (G) [GGG] 6.23s
+mmlupro-1337: (A) [---] 86.32s (fallback) CUT3
+mmlupro-2526: (A) [AAA] 5.53s
+mmlupro-4883: (A) [AAA] 24.11s
+mmlupro-2389: (F) [F-F] 84.89s CUT1
+mmlupro-1152: (A) [---] 95.1s (fallback) CUT3
+mmlupro-596: (F) [FFF] 57.22s
+mmlupro-1252: (A) [---] 94.97s (fallback) CUT3
+mmlupro-1645: (H) [H-H] 63.59s CUT1
+mmlupro-4720: (A) [---] 88.82s (fallback) CUT3
+mmlupro-4975: (C) [-CC] 38.95s CUT1
+mmlupro-1849: (E) [E-E] 81.83s CUT1
+mmlupro-1208: (A) [---] 85.89s (fallback) CUT3
+mmlupro-2241: (J) [--J] 105.24s CUT2
+mmlupro-2508: (H) [-HH] 49.64s CUT1
+mmlupro-10816: (B) [BB-] 51.52s CUT1
+mmlupro-2494: (G) [GGG] 11.89s
+mmlupro-11233: (A) [---] 84.38s (fallback) CUT3
+mmlupro-11102: (B) [BBB] 6.65s
+mmlupro-364: (G) [GGG] 5.44s
+mmlupro-2240: (D) [DDD] 10.95s
+mmlupro-5013: (A) [---] 92.71s (fallback) CUT3
+mmlupro-10838: (C) [CCC] 39.34s
+mmlupro-4844: (J) [JJ-] 85.5s CUT1
+mmlupro-2485: (A) [AAA] 7.26s
+mmlupro-1759: (J) [-J-] 85.3s CUT2
+mmlupro-300: (H) [HHH] 4.05s
+mmlupro-2523: (D) [DDD] 5.82s
+mmlupro-146: (H) [HHH] 5.75s
+mmlupro-4951: (C) [CC-] 40.58s CUT1
+mmlupro-435: (F) [FFF] 3.64s
+mmlupro-1550: (G) [GG-] 45.99s CUT1
+mmlupro-11275: (C) [-C-] 94.94s CUT2
+mmlupro-10981: (A) [---] 95.11s (fallback) CUT3
+mmlupro-1083: (A) [A--] 78.42s CUT2
+mmlupro-410: (D) [DDD] 11.16s
+mmlupro-152: (A) [---] 89.07s (fallback) CUT3
+mmlupro-10866: (I) [III] 7.59s
+mmlupro-11040: (C) [CC-] 79.46s CUT1
+mmlupro-1224: (A) [---] 90.74s (fallback) CUT3
+mmlupro-299: (A) [---] 103.54s (fallback) CUT3
+mmlupro-1137: (A) [---] 111.63s (fallback) CUT3
+mmlupro-618: (F) [FFF] 5.12s
+mmlupro-2368: (C) [CCC] 4.99s
+mmlupro-4784: (A) [---] 92.69s (fallback) CUT3
+mmlupro-196: (E) [EEE] 11.89s
+mmlupro-877: (A) [---] 98.01s (fallback) CUT3
+mmlupro-4893: (A) [---] 88.22s (fallback) CUT3
+mmlupro-2374: (E) [EEE] 17.55s
+mmlupro-10799: (A) [---] 88.77s (fallback) CUT3
+mmlupro-77: (J) [JJJ] 35.74s
+mmlupro-1557: (A) [---] 86.84s (fallback) CUT3
+mmlupro-187: (I) [III] 25.4s
+mmlupro-762: (A) [---] 104.64s (fallback) CUT3
+mmlupro-2723: (I) [I--] 92.16s CUT2
+mmlupro-11144: (C) [CCC] 48.02s
+mmlupro-10792: (A) [-AA] 62.17s CUT1
+mmlupro-431: (C) [CCC] 7.47s
+mmlupro-11063: (A) [---] 115.58s (fallback) CUT3
+mmlupro-1897: (A) [---] 96.77s (fallback) CUT3
+mmlupro-1956: (H) [HHH] 8.81s
+mmlupro-4795: (E) [E-E] 71.29s CUT1
+mmlupro-319: (C) [CCC] 16.96s
+mmlupro-2122: (A) [AAA] 18.31s
+mmlupro-2590: (A) [---] 94.54s (fallback) CUT3
+mmlupro-11028: (A) [---] 95.45s (fallback) CUT3
+mmlupro-4702: (B) [BBB] 9.19s
+mmlupro-11114: (A) [---] 95.43s (fallback) CUT3
+mmlupro-4693: (A) [---] 97.38s (fallback) CUT3
+mmlupro-5015: (A) [---] 83.9s (fallback) CUT3
+mmlupro-1526: (A) [---] 98.05s (fallback) CUT3
+mmlupro-2108: (B) [BBB] 8.28s
+mmlupro-734: (A) [---] 98.59s (fallback) CUT3
+mmlupro-1052: (A) [--A] 109.66s CUT2
+mmlupro-403: (J) [J--] 65.24s CUT2
+mmlupro-10992: (A) [---] 86.61s (fallback) CUT3
+mmlupro-906: (A) [---] 97.61s (fallback) CUT3
+mmlupro-696: (E) [EEE] 11.86s
+mmlupro-4968: (A) [---] 86.97s (fallback) CUT3
+mmlupro-566: (I) [III] 41.03s
+mmlupro-2353: (F) [FFF] 3.83s
+mmlupro-11029: (G) [GGG] 9.78s
+mmlupro-2011: (C) [CCC] 10.46s
+mmlupro-4944: (G) [GGG] 21.0s
+mmlupro-10952: (A) [---] 81.73s (fallback) CUT3
+mmlupro-900: (A) [---] 108.14s (fallback) CUT3
+mmlupro-76: (A) [---] 89.82s (fallback) CUT3
+mmlupro-10979: (A) [---] 81.24s (fallback) CUT3
+mmlupro-594: (D) [DDD] 7.9s
+mmlupro-4673: (G) [G-G] 80.46s CUT1
+mmlupro-143: (I) [III] 11.88s
+mmlupro-113: (A) [---] 97.81s (fallback) CUT3
+mmlupro-1483: (A) [---] 95.93s (fallback) CUT3
+mmlupro-4789: (B) [B-B] 59.49s CUT1
+mmlupro-306: (A) [---] 98.47s (fallback) CUT3
+mmlupro-1408: (D) [-D-] 91.89s CUT2
+mmlupro-10812: (I) [III] 12.16s
+mmlupro-119: (F) [FFF] 11.65s
+mmlupro-759: (C) [CCC] 17.12s
+mmlupro-1552: (A) [---] 84.89s (fallback) CUT3
+mmlupro-139: (A) [---] 103.21s (fallback) CUT3
+mmlupro-569: (A) [AAA] 27.3s
+mmlupro-2060: (F) [FFF] 27.85s
+mmlupro-2509: (A) [---] 99.74s (fallback) CUT3
+mmlupro-1574: (A) [---] 98.49s (fallback) CUT3
+mmlupro-2312: (E) [--E] 76.53s CUT2
+mmlupro-11283: (A) [---] 81.22s (fallback) CUT3
+mmlupro-2540: (A) [---] 83.65s (fallback) CUT3
+mmlupro-4813: (A) [A-A] 70.14s CUT1
+mmlupro-10828: (G) [GGG] 53.09s
+mmlupro-4806: (A) [--A] 85.47s CUT2
+mmlupro-2574: (C) [C-C] 83.14s CUT1
+mmlupro-5019: (A) [---] 106.26s (fallback) CUT3
+mmlupro-11182: (A) [---] 123.28s (fallback) CUT3
+mmlupro-4932: (A) [---] 106.35s (fallback) CUT3
+mmlupro-4848: (C) [-C-] 82.47s CUT2
+mmlupro-2516: (B) [B--] 88.28s CUT2
+mmlupro-2521: (B) [-B-] 75.21s CUT2
+mmlupro-4737: (A) [---] 146.15s (fallback) CUT3
+mmlupro-708: (E) [EEE] 35.33s
+mmlupro-5006: (D) [--D] 101.18s CUT2
+mmlupro-656: (H) [HHH] 40.76s
+mmlupro-897: (G) [--G] 70.16s CUT2
+mmlupro-4738: (C) [CCC] 51.01s
+mmlupro-4705: (H) [HHH] 19.17s
+mmlupro-4952: (A) [-A-] 95.61s CUT2
+mmlupro-712: (E) [EEE] 35.82s
+mmlupro-2570: (H) [HF-] 52.32s CUT1
+mmlupro-309: (G) [GG-] 72.95s CUT1
+mmlupro-654: (A) [AAA] 28.59s
+mmlupro-180: (E) [EEE] 29.16s
+mmlupro-10964: (A) [---] 133.48s (fallback) CUT3
+mmlupro-2531: (B) [--B] 78.04s CUT2
+mmlupro-11194: (A) [A--] 76.15s CUT2
+mmlupro-349: (A) [AAA] 4.54s
+mmlupro-974: (A) [---] 115.46s (fallback) CUT3
+mmlupro-922: (A) [---] 111.06s (fallback) CUT3
+mmlupro-4880: (G) [-GG] 85.49s CUT1
+mmlupro-1667: (A) [---] 87.83s (fallback) CUT3
+mmlupro-1171: (C) [CCC] 13.58s
+mmlupro-10944: (A) [---] 174.1s (fallback) CUT3
+mmlupro-10953: (A) [---] 112.99s (fallback) CUT3
+mmlupro-10840: (H) [HHH] 63.9s
+mmlupro-11212: (A) [AAA] 21.84s
+mmlupro-2735: (A) [---] 82.59s (fallback) CUT3
+mmlupro-2430: (G) [GGG] 9.3s
+mmlupro-4812: (B) [--B] 74.79s CUT2
+mmlupro-4955: (A) [AAA] 42.83s
+mmlupro-1605: (D) [DD-] 46.7s CUT1
+mmlupro-4853: (A) [---] 98.16s (fallback) CUT3
+mmlupro-892: (A) [---] 104.18s (fallback) CUT3
+mmlupro-4711: (A) [---] 123.33s (fallback) CUT3
+mmlupro-11207: (C) [CCC] 3.48s
+mmlupro-10791: (A) [---] 150.43s (fallback) CUT3
+mmlupro-11031: (E) [EEE] 18.54s
+mmlupro-1242: (A) [---] 95.5s (fallback) CUT3
+mmlupro-10793: (D) [DDD] 6.44s
+mmlupro-646: (B) [BBB] 36.97s
+mmlupro-2320: (F) [FFF] 19.15s
+mmlupro-381: (I) [III] 5.22s
+mmlupro-10844: (H) [-H-] 68.71s CUT2
+mmlupro-4816: (A) [---] 104.33s (fallback) CUT3
+mmlupro-4758: (I) [-I-] 58.68s CUT2
+mmlupro-622: (D) [-DD] 37.17s CUT1
+mmlupro-4824: (A) [---] 81.83s (fallback) CUT3
+mmlupro-2203: (J) [JJJ] 10.43s
+mmlupro-2046: (A) [---] 81.41s (fallback) CUT3
+mmlupro-4797: (C) [CCC] 11.57s
+mmlupro-4713: (H) [HHH] 13.71s
+mmlupro-10991: (C) [CCC] 15.17s
+mmlupro-178: (C) [CCC] 25.41s
+mmlupro-2420: (A) [A-A] 67.61s CUT1
+mmlupro-11224: (F) [FFF] 12.07s
+mmlupro-88: (B) [-BB] 52.93s CUT1
+mmlupro-4786: (I) [III] 15.14s
+mmlupro-2087: (G) [GGG] 12.08s
+mmlupro-2375: (D) [DDD] 20.5s
+mmlupro-2327: (E) [EEE] 22.02s
+mmlupro-409: (E) [EEE] 49.57s
+mmlupro-782: (G) [GGG] 5.22s
+mmlupro-758: (E) [--E] 60.52s CUT2
+mmlupro-11060: (A) [---] 84.57s (fallback) CUT3
+mmlupro-10904: (I) [I-I] 34.47s CUT1
+mmlupro-2440: (C) [CCC] 2.56s
+mmlupro-308: (C) [CCC] 13.61s
+mmlupro-2261: (A) [---] 94.31s (fallback) CUT3
+mmlupro-4863: (B) [BBB] 8.82s
+mmlupro-590: (I) [III] 11.37s
+mmlupro-497: (C) [C-C] 50.56s CUT1
+mmlupro-4791: (A) [-A-] 66.96s CUT2
+mmlupro-879: (A) [---] 80.28s (fallback) CUT3
+mmlupro-1525: (A) [---] 84.3s (fallback) CUT3
+mmlupro-822: (A) [---] 124.92s (fallback) CUT3
+mmlupro-593: (C) [CCC] 7.8s
+mmlupro-1598: (A) [---] 83.25s (fallback) CUT3
+mmlupro-4779: (C) [-C-] 70.14s CUT2
+mmlupro-4748: (A) [---] 84.72s (fallback) CUT3
+mmlupro-2554: (A) [---] 94.63s (fallback) CUT3
+mmlupro-616: (C) [CCC] 5.53s
+mmlupro-1246: (A) [---] 94.65s (fallback) CUT3
+mmlupro-898: (A) [---] 126.91s (fallback) CUT3
+mmlupro-10972: (G) [GGG] 6.64s
+mmlupro-326: (A) [---] 95.76s (fallback) CUT3
+mmlupro-473: (E) [EEE] 20.59s
+mmlupro-4885: (J) [JJJ] 11.17s
+mmlupro-2355: (B) [BBB] 7.35s
+mmlupro-1543: (A) [---] 98.63s (fallback) CUT3
+mmlupro-281: (J) [JJJ] 13.81s
+mmlupro-2079: (B) [BBB] 12.48s
+mmlupro-856: (I) [I--] 78.35s CUT2
+mmlupro-4916: (A) [---] 105.06s (fallback) CUT3
+mmlupro-2069: (A) [---] 95.03s (fallback) CUT3
+mmlupro-4717: (A) [---] 89.09s (fallback) CUT3
+mmlupro-2019: (I) [III] 9.42s
+mmlupro-10895: (A) [---] 96.05s (fallback) CUT3
+mmlupro-11197: (A) [---] 89.55s (fallback) CUT3
+mmlupro-768: (B) [BBB] 13.45s
+mmlupro-1114: (A) [---] 100.87s (fallback) CUT3
+mmlupro-11037: (J) [JJ-] 43.85s CUT1
+mmlupro-2418: (H) [H--] 74.56s CUT2
+mmlupro-2160: (E) [EEE] 57.75s
+mmlupro-1074: (A) [---] 82.32s (fallback) CUT3
+mmlupro-11082: (A) [---] 109.76s (fallback) CUT3
+mmlupro-1157: (A) [---] 109.06s (fallback) CUT3
+Saved 500 responses to results/comp_re-low_vote_t10_dev.csv; log: logs/comp_re-low_vote_t10_dev.jsonl
+  LLM calls/question: max 3, mean 3.00; fallbacks 194; errors 0; unparsed samples 745; truncated (finish=length) 747/1500
+  completion tokens: median 3973, p95 4096, max 4096
+  vote acc all         :  59.0%  (500 q)
+  vote acc business    :  72.3%  (101 q)
+  vote acc history     :  51.0%  (96 q)
+  vote acc law         :  39.6%  (101 q)
+  vote acc philosophy  :  60.4%  (101 q)
+  vote acc psychology  :  71.3%  (101 q)

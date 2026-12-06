@@ -1,0 +1,45 @@
+=== start 2026-12-06T21:24:19+09:00
+500 questions; errors 0; unparsed 0; correct 391, no_context 109; label-2 passages/q (correct) 1.99; label-2 kept whole (unverified quotes) 21/778; context chars strips 1075, whole 2151
+indexes: textbooks 76,504 chunks, wiki 514,594 chunks
+500 questions; errors 0; formulator unparsed 0; no HyDE passage 500; context chunks/q 3.00, chars 2986; pool chunks/q 6.00; kb share {'wiki': 610, 'textbooks': 890}
+=== crag2_strips_re-low_n2_dev reasoning end 2026-12-06T21:56:29+09:00 exit 0
+500 questions, 391 from logs/crag2_strips_re-low_n2_dev.jsonl, first 2 samples -> logs/crag2_strips_g2_dev.jsonl
+500 questions; empty 0; passages/q 3.92; context chars/q 1209; sentences kept/q 6.5 of 52.9
+=== salvage logs/crag2_strips_g2_dev.jsonl end 2026-12-06T21:58:20+09:00 exit 0
+500 questions; empty 0; passages/q 5.07; context chars/q 2055; sentences kept/q 12.5 of 53.6
+=== comp800_re-low_vote_t10_dev reasoning end 2026-12-06T22:57:49+09:00 exit 0
+=== salvage logs/comp800_re-low_vote_t10_dev.jsonl end 2026-12-06T23:00:30+09:00 exit 0
+=== compnohyde_re-low_vote_t10_dev reasoning end 2026-12-06T23:00:39+09:00 exit 0
+=== salvage logs/compnohyde_re-low_vote_t10_dev.jsonl end 2026-12-06T23:03:43+09:00 exit 0
+=== all done 2026-12-06T23:03:43+09:00
+G               74.6%  n=500  truncated 693/1500  all-cut 170  salvage 296/296  calls mean 3.59 max 4  errors 0 | busi 89.1 hist 69.8 law 63.4 phil 72.3 psyc 78.2
+v2              70.8%  n=500  truncated 709/1500  all-cut 179  salvage 289/289  calls mean 4.58 max 5  errors 0 | busi 88.1 hist 61.5 law 61.4 phil 63.4 psyc 79.2
+HyDE            70.0%  n=500  truncated 738/1500  all-cut 188  salvage 299/299  calls mean 4.60 max 5  errors 0 | busi 83.2 hist 67.7 law 58.4 phil 64.4 psyc 76.2
+Comp            72.6%  n=500  truncated 747/1500  all-cut 195  salvage 301/301  calls mean 4.60 max 5  errors 0 | busi 89.1 hist 65.6 law 65.3 phil 68.3 psyc 74.3
+Comp-noHyDE     73.2%  n=500  truncated 737/1500  all-cut 189  salvage 301/301  calls mean 4.60 max 5  errors 0 | busi 91.1 hist 65.6 law 61.4 phil 69.3 psyc 78.2
+Comp800         71.2%  n=500  truncated 725/1500  all-cut 189  salvage 292/292  calls mean 4.58 max 5  errors 0 | busi 86.1 hist 60.4 law 60.4 phil 70.3 psyc 78.2
+  G vs v2: +3.8%p  +44/-25  p=0.029  (n=500)
+  G vs HyDE: +4.6%p  +48/-25  p=0.010  (n=500)
+  G vs Comp: +2.0%p  +37/-27  p=0.260  (n=500)
+  G vs Comp-noHyDE: +1.4%p  +39/-32  p=0.477  (n=500)
+  G vs Comp800: +3.4%p  +45/-28  p=0.060  (n=500)
+  v2 vs HyDE: +0.8%p  +25/-21  p=0.659  (n=500)
+  v2 vs Comp: -1.8%p  +21/-30  p=0.262  (n=500)
+  v2 vs Comp-noHyDE: -2.4%p  +24/-36  p=0.155  (n=500)
+  v2 vs Comp800: -0.4%p  +28/-30  p=0.896  (n=500)
+  HyDE vs Comp: -2.6%p  +17/-30  p=0.079  (n=500)
+  HyDE vs Comp-noHyDE: -3.2%p  +23/-39  p=0.056  (n=500)
+  HyDE vs Comp800: -1.2%p  +22/-28  p=0.480  (n=500)
+  Comp vs Comp-noHyDE: -0.6%p  +25/-28  p=0.784  (n=500)
+  Comp vs Comp800: +1.4%p  +25/-18  p=0.360  (n=500)
+  Comp-noHyDE vs Comp800: +2.0%p  +34/-24  p=0.237  (n=500)
+G2              73.8%  n=500  truncated 461/1000  all-cut 188  salvage 273/273  calls mean 2.55 max 3  errors 0 | busi 87.1 hist 62.5 law 67.3 phil 73.3 psyc 78.2
+HyDE-G2         69.8%  n=500  truncated 502/1000  all-cut 213  salvage 289/289  calls mean 3.58 max 4  errors 0 | busi 84.2 hist 64.6 law 58.4 phil 62.4 psyc 79.2
+CRAG            70.6%  n=500  truncated 461/1000  all-cut 197  salvage 264/264  calls mean 4.53 max 5  errors 0 | busi 88.1 hist 64.6 law 60.4 phil 65.3 psyc 74.3
+CRAGk           71.6%  n=500  truncated 460/1000  all-cut 190  salvage 270/270  calls mean 4.54 max 5  errors 0 | busi 89.1 hist 62.5 law 62.4 phil 66.3 psyc 77.2
+  G2 vs HyDE-G2: +4.0%p  +50/-30  p=0.033  (n=500)
+  G2 vs CRAG: +3.2%p  +41/-25  p=0.064  (n=500)
+  G2 vs CRAGk: +2.2%p  +40/-29  p=0.228  (n=500)
+  HyDE-G2 vs CRAG: -0.8%p  +30/-34  p=0.708  (n=500)
+  HyDE-G2 vs CRAGk: -1.8%p  +24/-33  p=0.289  (n=500)
+  CRAG vs CRAGk: -1.0%p  +20/-25  p=0.551  (n=500)

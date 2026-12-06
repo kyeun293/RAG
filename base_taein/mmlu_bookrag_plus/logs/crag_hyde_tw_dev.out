@@ -1,0 +1,501 @@
+mmlupro-10998: [2, 0, 0, 0, 0, 0] correct
+mmlupro-11249: [2, 1, 1, 1, 2, 1] correct
+mmlupro-2417: [2, 1, 0, 1, 2, 2] correct
+mmlupro-11007: [1, 1, 2, 1, 1, 1] correct
+mmlupro-4918: [2, 2, 2, 2, 1, 1] correct
+mmlupro-4991: [2, 1, 1, 1, 1, 1] correct
+mmlupro-2790: None no_context
+mmlupro-2658: [2, 2, 0, 2, 2, 2] correct
+mmlupro-10909: None no_context
+mmlupro-10923: [2, 2, 0, 2, 0, 0] correct
+mmlupro-1549: [2, 0, 0, 0, 0, 2] correct
+mmlupro-1384: [2, 0, 2, 1, 1, 0] correct
+mmlupro-5048: [1, 2, 1, 2, 1, 1] correct
+mmlupro-11064: [2, 1, 2, 2, 2, 2] correct
+mmlupro-10843: [2, 2, 2, 0, 2, 2] correct
+mmlupro-10948: [2, 2, 0, 0, 0, 0] correct
+mmlupro-973: [2, 2, 1, 1, 1, 1] correct
+mmlupro-602: [2, 1, 1, 2, 1, 1] correct
+mmlupro-4862: [2, 2, 1, 0, 0, 2] correct
+mmlupro-11057: [2, 2, 2, 2, 1, 1] correct
+mmlupro-11190: [2, 2, 1, 2, 0, 2] correct
+mmlupro-2145: None no_context
+mmlupro-2309: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2518: [2, 2, 0, 0, 1, 1] correct
+mmlupro-484: [2, 0, 0, 0, 0, 0] correct
+mmlupro-4954: [2, 0, 2, 2, 1, 1] correct
+mmlupro-4790: [2, 1, 2, 0, 0, 0] correct
+mmlupro-988: [2, 1, 2, 1, 2, 1] correct
+mmlupro-1745: [2, 1, 0, 0, 2, 0] correct
+mmlupro-1324: [2, 2, 2, 2, 1, 2] correct
+mmlupro-11080: [2, 2, 1, 1, 1, 1] correct
+mmlupro-1196: None no_context
+mmlupro-11018: [2, 1, 2, 2, 2, 2] correct
+mmlupro-4774: [2, 1, 2, 2, 1, 2] correct
+mmlupro-2719: [2, 1, 2, 1, 1, 1] correct
+mmlupro-2442: [2, 2, 1, 2, 0, 2] correct
+mmlupro-10974: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1377: [2, 1, 2, 1, 1, 1] correct
+mmlupro-11201: [1, 0, 2, 0, 1, 0] correct
+mmlupro-4998: [0, 2, 0, 2, 2, 0] correct
+mmlupro-1339: [2, 1, 0, 1, 1, 2] correct
+mmlupro-72: [2, 1, 1, 2, 1, 1] correct
+mmlupro-172: [0, 2, 0, 2, 0, 0] correct
+mmlupro-2767: [2, 0, 0, 0, 2, 0] correct
+mmlupro-4800: [2, 2, 0, 0, 2, 0] correct
+mmlupro-4768: [2, 2, 2, 2, 1, 1] correct
+mmlupro-1419: [0, 0, 0, 2, 0, 0] correct
+mmlupro-1382: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-10817: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2488: [2, 0, 1, 0, 1, 2] correct
+mmlupro-11200: [2, 2, 1, 2, 1, 1] correct
+mmlupro-4857: [2, 1, 0, 0, 1, 0] correct
+mmlupro-583: [2, 1, 0, 0, 0, 0] correct
+mmlupro-2188: [2, 2, 0, 2, 0, 2] correct
+mmlupro-2796: None no_context
+mmlupro-4982: [2, 2, 1, 2, 2, 0] correct
+mmlupro-955: [1, 2, 2, 2, 1, 1] correct
+mmlupro-1424: [2, 2, 1, 2, 2, 1] correct
+mmlupro-4866: [2, 2, 0, 2, 2, 2] correct
+mmlupro-1392: [2, 1, 1, 2, 2, 2] correct
+mmlupro-921: [2, 0, 0, 2, 0, 2] correct
+mmlupro-11217: [1, 0, 1, 0, 1, 0] no_context
+mmlupro-1706: None no_context
+mmlupro-101: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-2157: [1, 2, 0, 0, 2, 0] correct
+mmlupro-2282: [2, 0, 1, 1, 2, 1] correct
+mmlupro-4695: [2, 0, 2, 2, 0, 0] correct
+mmlupro-1844: [2, 2, 2, 2, 1, 1] correct
+mmlupro-797: [2, 0, 0, 0, 2, 0] correct
+mmlupro-11036: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-2766: [2, 2, 0, 2, 2, 0] correct
+mmlupro-1201: [2, 1, 1, 1, 1, 1] correct
+mmlupro-4939: [2, 1, 1, 1, 2, 1] correct
+mmlupro-1438: None no_context
+mmlupro-937: [2, 2, 0, 0, 2, 0] correct
+mmlupro-2185: None no_context
+mmlupro-4772: None no_context
+mmlupro-10940: [1, 2, 2, 2, 2, 2] correct
+mmlupro-2095: None no_context
+mmlupro-10815: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1191: None no_context
+mmlupro-4978: None no_context
+mmlupro-4763: None no_context
+mmlupro-10893: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2635: [2, 2, 1, 1, 1, 1] correct
+mmlupro-1026: [2, 2, 1, 1, 0, 2] correct
+mmlupro-818: [2, 2, 0, 0, 0, 0] correct
+mmlupro-4835: [2, 1, 0, 2, 1, 2] correct
+mmlupro-10994: [0, 2, 0, 2, 0, 0] correct
+mmlupro-137: [2, 2, 2, 1, 2, 1] correct
+mmlupro-11094: [2, 0, 1, 0, 2, 2] correct
+mmlupro-582: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-11165: [2, 1, 0, 1, 1, 1] correct
+mmlupro-402: [1, 2, 0, 1, 0, 0] correct
+mmlupro-934: [2, 2, 1, 0, 2, 0] correct
+mmlupro-407: [2, 2, 2, 2, 1, 2] correct
+mmlupro-4938: None no_context
+mmlupro-2278: None no_context
+mmlupro-2258: [2, 1, 0, 0, 2, 0] correct
+mmlupro-11119: [2, 1, 2, 1, 1, 1] correct
+mmlupro-2287: [2, 1, 2, 1, 1, 2] correct
+mmlupro-2184: [1, 2, 0, 0, 1, 0] correct
+mmlupro-11107: [2, 2, 0, 2, 0, 0] correct
+mmlupro-1391: None no_context
+mmlupro-1110: [2, 1, 2, 0, 2, 0] correct
+mmlupro-10851: [2, 1, 2, 1, 1, 2] correct
+mmlupro-237: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-11135: [1, 1, 2, 1, 1, 1] correct
+mmlupro-11009: [2, 2, 1, 1, 2, 1] correct
+mmlupro-4726: [2, 2, 2, 1, 2, 1] correct
+mmlupro-2737: [0, 2, 2, 2, 0, 0] correct
+mmlupro-526: [2, 2, 0, 0, 2, 2] correct
+mmlupro-770: [2, 0, 0, 0, 2, 0] correct
+mmlupro-2639: None no_context
+mmlupro-2472: None no_context
+mmlupro-5021: [2, 0, 1, 1, 2, 0] correct
+mmlupro-2062: [1, 1, 1, 1, 0, 0] no_context
+mmlupro-4814: [0, 0, 1, 2, 0, 0] correct
+mmlupro-4963: [2, 1, 1, 2, 1, 0] correct
+mmlupro-2490: [2, 1, 2, 1, 2, 1] correct
+mmlupro-10920: [0, 2, 0, 2, 0, 0] correct
+mmlupro-1218: None no_context
+mmlupro-1587: None no_context
+mmlupro-2174: [2, 2, 1, 2, 2, 1] correct
+mmlupro-4679: [1, 2, 1, 1, 2, 1] correct
+mmlupro-10860: None no_context
+mmlupro-5036: None no_context
+mmlupro-2279: [2, 0, 2, 1, 0, 2] correct
+mmlupro-1340: [2, 1, 2, 1, 1, 1] correct
+mmlupro-4704: [1, 2, 2, 2, 1, 2] correct
+mmlupro-555: [0, 0, 0, 2, 0, 0] correct
+mmlupro-5023: [2, 1, 2, 2, 1, 1] correct
+mmlupro-1079: [1, 2, 1, 2, 1, 1] correct
+mmlupro-10782: [1, 1, 1, 2, 1, 0] correct
+mmlupro-2128: None no_context
+mmlupro-1463: [1, 2, 1, 1, 1, 1] correct
+mmlupro-4686: [2, 1, 2, 1, 2, 1] correct
+mmlupro-2126: [2, 1, 2, 0, 0, 0] correct
+mmlupro-11077: [0, 0, 0, 2, 0, 2] correct
+mmlupro-4723: [2, 1, 1, 1, 2, 1] correct
+mmlupro-1320: [2, 1, 1, 1, 2, 1] correct
+mmlupro-2754: [2, 2, 0, 0, 0, 0] correct
+mmlupro-10976: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-283: [2, 0, 0, 2, 2, 2] correct
+mmlupro-1210: [2, 1, 0, 0, 0, 0] correct
+mmlupro-1998: [2, 2, 2, 2, 2, 2] correct
+mmlupro-10802: [2, 1, 2, 2, 1, 1] correct
+mmlupro-790: [2, 2, 0, 0, 0, 0] correct
+mmlupro-2692: None no_context
+mmlupro-2579: [0, 2, 0, 2, 0, 0] correct
+mmlupro-1589: [1, 1, 1, 1, 1, 1] no_context
+mmlupro-4905: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2344: [2, 2, 2, 1, 1, 1] correct
+mmlupro-11166: [2, 2, 1, 1, 2, 1] correct
+mmlupro-1179: [2, 1, 2, 2, 1, 1] correct
+mmlupro-525: None no_context
+mmlupro-2667: [2, 2, 0, 2, 0, 0] correct
+mmlupro-443: [2, 1, 1, 1, 1, 2] correct
+mmlupro-10915: [0, 0, 0, 2, 2, 0] correct
+mmlupro-606: [2, 2, 0, 2, 2, 0] correct
+mmlupro-11250: [2, 2, 1, 1, 2, 2] correct
+mmlupro-11104: [2, 0, 2, 0, 0, 0] correct
+mmlupro-1304: [2, 1, 1, 1, 2, 1] correct
+mmlupro-1666: [2, 1, 1, 2, 2, 0] correct
+mmlupro-10858: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1091: None no_context
+mmlupro-4974: [1, 2, 2, 1, 1, 2] correct
+mmlupro-577: [2, 0, 0, 0, 0, 0] correct
+mmlupro-4950: [2, 0, 0, 0, 2, 0] correct
+mmlupro-2795: [2, 1, 0, 1, 2, 1] correct
+mmlupro-10814: [0, 0, 2, 1, 0, 0] correct
+mmlupro-5018: [2, 0, 1, 2, 1, 2] correct
+mmlupro-1449: [1, 2, 1, 1, 2, 1] correct
+mmlupro-1146: [2, 2, 2, 2, 1, 1] correct
+mmlupro-11150: [2, 1, 1, 1, 1, 1] correct
+mmlupro-10871: [0, 0, 0, 2, 0, 0] correct
+mmlupro-1414: [2, 2, 0, 2, 1, 1] correct
+mmlupro-2595: [2, 2, 1, 2, 2, 2] correct
+mmlupro-11263: [1, 0, 2, 0, 0, 0] correct
+mmlupro-833: [2, 1, 1, 1, 2, 1] correct
+mmlupro-1578: None no_context
+mmlupro-1753: None no_context
+mmlupro-2063: [2, 2, 2, 1, 2, 2] correct
+mmlupro-5005: [0, 0, 0, 2, 0, 2] correct
+mmlupro-2496: None no_context
+mmlupro-591: [2, 1, 1, 1, 1, 1] correct
+mmlupro-1426: [2, 1, 2, 0, 0, 2] correct
+mmlupro-637: [2, 2, 1, 2, 0, 1] correct
+mmlupro-2259: [1, 2, 0, 0, 2, 0] correct
+mmlupro-4945: [2, 1, 1, 1, 2, 1] correct
+mmlupro-10924: [1, 0, 1, 0, 0, 0] no_context
+mmlupro-100: [2, 2, 0, 2, 0, 2] correct
+mmlupro-2010: [1, 2, 0, 1, 2, 0] correct
+mmlupro-1499: None no_context
+mmlupro-136: [2, 0, 0, 2, 0, 0] correct
+mmlupro-1153: [2, 1, 1, 2, 1, 2] correct
+mmlupro-10945: [1, 2, 2, 1, 2, 1] correct
+mmlupro-4691: [1, 0, 2, 0, 0, 0] correct
+mmlupro-571: [1, 1, 1, 0, 1, 2] correct
+mmlupro-2437: [2, 2, 1, 2, 2, 2] correct
+mmlupro-739: [2, 0, 2, 0, 2, 2] correct
+mmlupro-2760: [2, 2, 2, 2, 1, 1] correct
+mmlupro-11148: [2, 2, 2, 1, 2, 1] correct
+mmlupro-5042: [1, 2, 1, 1, 1, 1] correct
+mmlupro-207: [2, 2, 0, 2, 2, 0] correct
+mmlupro-121: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1643: [2, 0, 1, 0, 0, 0] correct
+mmlupro-1353: None no_context
+mmlupro-1796: [1, 1, 1, 2, 1, 1] correct
+mmlupro-4692: None no_context
+mmlupro-1946: [2, 2, 0, 2, 1, 2] correct
+mmlupro-710: [2, 2, 1, 1, 2, 0] correct
+mmlupro-5003: [2, 1, 2, 2, 1, 1] correct
+mmlupro-2564: [1, 2, 1, 1, 1, 1] correct
+mmlupro-2520: None no_context
+mmlupro-11211: [2, 2, 1, 1, 1, 0] correct
+mmlupro-4935: [2, 2, 2, 2, 2, 0] correct
+mmlupro-4841: [1, 1, 2, 2, 2, 2] correct
+mmlupro-925: None no_context
+mmlupro-844: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-4683: [2, 2, 2, 1, 1, 1] correct
+mmlupro-2293: [2, 1, 1, 0, 2, 1] correct
+mmlupro-4956: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1429: [1, 2, 0, 2, 0, 0] correct
+mmlupro-1048: None no_context
+mmlupro-4959: [1, 2, 0, 0, 0, 0] correct
+mmlupro-4745: [2, 1, 1, 1, 1, 2] correct
+mmlupro-370: [2, 0, 0, 0, 2, 0] correct
+mmlupro-293: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-10903: [1, 2, 1, 2, 1, 1] correct
+mmlupro-951: [2, 2, 1, 2, 2, 2] correct
+mmlupro-103: [1, 2, 2, 0, 2, 1] correct
+mmlupro-280: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-11108: [2, 2, 0, 2, 2, 2] correct
+mmlupro-791: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-2271: [2, 2, 2, 0, 0, 0] correct
+mmlupro-2190: [2, 2, 2, 2, 2, 2] correct
+mmlupro-99: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-4776: [2, 2, 1, 1, 0, 0] correct
+mmlupro-1486: [2, 1, 1, 2, 1, 2] correct
+mmlupro-10906: [2, 1, 0, 0, 1, 0] correct
+mmlupro-10774: [0, 1, 1, 1, 0, 1] no_context
+mmlupro-2130: [2, 2, 1, 2, 2, 2] correct
+mmlupro-4849: [2, 2, 2, 2, 2, 1] correct
+mmlupro-1858: [2, 0, 2, 1, 1, 0] correct
+mmlupro-2649: [2, 1, 1, 1, 1, 1] correct
+mmlupro-1459: [2, 2, 2, 2, 2, 0] correct
+mmlupro-720: [2, 2, 2, 1, 2, 1] correct
+mmlupro-437: [2, 1, 2, 1, 1, 1] correct
+mmlupro-10877: [2, 2, 1, 1, 1, 1] correct
+mmlupro-4831: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2507: [2, 2, 1, 0, 2, 2] correct
+mmlupro-4718: [2, 1, 0, 1, 2, 2] correct
+mmlupro-1966: None no_context
+mmlupro-11078: None no_context
+mmlupro-2660: [2, 1, 2, 1, 2, 1] correct
+mmlupro-2682: [2, 2, 2, 1, 1, 0] correct
+mmlupro-463: [2, 2, 0, 0, 0, 0] correct
+mmlupro-599: [0, 0, 2, 2, 0, 2] correct
+mmlupro-215: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-10884: [2, 0, 1, 0, 0, 0] correct
+mmlupro-2362: [2, 2, 1, 2, 2, 2] correct
+mmlupro-4754: [2, 2, 2, 2, 1, 1] correct
+mmlupro-2637: [2, 1, 1, 1, 2, 1] correct
+mmlupro-10881: [2, 2, 2, 2, 2, 2] correct
+mmlupro-1108: [2, 1, 2, 2, 1, 1] correct
+mmlupro-2718: [2, 1, 2, 1, 0, 0] correct
+mmlupro-1730: [0, 1, 2, 2, 1, 2] correct
+mmlupro-504: [1, 2, 2, 0, 0, 0] correct
+mmlupro-5032: [0, 1, 1, 1, 1, 1] no_context
+mmlupro-532: [2, 2, 0, 2, 0, 0] correct
+mmlupro-1337: [2, 2, 2, 2, 0, 0] correct
+mmlupro-518: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-4883: [2, 2, 0, 2, 1, 2] correct
+mmlupro-1152: [2, 1, 0, 2, 1, 2] correct
+mmlupro-10805: [2, 2, 2, 1, 1, 1] correct
+mmlupro-11061: [2, 1, 2, 2, 2, 2] correct
+mmlupro-1252: [2, 1, 1, 1, 1, 1] correct
+mmlupro-10820: [2, 1, 1, 2, 1, 1] correct
+mmlupro-2526: [2, 1, 1, 1, 2, 1] correct
+mmlupro-1722: [2, 2, 1, 1, 1, 1] correct
+mmlupro-1645: None no_context
+mmlupro-2241: [2, 2, 1, 2, 1, 1] correct
+mmlupro-11233: [0, 2, 0, 2, 0, 0] correct
+mmlupro-1849: [2, 1, 1, 1, 2, 1] correct
+mmlupro-5013: None no_context
+mmlupro-1208: [2, 1, 1, 1, 1, 2] correct
+mmlupro-1759: [2, 0, 2, 0, 0, 0] correct
+mmlupro-4720: None no_context
+mmlupro-10816: [1, 1, 1, 1, 1, 0] no_context
+mmlupro-4844: [2, 0, 0, 0, 2, 2] correct
+mmlupro-11275: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1635: [2, 1, 2, 1, 1, 1] correct
+mmlupro-2494: [2, 0, 1, 1, 1, 1] correct
+mmlupro-10981: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-11102: [2, 0, 0, 0, 0, 0] correct
+mmlupro-4951: [2, 1, 1, 1, 1, 1] correct
+mmlupro-2389: [2, 1, 2, 1, 1, 1] correct
+mmlupro-2240: [2, 2, 1, 0, 2, 1] correct
+mmlupro-2508: [2, 0, 1, 2, 2, 2] correct
+mmlupro-1083: None no_context
+mmlupro-2485: [2, 2, 0, 2, 2, 0] correct
+mmlupro-300: [2, 2, 0, 0, 0, 2] correct
+mmlupro-1550: [2, 2, 1, 1, 1, 1] correct
+mmlupro-10838: [2, 1, 2, 1, 1, 1] correct
+mmlupro-1137: [0, 0, 0, 0, 2, 2] correct
+mmlupro-152: [2, 2, 1, 1, 1, 0] correct
+mmlupro-1224: [2, 1, 1, 2, 1, 1] correct
+mmlupro-146: [2, 1, 1, 1, 2, 1] correct
+mmlupro-435: [0, 2, 0, 0, 0, 2] correct
+mmlupro-364: [2, 2, 1, 1, 2, 2] correct
+mmlupro-11040: [2, 1, 0, 1, 2, 0] correct
+mmlupro-4975: [2, 2, 1, 2, 1, 2] correct
+mmlupro-4784: None no_context
+mmlupro-299: [2, 1, 2, 1, 2, 1] correct
+mmlupro-2523: [2, 2, 1, 2, 2, 1] correct
+mmlupro-1557: [0, 0, 2, 0, 0, 0] correct
+mmlupro-618: [2, 2, 1, 1, 1, 1] correct
+mmlupro-762: [2, 1, 2, 1, 1, 1] correct
+mmlupro-2368: [2, 2, 1, 1, 1, 0] correct
+mmlupro-2723: [2, 0, 2, 2, 0, 0] correct
+mmlupro-4893: [2, 1, 0, 1, 1, 1] correct
+mmlupro-11063: None no_context
+mmlupro-1897: [2, 1, 1, 1, 1, 1] correct
+mmlupro-77: [2, 1, 1, 1, 1, 1] correct
+mmlupro-187: [2, 1, 1, 1, 1, 1] correct
+mmlupro-10792: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-410: [2, 0, 2, 0, 0, 2] correct
+mmlupro-11144: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-2374: [2, 2, 1, 2, 2, 1] correct
+mmlupro-2590: [2, 1, 1, 2, 1, 1] correct
+mmlupro-11114: None no_context
+mmlupro-4795: [0, 0, 2, 0, 0, 2] correct
+mmlupro-11028: [2, 1, 1, 2, 1, 1] correct
+mmlupro-431: [0, 0, 0, 0, 0, 2] correct
+mmlupro-196: [2, 2, 0, 0, 2, 0] correct
+mmlupro-2122: None no_context
+mmlupro-1956: [2, 1, 1, 1, 2, 1] correct
+mmlupro-877: [2, 0, 2, 0, 1, 0] correct
+mmlupro-10799: [0, 2, 1, 2, 2, 1] correct
+mmlupro-5015: [2, 2, 1, 2, 1, 0] correct
+mmlupro-10866: [2, 1, 0, 1, 2, 1] correct
+mmlupro-319: [2, 2, 0, 2, 2, 2] correct
+mmlupro-1526: [2, 2, 2, 0, 2, 2] correct
+mmlupro-1052: [0, 2, 0, 0, 0, 0] correct
+mmlupro-10992: [1, 0, 2, 0, 0, 0] correct
+mmlupro-4702: [2, 2, 0, 0, 2, 2] correct
+mmlupro-403: None no_context
+mmlupro-566: [2, 0, 0, 0, 0, 0] correct
+mmlupro-4968: [2, 1, 0, 1, 1, 1] correct
+mmlupro-2108: [2, 1, 1, 1, 2, 1] correct
+mmlupro-734: [1, 1, 2, 2, 2, 0] correct
+mmlupro-10952: None no_context
+mmlupro-696: [2, 2, 1, 1, 1, 1] correct
+mmlupro-2353: [2, 0, 1, 2, 1, 0] correct
+mmlupro-906: [2, 2, 1, 2, 1, 2] correct
+mmlupro-11029: [2, 1, 1, 1, 1, 2] correct
+mmlupro-4673: [2, 0, 2, 1, 1, 1] correct
+mmlupro-113: [1, 0, 1, 1, 1, 1] no_context
+mmlupro-4944: [2, 0, 1, 1, 0, 0] correct
+mmlupro-1408: None no_context
+mmlupro-1483: [2, 2, 1, 1, 2, 0] correct
+mmlupro-306: [2, 2, 1, 1, 1, 1] correct
+mmlupro-900: [2, 1, 1, 1, 2, 1] correct
+mmlupro-139: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-4789: [2, 0, 0, 2, 2, 0] correct
+mmlupro-2011: [0, 1, 2, 0, 0, 0] correct
+mmlupro-10979: [2, 2, 1, 2, 2, 0] correct
+mmlupro-4693: [2, 2, 2, 2, 1, 1] correct
+mmlupro-594: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1552: [2, 2, 1, 2, 1, 2] correct
+mmlupro-11283: [2, 1, 1, 1, 1, 1] correct
+mmlupro-143: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2509: None no_context
+mmlupro-10812: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2312: None no_context
+mmlupro-119: [1, 2, 1, 1, 1, 1] correct
+mmlupro-4813: [2, 0, 0, 0, 0, 0] correct
+mmlupro-4806: [2, 1, 1, 1, 1, 1] correct
+mmlupro-2060: [1, 2, 2, 0, 0, 0] correct
+mmlupro-11182: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-2574: [2, 1, 2, 1, 1, 1] correct
+mmlupro-76: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-10828: [2, 1, 0, 0, 0, 0] correct
+mmlupro-4932: None no_context
+mmlupro-5019: [2, 0, 2, 0, 2, 0] correct
+mmlupro-2540: [1, 1, 1, 1, 1, 1] no_context
+mmlupro-4737: [2, 1, 2, 1, 2, 1] correct
+mmlupro-5006: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-1574: [1, 1, 2, 2, 2, 2] correct
+mmlupro-569: [2, 0, 0, 0, 2, 0] correct
+mmlupro-2521: [2, 2, 2, 1, 1, 1] correct
+mmlupro-4952: [2, 2, 0, 0, 0, 0] correct
+mmlupro-2516: [2, 0, 1, 0, 0, 2] correct
+mmlupro-656: [0, 2, 0, 0, 0, 0] correct
+mmlupro-708: [2, 0, 0, 0, 0, 0] correct
+mmlupro-596: [2, 1, 0, 0, 2, 0] correct
+mmlupro-897: [2, 2, 1, 1, 2, 1] correct
+mmlupro-2570: [2, 2, 0, 2, 0, 0] correct
+mmlupro-309: [2, 1, 1, 1, 2, 1] correct
+mmlupro-4848: [2, 1, 1, 1, 1, 1] correct
+mmlupro-10944: [2, 1, 2, 1, 1, 1] correct
+mmlupro-654: [0, 1, 1, 1, 1, 1] no_context
+mmlupro-4705: None no_context
+mmlupro-922: [2, 2, 0, 1, 1, 0] correct
+mmlupro-11194: [2, 0, 1, 2, 0, 0] correct
+mmlupro-10791: [2, 0, 0, 2, 0, 0] correct
+mmlupro-4738: [2, 2, 1, 2, 2, 0] correct
+mmlupro-10964: [2, 1, 1, 2, 2, 1] correct
+mmlupro-349: [2, 2, 1, 2, 1, 1] correct
+mmlupro-10953: [0, 0, 0, 0, 0, 2] correct
+mmlupro-759: [2, 2, 0, 2, 1, 1] correct
+mmlupro-4880: [2, 0, 2, 2, 0, 2] correct
+mmlupro-712: [0, 2, 0, 0, 0, 0] correct
+mmlupro-2735: [0, 2, 0, 0, 2, 0] correct
+mmlupro-974: [1, 2, 0, 1, 1, 1] correct
+mmlupro-4812: [2, 2, 1, 1, 1, 1] correct
+mmlupro-2531: [1, 1, 1, 1, 1, 1] no_context
+mmlupro-10840: [2, 0, 0, 0, 2, 2] correct
+mmlupro-11212: [2, 1, 1, 0, 1, 1] correct
+mmlupro-1242: [2, 0, 0, 0, 0, 0] correct
+mmlupro-1171: None no_context
+mmlupro-4816: [0, 2, 0, 0, 0, 0] correct
+mmlupro-1667: [0, 0, 2, 0, 1, 0] correct
+mmlupro-4824: [1, 2, 1, 2, 1, 1] correct
+mmlupro-2430: [2, 2, 2, 1, 1, 1] correct
+mmlupro-4711: [2, 2, 1, 0, 0, 0] correct
+mmlupro-1605: None no_context
+mmlupro-10844: [2, 1, 2, 1, 1, 1] correct
+mmlupro-11207: [2, 1, 1, 1, 1, 2] correct
+mmlupro-4758: [2, 0, 0, 0, 2, 0] correct
+mmlupro-2046: [2, 2, 1, 2, 1, 0] correct
+mmlupro-646: None no_context
+mmlupro-2320: None no_context
+mmlupro-892: None no_context
+mmlupro-4853: [2, 1, 2, 2, 1, 2] correct
+mmlupro-88: [2, 1, 0, 0, 0, 0] correct
+mmlupro-180: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2203: None no_context
+mmlupro-11031: None no_context
+mmlupro-4713: [2, 2, 1, 2, 2, 1] correct
+mmlupro-10793: [2, 1, 2, 1, 2, 2] correct
+mmlupro-10991: [0, 1, 0, 1, 1, 0] no_context
+mmlupro-622: [2, 1, 1, 1, 2, 1] correct
+mmlupro-758: [2, 1, 2, 1, 1, 2] correct
+mmlupro-2420: [2, 2, 2, 0, 2, 0] correct
+mmlupro-4797: [2, 1, 0, 1, 1, 0] correct
+mmlupro-2261: [2, 0, 2, 0, 0, 0] correct
+mmlupro-409: [2, 1, 2, 2, 0, 0] correct
+mmlupro-381: [2, 0, 1, 2, 0, 0] correct
+mmlupro-4786: None no_context
+mmlupro-822: [2, 0, 0, 0, 0, 0] correct
+mmlupro-2327: [2, 1, 1, 2, 2, 2] correct
+mmlupro-11060: None no_context
+mmlupro-4955: [2, 1, 2, 1, 1, 1] correct
+mmlupro-2087: [2, 2, 1, 1, 1, 1] correct
+mmlupro-497: None no_context
+mmlupro-10904: [2, 2, 1, 1, 1, 2] correct
+mmlupro-879: None no_context
+mmlupro-4791: [2, 1, 1, 2, 2, 2] correct
+mmlupro-308: [0, 0, 0, 0, 0, 0] no_context
+mmlupro-11224: None no_context
+mmlupro-1525: [2, 1, 2, 2, 2, 1] correct
+mmlupro-4863: [2, 0, 1, 0, 0, 2] correct
+mmlupro-2375: None no_context
+mmlupro-2554: [2, 0, 0, 0, 0, 2] correct
+mmlupro-898: [2, 2, 0, 2, 1, 2] correct
+mmlupro-1246: [2, 1, 2, 0, 0, 1] correct
+mmlupro-4748: [2, 1, 0, 0, 1, 1] correct
+mmlupro-1598: [2, 1, 1, 2, 1, 1] correct
+mmlupro-326: [2, 0, 0, 0, 0, 0] correct
+mmlupro-4916: [2, 2, 2, 1, 1, 1] correct
+mmlupro-178: [0, 0, 2, 0, 0, 0] correct
+mmlupro-782: [2, 0, 0, 2, 2, 0] correct
+mmlupro-616: [2, 1, 1, 1, 1, 1] correct
+mmlupro-10972: [1, 0, 0, 0, 1, 0] no_context
+mmlupro-4779: [2, 2, 0, 2, 1, 2] correct
+mmlupro-2069: [0, 1, 2, 0, 1, 0] correct
+mmlupro-2440: [2, 1, 1, 1, 1, 1] correct
+mmlupro-10895: [2, 0, 0, 0, 2, 2] correct
+mmlupro-4717: [2, 1, 1, 2, 1, 1] correct
+mmlupro-11197: None no_context
+mmlupro-1543: [2, 2, 2, 2, 1, 1] correct
+mmlupro-590: [2, 1, 1, 1, 2, 1] correct
+mmlupro-2355: [2, 1, 1, 1, 1, 1] correct
+mmlupro-856: [2, 2, 2, 2, 1, 1] correct
+mmlupro-1114: [2, 1, 1, 0, 0, 2] correct
+mmlupro-11082: [2, 1, 1, 0, 2, 1] correct
+mmlupro-281: [2, 2, 0, 0, 0, 0] correct
+mmlupro-1157: None no_context
+mmlupro-2160: [0, 1, 1, 0, 0, 2] correct
+mmlupro-2418: [2, 1, 2, 0, 0, 2] correct
+mmlupro-11037: [2, 1, 1, 1, 2, 1] correct
+mmlupro-1074: None no_context
+mmlupro-593: [2, 2, 1, 2, 0, 0] correct
+mmlupro-768: [1, 2, 0, 0, 0, 0] correct
+mmlupro-473: [0, 0, 0, 0, 2, 0] correct
+mmlupro-2079: [2, 0, 0, 0, 2, 0] correct
+mmlupro-2019: [2, 2, 1, 1, 1, 1] correct
+mmlupro-4885: [2, 2, 2, 1, 1, 2] correct
+500 questions; errors 0; unparsed 68; correct 398, no_context 102; label-2 passages/q (correct) 2.47; label-2 kept whole (unverified quotes) 26/982; context chars strips 1213, whole 2673

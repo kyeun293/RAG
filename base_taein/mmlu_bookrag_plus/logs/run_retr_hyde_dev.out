@@ -1,0 +1,4 @@
+=== retrieval start 2026-12-06T19:48:55+09:00
+indexes: textbooks 76,504 chunks, wiki 514,594 chunks
+500 questions; errors 0; formulator unparsed 1; no HyDE passage 1; context chunks/q 3.00, chars 2997; pool chunks/q 6.00; kb share {'wiki': 639, 'textbooks': 861}
+=== retrieval end 2026-12-06T19:53:44+09:00
