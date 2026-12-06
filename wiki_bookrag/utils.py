@@ -25,7 +25,7 @@ def extract_letter(text, valid_letters):
     for pattern in (
         ANSWER_PATTERN,
         re.compile(r"\[ANSWER\]\s*:?\s*\**\(?([A-J])(?![A-Za-z])"),
-        re.compile(r"answer\s*(?:is|:)?\s*\(?([A-J])\)", re.IGNORECASE),
+        re.compile(r"(?i:final answer|answer)\s*(?:is|:)?\s*\**\s*\(?([A-J])\)?(?![A-Za-z])"),
         re.compile(r"\(([A-J])\)"),
     ):
         matches = [m for m in pattern.findall(text) if m in valid_letters]

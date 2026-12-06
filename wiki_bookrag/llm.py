@@ -15,6 +15,17 @@ import config
 
 _client = None
 _lock = threading.Lock()
+_tls = threading.local()
+
+
+def last_meta():
+    """finish_reason / token usage of this thread's last chat() call (for logging)."""
+    return dict(getattr(_tls, "meta", {}) or {})
+
+
+def last_reasoning():
+    """reasoning text of this thread's last chat() call ("" if the API returned none)."""
+    return getattr(_tls, "reasoning", "") or ""
 
 
 def _read_env_file(path):
@@ -126,7 +137,14 @@ def _with_retry(fn, attempts=6):
             time.sleep(min(60, 5 * 2 ** attempt) + random.random() * 3)
 
 
-def chat(messages, budget=None, max_tokens=config.MAX_TOKENS, json_mode=False):
+def stage_reasoning(value):
+    """config.*_REASONING -> chat(reasoning=...): None = global default, "off" = omit the parameter."""
+    if value is None:
+        return "default"
+    return None if value in ("off", "") else value
+
+
+def chat(messages, budget=None, max_tokens=config.MAX_TOKENS, json_mode=False, reasoning="default"):
     """One Solar Mini 4 call. `budget` is required at query time (None = offline use).
     A retried request is the same single LLM invocation, so it is counted once."""
     assert max_tokens <= 4096, "assignment limit: max_tokens <= 4096"
@@ -134,12 +152,21 @@ def chat(messages, budget=None, max_tokens=config.MAX_TOKENS, json_mode=False):
         budget.take()
     kwargs = dict(model=config.CHAT_MODEL, messages=messages,
                   temperature=config.TEMPERATURE, max_tokens=max_tokens)
-    if config.REASONING_EFFORT is not None:
-        kwargs["reasoning_effort"] = config.REASONING_EFFORT
+    effort = config.REASONING_EFFORT if reasoning == "default" else reasoning
+    if effort is not None:
+        kwargs["reasoning_effort"] = effort
     if json_mode:
         kwargs["response_format"] = {"type": "json_object"}
     est = sum(est_tokens(m["content"]) for m in messages) + 400      # + expected output
     response = _limited(_chat_limiter, est, lambda: get_client().chat.completions.create(**kwargs))
+    usage = getattr(response, "usage", None)
+    details = getattr(usage, "completion_tokens_details", None)
+    msg = response.choices[0].message
+    _tls.reasoning = (getattr(msg, "reasoning", None) or (getattr(msg, "model_extra", None) or {}).get("reasoning")
+                      or (getattr(msg, "model_extra", None) or {}).get("reasoning_content") or "")
+    _tls.meta = {"finish_reason": getattr(response.choices[0], "finish_reason", None),
+                 "completion_tokens": getattr(usage, "completion_tokens", None),
+                 "reasoning_tokens": getattr(details, "reasoning_tokens", None)}
     return response.choices[0].message.content or ""
 
 

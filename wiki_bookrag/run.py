@@ -63,6 +63,14 @@ def main():
     ap.add_argument("--domain-mode", default="llm", choices=["llm", "all"])
     ap.add_argument("--reasoning", default=config.REASONING_EFFORT,
                     help="reasoning_effort sent to Solar (e.g. none/low/medium/high); 'off' = omit")
+    ap.add_argument("--formulator-reasoning", default=None, help="override for the formulator call (off = omit)")
+    ap.add_argument("--answer-reasoning", default=None, help="override for the answer call (off = omit)")
+    ap.add_argument("--truncation-retry", choices=["plain", "carry"], default=None)
+    ap.add_argument("--reason-retry", type=int, choices=[0, 1], default=None,
+                    help="1: a cut-off answer gets one more reasoning call continuing its analysis")
+    ap.add_argument("--answer-concise", type=int, choices=[0, 1], default=None)
+    ap.add_argument("--law-concise", type=int, choices=[0, 1], default=None)
+    ap.add_argument("--vote", type=int, choices=[0, 1], default=None)
     ap.add_argument("--context-nodes", type=int, default=None, help="passages given to the answer call")
     ap.add_argument("--max-context-chars", type=int, default=None)
     ap.add_argument("--option-aware", type=int, choices=[0, 1], default=None,
@@ -76,10 +84,29 @@ def main():
     ap.add_argument("--other-policy", choices=["closed", "all"], default=None,
                     help="question labelled Other / no domain: closed-book (default) or search all domains")
     ap.add_argument("--answer-style", choices=["default", "verify"], default=None)
+    ap.add_argument("--domain-source", choices=["formulator", "router"], default=None,
+                    help="who picks the domains: formulator JSON (default) or domain_router.py scores")
+    ap.add_argument("--domain-topk", type=int, default=None, help="with --domain-source router: domains searched")
+    ap.add_argument("--domain-min-score", type=float, default=None,
+                    help="router: extra domains need at least this score (0 = always search top-k)")
     ap.add_argument("--ewha-dir", default=None, help="path of taein_BookRAG (optional routing)")
     ap.add_argument("--ewha-kg", default="names")
     args = ap.parse_args()
     config.REASONING_EFFORT = None if args.reasoning in ("off", "") else args.reasoning
+    if args.formulator_reasoning is not None:
+        config.FORMULATOR_REASONING = args.formulator_reasoning
+    if args.answer_reasoning is not None:
+        config.ANSWER_REASONING = args.answer_reasoning
+    if args.truncation_retry:
+        config.TRUNCATION_RETRY = args.truncation_retry
+    if args.reason_retry is not None:
+        config.TRUNCATION_REASON_RETRY = bool(args.reason_retry)
+    if args.answer_concise is not None:
+        config.ANSWER_CONCISE = bool(args.answer_concise)
+    if args.law_concise is not None:
+        config.LAW_CONCISE = bool(args.law_concise)
+    if args.vote is not None:
+        config.TRUNCATION_VOTE = bool(args.vote)
     if args.context_nodes:
         config.CONTEXT_NODES = args.context_nodes
         config.MAX_CONTEXT_NODES = args.context_nodes
@@ -95,6 +122,12 @@ def main():
         config.RAG_DOMAINS = [d.strip().capitalize() for d in args.rag_domains]
     if args.other_policy:
         config.OTHER_POLICY = args.other_policy
+    if args.domain_source:
+        config.DOMAIN_SOURCE = args.domain_source
+    if args.domain_topk:
+        config.DOMAIN_TOPK = args.domain_topk
+    if args.domain_min_score is not None:
+        config.DOMAIN_MIN_SCORE = args.domain_min_score
     if args.answer_style:
         config.ANSWER_STYLE = args.answer_style
 

@@ -20,6 +20,8 @@ EMBED_QUERY_MODEL = "solar-embedding-2-query"
 MAX_TOKENS = 4096                       # assignment upper bound
 TEMPERATURE = 0
 REASONING_EFFORT = "none"               # run.py --reasoning overrides; None = do not send the parameter
+FORMULATOR_REASONING = "low"          # per-stage override (None = use REASONING_EFFORT; "off" = omit the parameter)
+ANSWER_REASONING = "low"               # run.py --formulator-reasoning / --answer-reasoning (dev300: low 0.710 > none 0.630)
 MAX_LLM_CALLS_PER_QUESTION = 5          # assignment limit (enforced by llm.CallBudget)
 
 # --- API rate limits ------------------------------------------------------------------------------
@@ -37,6 +39,11 @@ DOMAINS = ["Law", "Psychology", "Business", "Philosophy", "History"]
 # labels the formulator may output (wiki domains + routing labels)
 LABELS = DOMAINS + ["Ewha", "Other"]
 MAX_DOMAINS_PER_QUESTION = 2
+# domain selection: "formulator" = domains from the formulator JSON (original);
+# "router" = domain_router.py (rule for Ewha, else 1 extra LLM call scoring all domains) -> top DOMAIN_TOPK
+DOMAIN_SOURCE = "formulator"
+DOMAIN_TOPK = 2
+DOMAIN_MIN_SCORE = 1     # router: a 2nd/3rd domain is searched only if its score >= this (0 = always top-k)
 
 # --- chunking (index time) -----------------------------------------------------
 CHUNK_TARGET_CHARS = 1200    # sections are packed together up to ~this size
@@ -73,6 +80,15 @@ GRAPH_POOL = 20              # top-N graph-supported candidates per domain
 DOMAIN_PRIOR = 0.02          # text bonus for the first predicted domain when two are searched
 GRAPH_RANK_WEIGHT = 0.15     # rank = GRAPH_RANK_WEIGHT * graph + text   (graph = article-level score)
 MAX_CHUNKS_PER_DOC = 3       # diversity: at most this many chunks of one article in the context
+RETRY_ON_NO_ANSWER = True    # answer unparsable/empty (e.g. reasoning used up max_tokens): one cheap retry, reasoning off
+TRUNCATION_RETRY = "carry"   # dev300: plain 0.710 -> carry+concise 0.737. answer cut off with no [ANSWER]: "plain" = re-ask without reasoning (original);
+                             # "carry" = give the cut-off reasoning back and ask for the final answer only
+CARRY_REASONING_CHARS = 6000 # tail of the cut-off reasoning passed to the "carry" retry
+TRUNCATION_REASON_RETRY = False  # cut-off answer: one more reasoning call that continues the carried analysis (+1 LLM call, max 4/question)
+EWHA_BY_RULE = True         # Ewha vs MMLU decided by domain_router.rule_route only (formulator's Ewha label ignored)
+TRUNCATION_VOTE = False     # cut-off answer: 2nd reasoning attempt + carry/vote, max 5 calls/question
+LAW_CONCISE = False         # extra 'one issue, one rule, commit' rule when the formulator's top domain is Law
+ANSWER_CONCISE = True        # add a "decide once, do not keep re-checking" rule to the answer prompt
 ANSWER_STYLE = "default"     # "default" | "verify"  (verify: closed-book first, passages only to check)
 OTHER_POLICY = "closed"      # question labelled Other / no valid domain: "closed" = no retrieval, "all" = search every domain
 RAG_DOMAINS = None           # None = retrieval for every domain; e.g. ["Law"] = other domains answer closed-book

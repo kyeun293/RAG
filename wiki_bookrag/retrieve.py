@@ -15,17 +15,19 @@ import json
 import os
 import re
 import threading
+import time
 
 import numpy as np
 
 import config
 import llm
+from utils import extract_letter
 from graph_meta import MetaGraph, unit
 from lexical import LexIndex
 
 FORMULATOR_SYSTEM = """You are the retrieval planner of a multiple-choice exam question answering system. Do NOT answer the question; output JSON only.
 Fields:
-- "domains": the domain of the question, chosen ONLY from ["Law", "Psychology", "Business", "Philosophy", "History", "Ewha", "Other"]. Give one label; give a second only if the question truly spans two. Be decisive: nearly every exam question belongs to one of the five domains.
+- "domains": the domain of the question, chosen ONLY from ["Law", "Psychology", "Business", "Philosophy", "History", "Ewha"]. Give one label; give a second only if the question truly spans two. Be decisive: nearly every exam question belongs to one of the five domains.
   Law = legal rules, doctrines, statutes, constitutional/criminal/contract/tort/property/evidence/international law, court cases and bar-exam style fact patterns.
   Psychology = cognitive, developmental, social, clinical/abnormal, personality, learning, biological psychology, research methods, therapies.
   Business = accounting, finance, economics, management, marketing, operations, business ethics and quantitative business problems (interest, NPV, costs, ratios, break-even).
@@ -51,6 +53,15 @@ Step 1: decide on your best answer from your own knowledge, reasoning step by st
 Step 2: check the optional Wikipedia passages. Change your answer ONLY if a passage directly and clearly supports a different option. Ignore passages that merely mention related terms or support an option only by word overlap.
 For "which is NOT / EXCEPT / false" questions, check every option.
 Finish with exactly one final line: [ANSWER]: (X)"""
+
+CONCISE_RULE = ("Reason efficiently: work out the answer once, check it once, then commit. Do not keep re-opening "
+                "a decision you have already made or re-reading the options again and again; when two options both "
+                "seem plausible, pick the better one and finish.")
+
+LAW_RULE = ("This is a law question. Identify the one controlling legal issue and the governing rule, apply it to the "
+            "decisive facts in a few sentences, and eliminate options that misstate the rule or the facts. Do not write "
+            "a full analysis of every option or argue both sides at length: bar-exam questions have one best answer "
+            "even when several options look partly right, so choose the one that best fits the rule and commit.")
 
 EMPTY_PLAN = {"domains": [], "entities": [], "search_query": "", "sub_questions": []}
 
@@ -147,9 +158,22 @@ class WikiRetriever:
 
     # ---- Formulator ----------------------------------------------------------
     def formulate(self, prompt, budget):
+        reasoning = llm.stage_reasoning(config.FORMULATOR_REASONING)
+        reasoning_on = config.FORMULATOR_REASONING not in (None, "none", "off")
+        plan = self._formulate_once(prompt, budget, reasoning, config.MAX_TOKENS if reasoning_on else 1024)
+        # reasoning sometimes tries to solve the question and uses all max_tokens before the JSON:
+        # one more call without reasoning (keeping at least 2 calls for the answer + its retry)
+        if reasoning_on and not plan["domains"] and budget.left >= 3:
+            first = plan["formulator_call"]
+            plan = self._formulate_once(prompt, budget, "none", 1024)
+            plan["formulator_fallback"] = {"first_call": first}
+        return plan
+
+    def _formulate_once(self, prompt, budget, reasoning, max_tokens):
         raw = llm.chat([{"role": "system", "content": FORMULATOR_SYSTEM},
                         {"role": "user", "content": prompt}],
-                       budget=budget, max_tokens=1024, json_mode=True)
+                       budget=budget, json_mode=True, max_tokens=max_tokens, reasoning=reasoning)
+        fmeta = llm.last_meta()
         plan = llm.parse_json(raw) or {}
         doms = plan.get("domains") or plan.get("domain") or []
         doms = [doms] if isinstance(doms, str) else doms
@@ -160,7 +184,8 @@ class WikiRetriever:
         return {"domains": domains[:config.MAX_DOMAINS_PER_QUESTION],
                 "entities": as_list(plan.get("entities"))[:6],
                 "search_query": str(plan.get("search_query") or "").strip(),
-                "sub_questions": as_list(plan.get("sub_questions"))[:3], "raw": raw}
+                "sub_questions": as_list(plan.get("sub_questions"))[:3], "raw": raw,
+                "formulator_call": fmeta}
 
     def pick_domains(self, plan, domain_mode="llm"):
         if domain_mode == "all":
@@ -264,10 +289,95 @@ class WikiRetriever:
         return "\n\n".join(blocks)
 
 
+def route_domains(prompt, plan, budget, available):
+    """config.DOMAIN_SOURCE == "router": replace plan["domains"] with the router's top-k.
+    Ewha (rule or LLM top-1) -> ["Ewha"]; otherwise the k best wiki domains by router score.
+    Router failure (parse fail / no budget) keeps the formulator's domains."""
+    import domain_router as dr                        # lazy: domain_router imports retrieve lazily too
+    info = {"formulator_domains": list(plan["domains"])}
+    rule = dr.rule_route(prompt)
+    if rule:
+        plan["domains"], info["source"] = [rule], "rule"
+        return plan, info
+    scores, raw = (None, "")
+    if budget is None or budget.left > 1:            # keep at least one call for the answer
+        try:
+            scores, raw = dr.get_scores(prompt, budget, retries=0)
+        except Exception as exc:                      # noqa: BLE001
+            info["error"] = f"{type(exc).__name__}: {exc}"
+    info["raw"] = raw
+    if scores is None:
+        info["source"] = "formulator-fallback"
+        return plan, info
+    info["scores"] = dict(zip(dr.DOMAINS, scores))
+    order = [dr.DOMAINS[i] for i in np.argsort(-np.asarray(scores), kind="stable")]
+    if order[0] == "Ewha":
+        plan["domains"] = ["Ewha"]
+    else:
+        sc = dict(zip(dr.DOMAINS, scores))
+        ranked = [d for d in order if d in available]
+        plan["domains"] = ranked[:1] + [d for d in ranked[1:max(1, config.DOMAIN_TOPK)]
+                                        if sc[d] >= config.DOMAIN_MIN_SCORE]
+    info["source"] = "router"
+    return plan, info
+
+
 # -----------------------------------------------------------------------------
+COMMIT_SYSTEM = "Answer the multiple-choice question. Reply with ONLY one line: [ANSWER]: (X)"
+
+
+def _carry_call(user, valid, tails, budget):
+    """one no-reasoning call that commits to an option from earlier (cut-off) analyses."""
+    parts = "\n\n".join(f"Earlier analysis {i + 1} (cut off before the answer; last part only):\n...{t}"
+                        for i, t in enumerate(tails))
+    retry_user = (f"{user}\n\n{parts}\n\n"
+                  f"Using {'these analyses' if len(tails) > 1 else 'that analysis'}, commit to the single best "
+                  f"option now. Valid options: {valid}")
+    return llm.chat([{"role": "system", "content": COMMIT_SYSTEM}, {"role": "user", "content": retry_user}],
+                    budget=budget, max_tokens=64, reasoning="none")
+
+
+def _truncation_vote(messages, system, user, valid, letters, thought1, budget, trace):
+    """first answer was cut off: spend at most 3 more calls (5 in total).
+       call 3: a second reasoning attempt.
+         finished -> call 4 carry(analysis 1), call 5 no-reasoning answer; majority of 3, tie -> the finished answer
+         cut off  -> call 4 carry(analysis 1 + analysis 2) -> answer
+    """
+    n = config.CARRY_REASONING_CHARS
+    raw2 = llm.chat(messages, budget=budget, reasoning=llm.stage_reasoning(config.ANSWER_REASONING))
+    meta2, thought2 = llm.last_meta(), llm.last_reasoning()
+    l2 = extract_letter(raw2, letters)
+    info = {"second_finish_reason": meta2.get("finish_reason"), "second_letter": l2}
+    if l2 is not None:
+        votes = [l2]
+        if budget.left >= 1:
+            votes.append(extract_letter(_carry_call(user, valid, [thought1[-n:]], budget), letters))
+        if budget.left >= 1:
+            nr = llm.chat([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                          budget=budget, reasoning="none")
+            votes.append(extract_letter(nr, letters))
+        valid_votes = [v for v in votes if v]
+        final = l2
+        for v in set(valid_votes):
+            if valid_votes.count(v) >= 2:
+                final = v
+        info.update(votes=votes, final=final, path="second_finished")
+        out = f"[ANSWER]: ({final})"
+    else:
+        tails = [thought1[-(n // 2):]] + ([thought2[-(n // 2):]] if thought2 else [])
+        out = _carry_call(user, valid, tails, budget)
+        info.update(final=extract_letter(out, letters), path="both_cut_off", tails=len(tails))
+        if info["final"] is None:
+            out = raw2
+    trace["vote"] = info
+    return out
+
+
 def answer(retriever, prompt, letters, budget, mode="rag", domain_mode="llm", ewha=None):
     """-> (raw model output, trace).  mode = rag | llm_only (no retrieval, 1 call)."""
     valid = ", ".join(letters)
+    route_info = None
+    plan = None
     if mode == "rag" and config.RAG_MAX_PROMPT_CHARS and len(prompt) > config.RAG_MAX_PROMPT_CHARS:
         mode = "llm_only"                                     # long passage/scenario questions: no retrieval
         gate = "length"
@@ -276,7 +386,20 @@ def answer(retriever, prompt, letters, budget, mode="rag", domain_mode="llm", ew
     if mode == "llm_only":
         context, trace = "(none)", {"mode": "llm_only", **({"gated": gate} if gate else {})}
     else:
-        plan = retriever.formulate(prompt, budget)
+        if config.EWHA_BY_RULE and domain_mode == "llm":
+            import domain_router as dr
+            if dr.rule_route(prompt) == "Ewha":              # Korean text / the school name -> Ewha, no LLM call
+                rule_plan = {**EMPTY_PLAN, "domains": ["Ewha"]}
+                if ewha is not None:
+                    raw, sub = ewha.answer(prompt, letters, budget)
+                    return raw, {"route": "ewha", "ewha_by": "rule", "plan": rule_plan, "ewha": sub}
+                plan = rule_plan
+        if plan is None:
+            plan = retriever.formulate(prompt, budget)
+            if config.EWHA_BY_RULE and domain_mode == "llm":   # the rule alone decides Ewha
+                plan["domains"] = [d for d in plan["domains"] if d != "Ewha"]
+        if config.DOMAIN_SOURCE == "router" and domain_mode == "llm" and plan["domains"][:1] != ["Ewha"]:
+            plan, route_info = route_domains(prompt, plan, budget, retriever.available)
         if plan["domains"][:1] == ["Ewha"] and domain_mode == "llm":
             if ewha is not None:                              # Ewha regulation BookRAG
                 raw, sub = ewha.answer(prompt, letters, budget)
@@ -291,18 +414,68 @@ def answer(retriever, prompt, letters, budget, mode="rag", domain_mode="llm", ew
                    else "closed-no-domain")
             context, trace = "(none)", {"route": why, "plan": {k: v for k, v in plan.items() if k != "raw"}}
         else:
+            t0 = time.time()
             picks, plan, trace = retriever.retrieve(prompt, budget, domain_mode, plan=plan)
+            trace["retrieve_sec"] = round(time.time() - t0, 3)          # embedding + index search
             context = retriever.render(picks) or "(none)"
             best = max((n["text"] for n in trace["nodes"]), default=0.0)
             trace["best_text"] = best
             if config.RAG_MIN_SCORE and best < config.RAG_MIN_SCORE:      # retrieval not confident
                 context, trace["gated"] = "(none)", True
+    if route_info is not None:
+        trace["router"] = route_info
     verify = config.ANSWER_STYLE == "verify"
     if verify:
         user = (f"Question:\n{prompt}\n\nValid options: {valid}\n\n"
                 f"Optional passages (may be irrelevant):\n{context}")
     else:
         user = f"Retrieved passages:\n{context}\n\nQuestion:\n{prompt}\n\nValid options: {valid}"
-    raw = llm.chat([{"role": "system", "content": ANSWER_SYSTEM_VERIFY if verify else ANSWER_SYSTEM},
-                    {"role": "user", "content": user}], budget=budget)
+    system = ANSWER_SYSTEM_VERIFY if verify else ANSWER_SYSTEM
+    if config.ANSWER_CONCISE:
+        system += "\n" + CONCISE_RULE
+    if config.LAW_CONCISE and plan and (plan.get("domains") or [None])[0] == "Law":
+        system += "\n" + LAW_RULE
+        trace["law_rule"] = True
+    messages =[{"role": "system", "content": system},
+                {"role": "user", "content": user}]
+    raw = llm.chat(messages, budget=budget, reasoning=llm.stage_reasoning(config.ANSWER_REASONING))
+    meta = llm.last_meta()
+    trace["answer_call"] = meta                      # finish_reason == "length": reasoning ate max_tokens
+    thought = llm.last_reasoning()
+    if (config.TRUNCATION_REASON_RETRY and extract_letter(raw, letters) is None and thought
+            and budget.left >= 2):                    # keep one call for the no-reasoning fallback below
+        tail = thought[-config.CARRY_REASONING_CHARS:]
+        cont_user = (f"{user}\n\nYour earlier analysis of this question was cut off before you gave the answer "
+                     f"({'last part shown' if len(thought) > len(tail) else 'complete'}):\n...{tail}\n\n"
+                     "Do not start over. Settle the remaining point briefly, then finish with exactly one final "
+                     "line: [ANSWER]: (X)")
+        cont_system = system if CONCISE_RULE in system else system + "\n" + CONCISE_RULE
+        cont = llm.chat([{"role": "system", "content": cont_system},
+                         {"role": "user", "content": cont_user}],
+                        budget=budget, reasoning=llm.stage_reasoning(config.ANSWER_REASONING))
+        cmeta = llm.last_meta()
+        trace["reason_retry"] = {**cmeta, "carried_chars": len(tail),
+                                 "answered": extract_letter(cont, letters) is not None}
+        if extract_letter(cont, letters) is not None:
+            raw = cont
+        else:
+            thought = llm.last_reasoning() or thought   # newest analysis for the final no-reasoning call
+    if config.TRUNCATION_VOTE and extract_letter(raw, letters) is None and thought and budget.left >= 2:
+        raw = _truncation_vote(messages, system, user, valid, letters, thought, budget, trace)
+    if config.RETRY_ON_NO_ANSWER and extract_letter(raw, letters) is None and budget.left > 0:
+        if config.TRUNCATION_RETRY == "carry" and thought:
+            tail = thought[-config.CARRY_REASONING_CHARS:]
+            retry_user = (f"{user}\n\nYour earlier analysis of this question (cut off before you gave the answer; "
+                          f"{'last part only' if len(thought) > len(tail) else 'complete'}):\n...{tail}\n\n"
+                          f"Using that analysis, commit to the single best option now. Valid options: {valid}")
+        else:
+            retry_user = user
+        retry = llm.chat([{"role": "system", "content": "Answer the multiple-choice question. Reply with ONLY one line: [ANSWER]: (X)"},
+                          {"role": "user", "content": retry_user}],
+                         budget=budget, max_tokens=64, reasoning="none")
+        trace["retry"] = {"first_finish_reason": meta.get("finish_reason"), "first_chars": len(raw),
+                          "style": config.TRUNCATION_RETRY if retry_user is not user else "plain",
+                          "reasoning_chars": len(thought)}
+        if extract_letter(retry, letters) is not None:
+            raw = retry
     return raw, trace
