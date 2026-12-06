@@ -1,0 +1,1146 @@
+[W] wiki embedding 2026-12-06T00:43:29+09:00
+22068 documents -> 514,594 chunks, 392,741,885 chars (median 808, max 1200); 280,456 leaf sections
+shards: 126 total, 0 done, 126 to embed
+shard 2/126 saved (1/126, ~918 min left)
+shard 1/126 saved (2/126, ~509 min left)
+shard 3/126 saved (3/126, ~487 min left)
+shard 4/126 saved (4/126, ~393 min left)
+shard 6/126 saved (5/126, ~396 min left)
+shard 5/126 saved (6/126, ~355 min left)
+shard 7/126 saved (7/126, ~360 min left)
+shard 8/126 saved (8/126, ~341 min left)
+shard 9/126 saved (9/126, ~333 min left)
+shard 10/126 saved (10/126, ~332 min left)
+shard 11/126 saved (11/126, ~308 min left)
+shard 13/126 saved (12/126, ~320 min left)
+shard 12/126 saved (13/126, ~300 min left)
+shard 14/126 saved (14/126, ~307 min left)
+shard 15/126 saved (15/126, ~290 min left)
+shard 16/126 saved (16/126, ~299 min left)
+shard 17/126 saved (17/126, ~288 min left)
+shard 18/126 saved (18/126, ~290 min left)
+shard 19/126 saved (19/126, ~290 min left)
+shard 20/126 saved (20/126, ~285 min left)
+shard 21/126 saved (21/126, ~282 min left)
+shard 22/126 saved (22/126, ~280 min left)
+shard 23/126 saved (23/126, ~276 min left)
+shard 24/126 saved (24/126, ~274 min left)
+shard 25/126 saved (25/126, ~272 min left)
+shard 26/126 saved (26/126, ~268 min left)
+shard 27/126 saved (27/126, ~267 min left)
+shard 28/126 saved (28/126, ~264 min left)
+shard 29/126 saved (29/126, ~263 min left)
+shard 30/126 saved (30/126, ~259 min left)
+shard 31/126 saved (31/126, ~256 min left)
+shard 32/126 saved (32/126, ~253 min left)
+shard 33/126 saved (33/126, ~250 min left)
+shard 34/126 saved (34/126, ~249 min left)
+shard 35/126 saved (35/126, ~243 min left)
+shard 36/126 saved (36/126, ~244 min left)
+shard 37/126 saved (37/126, ~239 min left)
+shard 38/126 saved (38/126, ~240 min left)
+shard 39/126 saved (39/126, ~237 min left)
+shard 40/126 saved (40/126, ~237 min left)
+shard 41/126 saved (41/126, ~231 min left)
+shard 42/126 saved (42/126, ~229 min left)
+shard 43/126 saved (43/126, ~228 min left)
+shard 44/126 saved (44/126, ~223 min left)
+shard 45/126 saved (45/126, ~223 min left)
+shard 46/126 saved (46/126, ~216 min left)
+shard 47/126 saved (47/126, ~217 min left)
+shard 48/126 saved (48/126, ~211 min left)
+shard 49/126 saved (49/126, ~210 min left)
+shard 50/126 saved (50/126, ~208 min left)
+shard 51/126 saved (51/126, ~203 min left)
+shard 53/126 saved (52/126, ~203 min left)
+shard 52/126 saved (53/126, ~197 min left)
+shard 54/126 saved (54/126, ~197 min left)
+shard 55/126 saved (55/126, ~192 min left)
+shard 56/126 saved (56/126, ~191 min left)
+shard 57/126 saved (57/126, ~185 min left)
+shard 59/126 saved (58/126, ~186 min left)
+shard 58/126 saved (59/126, ~180 min left)
+shard 60/126 saved (60/126, ~179 min left)
+shard 61/126 saved (61/126, ~175 min left)
+shard 62/126 saved (62/126, ~173 min left)
+shard 63/126 saved (63/126, ~168 min left)
+shard 64/126 saved (64/126, ~167 min left)
+shard 65/126 saved (65/126, ~163 min left)
+shard 66/126 saved (66/126, ~161 min left)
+shard 67/126 saved (67/126, ~158 min left)
+shard 68/126 saved (68/126, ~156 min left)
+shard 69/126 saved (69/126, ~152 min left)
+shard 70/126 saved (70/126, ~149 min left)
+shard 71/126 saved (71/126, ~147 min left)
+shard 72/126 saved (72/126, ~144 min left)
+shard 73/126 saved (73/126, ~141 min left)
+shard 74/126 saved (74/126, ~138 min left)
+shard 75/126 saved (75/126, ~135 min left)
+shard 76/126 saved (76/126, ~133 min left)
+shard 77/126 saved (77/126, ~129 min left)
+shard 79/126 saved (78/126, ~127 min left)
+shard 78/126 saved (79/126, ~123 min left)
+shard 80/126 saved (80/126, ~122 min left)
+shard 81/126 saved (81/126, ~118 min left)
+shard 82/126 saved (82/126, ~116 min left)
+shard 83/126 saved (83/126, ~113 min left)
+shard 84/126 saved (84/126, ~111 min left)
+shard 85/126 saved (85/126, ~107 min left)
+shard 86/126 saved (86/126, ~105 min left)
+shard 87/126 saved (87/126, ~102 min left)
+shard 88/126 saved (88/126, ~100 min left)
+shard 89/126 saved (89/126, ~97 min left)
+shard 90/126 saved (90/126, ~94 min left)
+shard 91/126 saved (91/126, ~91 min left)
+shard 92/126 saved (92/126, ~89 min left)
+shard 93/126 saved (93/126, ~86 min left)
+shard 94/126 saved (94/126, ~84 min left)
+shard 95/126 saved (95/126, ~80 min left)
+shard 96/126 saved (96/126, ~78 min left)
+shard 97/126 saved (97/126, ~75 min left)
+shard 98/126 saved (98/126, ~73 min left)
+shard 99/126 saved (99/126, ~70 min left)
+shard 100/126 saved (100/126, ~68 min left)
+shard 101/126 saved (101/126, ~65 min left)
+shard 102/126 saved (102/126, ~63 min left)
+shard 103/126 saved (103/126, ~60 min left)
+shard 104/126 saved (104/126, ~57 min left)
+shard 105/126 saved (105/126, ~55 min left)
+shard 106/126 saved (106/126, ~52 min left)
+shard 107/126 saved (107/126, ~49 min left)
+shard 108/126 saved (108/126, ~47 min left)
+shard 109/126 saved (109/126, ~44 min left)
+shard 110/126 saved (110/126, ~41 min left)
+shard 111/126 saved (111/126, ~39 min left)
+shard 112/126 saved (112/126, ~36 min left)
+shard 113/126 saved (113/126, ~33 min left)
+shard 114/126 saved (114/126, ~31 min left)
+shard 115/126 saved (115/126, ~28 min left)
+shard 116/126 saved (116/126, ~26 min left)
+shard 117/126 saved (117/126, ~23 min left)
+shard 118/126 saved (118/126, ~21 min left)
+shard 119/126 saved (119/126, ~18 min left)
+shard 120/126 saved (120/126, ~15 min left)
+shard 121/126 saved (121/126, ~13 min left)
+shard 122/126 saved (122/126, ~10 min left)
+shard 123/126 saved (123/126, ~8 min left)
+shard 124/126 saved (124/126, ~5 min left)
+shard 125/126 saved (125/126, ~3 min left)
+shard 126/126 saved (126/126, ~0 min left)
+saved /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_bookrag/index/wiki/vectors.npy [514594, 1024]
+bm25: 514,594 chunks, 697,091 words, 29,616,720 entries
+entities: 21,196 keys, 21,755 entity->chunk links
+[TW] retrieval 2026-12-06T06:04:09+09:00
+indexes: textbooks 76,504 chunks, wiki 514,594 chunks
+mmlupro-4918: tttwtt dom=history 1.96s
+mmlupro-2658: twtttt dom=psychology 2.35s
+mmlupro-10998: tttwtw dom=philosophy 2.38s
+mmlupro-4991: wtwtww dom=history 2.78s
+mmlupro-2790: wttwtt dom=psychology 2.94s
+mmlupro-11249: tttwtw dom=psychology 2.99s
+mmlupro-2417: wwtwww dom=psychology 3.03s
+mmlupro-11190: tttttw dom=None 3.07s
+mmlupro-10843: wwwwtw dom=history 1.63s
+mmlupro-1549: wwwwww dom=law 1.38s
+mmlupro-10923: wwwwww dom=history 1.45s
+mmlupro-11057: wwwwww dom=law 1.59s
+mmlupro-10909: wtwwww dom=law 1.7s
+mmlupro-1384: wwwwwt dom=law 2.0s
+mmlupro-11007: wwwwww dom=history 2.66s
+mmlupro-4862: wwwwww dom=history 1.89s
+mmlupro-1324: twtttt dom=law 2.77s
+mmlupro-11064: wwwwww dom=philosophy 2.04s
+mmlupro-602: tttttt dom=business 1.23s
+mmlupro-5048: tttttt dom=history 2.49s
+mmlupro-10948: twtttw dom=None 1.61s
+mmlupro-973: wwwtwt dom=law 1.31s
+mmlupro-2145: ttttwt dom=psychology 1.79s
+mmlupro-4954: twwwww dom=history 1.97s
+mmlupro-4790: twttwt dom=history 1.9s
+mmlupro-2309: wwwttw dom=psychology 2.39s
+mmlupro-2518: wttttw dom=psychology 2.0s
+mmlupro-484: tttttt dom=business 2.39s
+mmlupro-4774: ttwwww dom=history 1.97s
+mmlupro-11018: wtwwww dom=philosophy 1.97s
+mmlupro-988: wwwwww dom=law 1.32s
+mmlupro-1745: twttww dom=law 1.67s
+mmlupro-11080: tttttw dom=law 2.47s
+mmlupro-1196: wtwtwt dom=law 2.11s
+mmlupro-1377: wwwwww dom=law 2.05s
+mmlupro-2442: tttttw dom=psychology 2.33s
+mmlupro-2767: twwwww dom=psychology 2.37s
+mmlupro-2719: wtttwt dom=psychology 2.52s
+mmlupro-4800: wtwwww dom=history 2.25s
+mmlupro-11201: wwwwww dom=philosophy 1.42s
+mmlupro-4998: tttwww dom=history 1.57s
+mmlupro-10974: wwwtww dom=None 2.11s
+mmlupro-172: wwtttw dom=business 2.29s
+mmlupro-1339: wwwwww dom=law 2.17s
+mmlupro-1706: wttttt dom=law 2.07s
+mmlupro-11200: wwwwww dom=law 2.14s
+mmlupro-72: twtttt dom=business 2.37s
+mmlupro-4768: tttwtt dom=history 2.46s
+mmlupro-1419: wwwwww dom=law 1.37s
+mmlupro-4982: tttttt dom=history 1.37s
+mmlupro-2188: wwtwtw dom=psychology 1.24s
+mmlupro-10817: tttttt dom=philosophy 1.7s
+mmlupro-583: wtwtwt dom=business 1.63s
+mmlupro-2796: wttttt dom=business 1.96s
+mmlupro-2488: wwwwwt dom=psychology 2.52s
+mmlupro-1382: wwwwww dom=law 2.31s
+mmlupro-4857: twwwtt dom=history 2.26s
+mmlupro-955: wttttt dom=law 1.8s
+mmlupro-1424: wwwwww dom=law 1.86s
+mmlupro-921: wwwtww dom=law 1.56s
+mmlupro-4866: ttwwww dom=history 1.4s
+mmlupro-1392: wtwttt dom=law 1.55s
+mmlupro-1844: wwwwww dom=law 1.41s
+mmlupro-4695: wwwwww dom=history 1.52s
+mmlupro-2282: wwttwt dom=psychology 2.03s
+mmlupro-137: tttttt dom=business 2.02s
+mmlupro-2157: tttttt dom=psychology 2.08s
+mmlupro-1438: tttwtt dom=law 1.9s
+mmlupro-11217: wtwwww dom=philosophy 1.81s
+mmlupro-937: twtwwt dom=law 1.74s
+mmlupro-101: tttttt dom=business 1.79s
+mmlupro-797: wwwwww dom=business 2.29s
+mmlupro-2766: tttttt dom=psychology 1.84s
+mmlupro-10940: wwwtwt dom=philosophy 1.83s
+mmlupro-11036: wttwwt dom=None 2.04s
+mmlupro-1201: wwwwww dom=law 1.9s
+mmlupro-4939: tttttt dom=history 1.78s
+mmlupro-2095: wwtwww dom=psychology 1.83s
+mmlupro-1191: ttwwtw dom=law 1.96s
+mmlupro-2185: wwwwww dom=psychology 1.62s
+mmlupro-10893: tttwtt dom=philosophy 1.9s
+mmlupro-4772: tttttt dom=history 2.05s
+mmlupro-11094: wttttw dom=philosophy 1.86s
+mmlupro-4763: ttwwwt dom=history 1.95s
+mmlupro-1026: wwwwww dom=law 2.12s
+mmlupro-4978: tttttt dom=history 2.15s
+mmlupro-10815: tttttt dom=None 1.25s
+mmlupro-2635: wtwwwt dom=psychology 2.1s
+mmlupro-818: tttttt dom=business 1.66s
+mmlupro-407: wttwtt dom=business 1.84s
+mmlupro-4835: wtwwtw dom=history 2.15s
+mmlupro-2258: wwtwtt dom=psychology 1.88s
+mmlupro-11107: wtwttt dom=philosophy 1.64s
+mmlupro-11009: wwwwww dom=psychology 1.84s
+mmlupro-10994: twwtww dom=philosophy 1.89s
+mmlupro-582: wwwwww dom=law 1.85s
+mmlupro-11165: ttttwt dom=philosophy 1.51s
+mmlupro-934: twttww dom=law 1.52s
+mmlupro-11119: wttttw dom=law 1.09s
+mmlupro-402: tttttt dom=business 1.12s
+mmlupro-2278: wtwtww dom=psychology 1.87s
+mmlupro-1110: wwwwww dom=law 2.28s
+mmlupro-2184: wwtwtw dom=psychology 1.24s
+mmlupro-11135: wwtwtw dom=philosophy 1.13s
+mmlupro-526: wwtttt dom=business 1.18s
+mmlupro-2287: wtttww dom=psychology 5.12s
+mmlupro-237: tttttt dom=business 1.15s
+mmlupro-1587: twtttw dom=law 1.25s
+mmlupro-2472: tttttt dom=psychology 1.31s
+mmlupro-1218: wwwwww dom=law 6.64s
+mmlupro-4726: tttttw dom=history 7.17s
+mmlupro-5021: wttwww dom=history 4.85s
+mmlupro-770: tttttt dom=business 3.59s
+mmlupro-4938: ttttww dom=history 9.46s
+mmlupro-10851: wwtttt dom=philosophy 9.01s
+mmlupro-2490: wwwwww dom=psychology 1.12s
+mmlupro-2062: ttttww dom=psychology 2.65s
+mmlupro-4814: wttwtw dom=history 1.18s
+mmlupro-4963: tttttt dom=history 4.14s
+mmlupro-10920: wtwwww dom=history 1.19s
+mmlupro-2737: wtwttt dom=psychology 6.74s
+mmlupro-525: tttttt dom=business 6.71s
+mmlupro-4679: tttttt dom=law 4.71s
+mmlupro-1320: wwwwww dom=law 2.43s
+mmlupro-2174: wwwtwt dom=psychology 4.56s
+mmlupro-5036: tttwtw dom=history 1.77s
+mmlupro-1340: wwwwww dom=law 1.24s
+mmlupro-1463: tttttw dom=law 1.21s
+mmlupro-555: wwtwww dom=business 1.36s
+mmlupro-5023: wwwwww dom=philosophy 1.62s
+mmlupro-10860: ttttww dom=None 4.42s
+mmlupro-2279: tttwtw dom=psychology 7.91s
+mmlupro-10782: wtttww dom=law 1.37s
+mmlupro-1079: wttttw dom=law 1.57s
+mmlupro-1998: wwwtww dom=psychology 7.55s
+mmlupro-4686: tttttt dom=law 2.32s
+mmlupro-2639: tttwtw dom=psychology 16.09s
+mmlupro-2128: twwttw dom=psychology 2.42s
+mmlupro-2344: wwwwww dom=psychology 1.84s
+mmlupro-11166: wwwwww dom=philosophy 1.32s
+mmlupro-283: tttttt dom=business 1.32s
+mmlupro-4704: wwtttt dom=history 7.58s
+mmlupro-2754: ttttwt dom=psychology 1.64s
+mmlupro-1210: twwwtt dom=law 1.28s
+mmlupro-1179: ttttwt dom=law 2.49s
+mmlupro-2579: tttttt dom=psychology 1.8s
+mmlupro-1391: wwwwww dom=law 28.65s
+mmlupro-10976: ttttwt dom=psychology 2.35s
+mmlupro-10802: tttttw dom=psychology 1.16s
+mmlupro-4723: wwwwww dom=history 17.03s
+mmlupro-606: tttttt dom=business 1.8s
+mmlupro-2496: ttttwt dom=psychology 1.88s
+mmlupro-11104: wwwtwt dom=psychology 1.4s
+mmlupro-2795: wwtwwt dom=psychology 1.41s
+mmlupro-2667: twwtww dom=psychology 2.99s
+mmlupro-1589: tttttt dom=law 1.68s
+mmlupro-790: wwwwtw dom=business 6.89s
+mmlupro-11250: ttttww dom=philosophy 1.18s
+mmlupro-1666: wwwwww dom=law 2.34s
+mmlupro-10915: wtwwww dom=philosophy 1.78s
+mmlupro-2126: wwttww dom=psychology 16.85s
+mmlupro-443: twwttt dom=business 9.69s
+mmlupro-1304: tttttt dom=law 2.7s
+mmlupro-4974: ttwttt dom=history 2.07s
+mmlupro-5018: wtwwww dom=history 2.0s
+mmlupro-1091: wwwwww dom=law 1.12s
+mmlupro-2692: twwwww dom=psychology 17.87s
+mmlupro-4905: twtwwt dom=history 8.1s
+mmlupro-1449: wwtwww dom=law 1.86s
+mmlupro-10906: tttwtt dom=philosophy 2.09s
+mmlupro-1146: tttttt dom=law 2.02s
+mmlupro-577: ttwwww dom=None 4.07s
+mmlupro-1796: wwwwww dom=law 1.61s
+mmlupro-1753: tttttt dom=law 9.5s
+mmlupro-1414: wttttt dom=law 2.24s
+mmlupro-11150: wwwwww dom=philosophy 1.68s
+mmlupro-4950: ttwwww dom=history 7.53s
+mmlupro-833: tttttw dom=business 1.88s
+mmlupro-5005: wtwtwt dom=None 1.35s
+mmlupro-2595: wttwtt dom=psychology 4.75s
+mmlupro-11077: wwtwww dom=None 27.6s
+mmlupro-1426: wwwwww dom=law 1.74s
+mmlupro-10814: wtwwtt dom=None 8.24s
+mmlupro-2063: ttwwww dom=psychology 2.37s
+mmlupro-10858: ttwtwt dom=law 15.67s
+mmlupro-591: ttttwt dom=business 2.29s
+mmlupro-10945: wwtwww dom=None 2.27s
+mmlupro-1578: wwwwww dom=law 7.81s
+mmlupro-4945: twttww dom=history 2.45s
+mmlupro-739: tttttt dom=business 2.53s
+mmlupro-2259: wwtwwt dom=psychology 2.41s
+mmlupro-637: wtwttt dom=business 6.83s
+mmlupro-100: ttwttt dom=business 2.35s
+mmlupro-11263: wwwwww dom=philosophy 8.88s
+mmlupro-136: tttttt dom=business 1.59s
+mmlupro-2010: wttwwt dom=business 3.04s
+mmlupro-1153: wwwwtw dom=law 2.43s
+mmlupro-2437: twtttw dom=psychology 1.14s
+mmlupro-11148: wtwttw dom=philosophy 1.35s
+mmlupro-10871: wwwttw dom=philosophy 15.63s
+mmlupro-11211: wwwwww dom=philosophy 1.15s
+mmlupro-1499: wwwwww dom=law 8.37s
+mmlupro-2760: wwwttt dom=psychology 1.12s
+mmlupro-5042: twtttw dom=history 2.54s
+mmlupro-1946: tttttt dom=law 1.83s
+mmlupro-1353: wwwwww dom=law 1.93s
+mmlupro-791: wwtwtw dom=business 1.7s
+mmlupro-710: tttttt dom=business 1.8s
+mmlupro-1643: tttwww dom=law 1.82s
+mmlupro-4745: wwttwt dom=history 1.27s
+mmlupro-207: ttttwt dom=business 16.19s
+mmlupro-121: tttttt dom=business 8.56s
+mmlupro-2564: tttttt dom=psychology 1.12s
+mmlupro-4692: wwwwww dom=philosophy 4.16s
+mmlupro-925: tttttt dom=law 1.64s
+mmlupro-4935: wttwtw dom=history 1.39s
+mmlupro-10924: wwwtww dom=history 16.63s
+mmlupro-4841: wwtwwt dom=None 1.64s
+mmlupro-4959: tttttt dom=history 4.27s
+mmlupro-4691: wwwtwt dom=history 15.9s
+mmlupro-2293: wttttw dom=psychology 1.08s
+mmlupro-103: tttttt dom=business 2.12s
+mmlupro-1429: twwwwt dom=law 1.55s
+mmlupro-4956: twtwtt dom=history 1.28s
+mmlupro-1048: twtwtt dom=law 2.37s
+mmlupro-293: tttttt dom=business 1.95s
+mmlupro-10884: ttwwww dom=None 1.69s
+mmlupro-370: ttwttt dom=business 1.0s
+mmlupro-844: tttwtt dom=business 7.92s
+mmlupro-10903: wtwwtw dom=None 1.15s
+mmlupro-4683: wtwwwt dom=history 8.07s
+mmlupro-2190: tttttt dom=psychology 1.6s
+mmlupro-2520: wttttt dom=psychology 13.98s
+mmlupro-437: wwttwt dom=business 1.93s
+mmlupro-951: tttttt dom=law 4.89s
+mmlupro-5003: twtwww dom=history 16.2s
+mmlupro-280: wwtwtw dom=business 2.93s
+mmlupro-4718: tttttt dom=history 1.75s
+mmlupro-2271: tttttt dom=psychology 8.38s
+mmlupro-4776: wwwwww dom=history 1.52s
+mmlupro-1966: tttttt dom=law 1.27s
+mmlupro-571: wttttt dom=business 28.28s
+mmlupro-11108: twtttt dom=philosophy 8.06s
+mmlupro-1858: wwwwww dom=law 1.1s
+mmlupro-2130: wwwwwt dom=psychology 2.85s
+mmlupro-720: twttwt dom=business 1.27s
+mmlupro-99: tttttw dom=business 7.79s
+mmlupro-2507: wwwwtw dom=psychology 7.0s
+mmlupro-11078: wwwtwt dom=None 2.35s
+mmlupro-10877: wtwwtw dom=history 2.66s
+mmlupro-10774: wwwwww dom=None 8.44s
+mmlupro-1486: ttwwtw dom=philosophy 11.13s
+mmlupro-2660: tttttt dom=psychology 1.59s
+mmlupro-463: tttttt dom=business 1.71s
+mmlupro-4754: wwwwww dom=history 2.35s
+mmlupro-1635: twwtww dom=law 1.64s
+mmlupro-532: wttttt dom=business 1.14s
+mmlupro-4849: tttttt dom=history 10.23s
+mmlupro-215: tttttt dom=business 2.43s
+mmlupro-10881: ttwtww dom=None 1.51s
+mmlupro-2682: twtwwt dom=psychology 3.05s
+mmlupro-2649: tttwtt dom=psychology 8.75s
+mmlupro-1730: wwwwtt dom=law 1.16s
+mmlupro-1722: wwwwww dom=law 1.1s
+mmlupro-1108: wttttt dom=law 2.6s
+mmlupro-4831: twttwt dom=history 10.77s
+mmlupro-2637: wttwtt dom=psychology 10.68s
+mmlupro-5032: wwtwtt dom=history 1.77s
+mmlupro-2718: ttttwt dom=psychology 1.77s
+mmlupro-1459: tttwtt dom=law 16.0s
+mmlupro-2389: wwwwww dom=psychology 1.33s
+mmlupro-504: wwwtwt dom=business 2.38s
+mmlupro-599: twtwww dom=business 9.76s
+mmlupro-1337: wwwttt dom=law 4.18s
+mmlupro-1252: twtwtt dom=law 1.88s
+mmlupro-2362: tttwtw dom=psychology 7.27s
+mmlupro-596: tttttt dom=business 1.2s
+mmlupro-10805: ttwtwt dom=law 4.17s
+mmlupro-10820: wwwwww dom=law 1.95s
+mmlupro-518: wwtwww dom=law 10.17s
+mmlupro-1645: tttttw dom=law 1.85s
+mmlupro-1152: wwwwtw dom=law 7.25s
+mmlupro-1849: wwwwww dom=law 2.21s
+mmlupro-2241: tttttt dom=business 2.53s
+mmlupro-11233: wttwtw dom=philosophy 1.21s
+mmlupro-4720: tttttt dom=history 7.75s
+mmlupro-5013: twtwww dom=history 1.67s
+mmlupro-1208: twtwww dom=law 4.29s
+mmlupro-2508: twwttw dom=psychology 2.34s
+mmlupro-2526: tttttw dom=psychology 7.77s
+mmlupro-1759: wwwwww dom=law 1.6s
+mmlupro-2494: twttwt dom=psychology 1.53s
+mmlupro-11275: wwwttw dom=psychology 2.4s
+mmlupro-10838: wtwwww dom=psychology 1.77s
+mmlupro-11102: wttwtw dom=psychology 1.27s
+mmlupro-4975: tttttt dom=history 8.25s
+mmlupro-2240: wtwtww dom=psychology 1.99s
+mmlupro-364: wwwtww dom=philosophy 1.79s
+mmlupro-4844: tttwtt dom=history 7.23s
+mmlupro-1550: wwwtww dom=law 1.62s
+mmlupro-4883: tttttt dom=history 16.29s
+mmlupro-152: tttttt dom=business 1.86s
+mmlupro-4951: wwtttt dom=history 4.22s
+mmlupro-2523: wtttwt dom=psychology 1.22s
+mmlupro-10981: wwwtwt dom=philosophy 7.67s
+mmlupro-300: tttttw dom=business 2.99s
+mmlupro-11061: twtttw dom=philosophy 29.09s
+mmlupro-435: wttttt dom=business 1.09s
+mmlupro-1137: wtwttt dom=law 2.91s
+mmlupro-299: wwwwww dom=law 1.51s
+mmlupro-4784: wwwwww dom=history 1.17s
+mmlupro-1083: tttttt dom=law 8.38s
+mmlupro-410: wtwtww dom=business 1.22s
+mmlupro-2485: tttttt dom=psychology 8.36s
+mmlupro-877: ttwtww dom=law 3.08s
+mmlupro-146: twtttw dom=business 7.78s
+mmlupro-10816: wtttwt dom=law 18.61s
+mmlupro-762: tttttt dom=business 1.78s
+mmlupro-618: wtwwwt dom=business 1.1s
+mmlupro-1224: wwwwww dom=law 8.73s
+mmlupro-11040: twtwww dom=philosophy 8.13s
+mmlupro-2368: ttwttt dom=psychology 2.37s
+mmlupro-11063: wwttww dom=philosophy 1.07s
+mmlupro-4893: wwwwtw dom=history 7.26s
+mmlupro-1897: tttttt dom=law 1.42s
+mmlupro-10866: wwwwww dom=philosophy 8.0s
+mmlupro-2723: tttttw dom=psychology 4.79s
+mmlupro-2374: ttwwww dom=psychology 2.32s
+mmlupro-10792: wwwwww dom=philosophy 1.57s
+mmlupro-10799: wtwtww dom=philosophy 9.79s
+mmlupro-2590: twwwtt dom=psychology 1.26s
+mmlupro-11028: twwwwt dom=philosophy 1.11s
+mmlupro-187: tttttt dom=business 4.45s
+mmlupro-4693: tttttt dom=history 1.21s
+mmlupro-11114: twwwwt dom=philosophy 2.6s
+mmlupro-4795: wttwtt dom=history 4.91s
+mmlupro-431: tttttt dom=business 2.43s
+mmlupro-319: twwwtt dom=business 1.56s
+mmlupro-1526: wwwwww dom=law 1.23s
+mmlupro-1557: tttttt dom=law 14.58s
+mmlupro-1956: twwwwt dom=law 4.12s
+mmlupro-5015: twtttt dom=history 1.7s
+mmlupro-1052: wwwwww dom=law 1.95s
+mmlupro-906: tttttt dom=law 1.3s
+mmlupro-77: wwtwtt dom=psychology 13.93s
+mmlupro-10992: wwttww dom=law 1.53s
+mmlupro-4968: wttttw dom=history 1.85s
+mmlupro-196: tttwtt dom=business 16.84s
+mmlupro-2122: tttttt dom=psychology 7.81s
+mmlupro-2108: wwwwww dom=psychology 2.4s
+mmlupro-10952: tttttt dom=philosophy 2.25s
+mmlupro-734: tttttt dom=business 8.39s
+mmlupro-4702: wwwwww dom=None 7.22s
+mmlupro-76: wwwttw dom=business 2.66s
+mmlupro-4673: ttwttt dom=history 1.12s
+mmlupro-113: twtttt dom=business 1.18s
+mmlupro-10979: wwwwww dom=philosophy 3.24s
+mmlupro-11144: ttttwt dom=philosophy 18.67s
+mmlupro-11029: twwwww dom=philosophy 2.62s
+mmlupro-4944: ttwttt dom=history 1.69s
+mmlupro-403: twtttt dom=business 9.49s
+mmlupro-566: wwtwwt dom=business 7.76s
+mmlupro-2353: twtwtt dom=psychology 3.94s
+mmlupro-696: tttttt dom=business 7.86s
+mmlupro-900: tttttw dom=law 10.19s
+mmlupro-139: tttttt dom=business 1.11s
+mmlupro-594: tttttt dom=business 2.55s
+mmlupro-143: tttttw dom=business 1.48s
+mmlupro-1552: tttttt dom=law 2.63s
+mmlupro-2509: wwwwww dom=psychology 1.79s
+mmlupro-1574: ttwtww dom=law 1.63s
+mmlupro-2011: twtwwt dom=psychology 8.42s
+mmlupro-11283: wwwwww dom=philosophy 1.14s
+mmlupro-10812: wwwwww dom=philosophy 2.79s
+mmlupro-1408: wwtwww dom=law 8.37s
+mmlupro-2540: ttwttw dom=psychology 2.43s
+mmlupro-2312: wwwwww dom=psychology 2.47s
+mmlupro-2060: ttwwtt dom=psychology 1.11s
+mmlupro-306: wtttwt dom=business 11.6s
+mmlupro-569: ttttwt dom=business 3.0s
+mmlupro-759: tttttt dom=business 4.24s
+mmlupro-2574: wwwwww dom=psychology 1.44s
+mmlupro-11182: wwtwtt dom=philosophy 1.94s
+mmlupro-5019: wtttwt dom=history 1.51s
+mmlupro-119: tttttt dom=business 8.92s
+mmlupro-4932: wwwwwt dom=history 0.95s
+mmlupro-4848: tttttt dom=history 1.15s
+mmlupro-10828: wwwwww dom=philosophy 4.12s
+mmlupro-1483: wttwww dom=law 17.84s
+mmlupro-5006: wwwwww dom=history 1.24s
+mmlupro-4813: twtttt dom=history 8.36s
+mmlupro-2516: twtwtt dom=psychology 4.17s
+mmlupro-897: tttttt dom=law 1.21s
+mmlupro-2521: twwwww dom=psychology 4.17s
+mmlupro-4737: wwwtww dom=history 7.2s
+mmlupro-10964: wwwtww dom=philosophy 4.39s
+mmlupro-708: ttwttt dom=business 2.37s
+mmlupro-309: wwtwwt dom=philosophy 1.67s
+mmlupro-10944: twwttw dom=None 1.64s
+mmlupro-2570: wwwwww dom=psychology 1.9s
+mmlupro-4705: twtwtt dom=history 1.38s
+mmlupro-712: tttwtt dom=business 2.45s
+mmlupro-654: wttttt dom=business 1.63s
+mmlupro-974: wwwwww dom=law 2.41s
+mmlupro-922: tttwww dom=law 1.74s
+mmlupro-4952: wwwwww dom=history 9.68s
+mmlupro-11194: wtttwt dom=philosophy 1.16s
+mmlupro-180: twtttt dom=business 2.34s
+mmlupro-656: twttwt dom=business 9.52s
+mmlupro-4806: ttwttw dom=history 19.2s
+mmlupro-10791: ttwttt dom=philosophy 1.23s
+mmlupro-1667: wwwwww dom=law 2.99s
+mmlupro-10840: twwwww dom=psychology 1.45s
+mmlupro-2735: wtwwwt dom=psychology 1.28s
+mmlupro-2531: wwtwwt dom=None 6.75s
+mmlupro-10953: twtwtw dom=law 4.8s
+mmlupro-349: tttttt dom=business 4.17s
+mmlupro-4711: wtwwtt dom=history 2.5s
+mmlupro-4880: tttttt dom=law 7.76s
+mmlupro-11212: wwwttw dom=philosophy 1.17s
+mmlupro-4853: ttwttw dom=history 2.41s
+mmlupro-2430: ttwwtw dom=psychology 1.24s
+mmlupro-892: twtttw dom=law 4.36s
+mmlupro-4955: tttwtw dom=history 1.15s
+mmlupro-4816: wwwwww dom=history 1.12s
+mmlupro-4738: wwwwtw dom=history 19.32s
+mmlupro-2046: tttttt dom=psychology 1.09s
+mmlupro-10844: wtwwwt dom=philosophy 1.19s
+mmlupro-646: tttttt dom=business 1.26s
+mmlupro-1171: wtttwt dom=law 9.94s
+mmlupro-11207: ttttwt dom=philosophy 1.79s
+mmlupro-4758: wwwwtw dom=psychology 1.3s
+mmlupro-1242: wwwwtw dom=law 8.54s
+mmlupro-11031: twwwwt dom=None 3.1s
+mmlupro-1605: tttttt dom=law 8.41s
+mmlupro-4824: twtwtt dom=history 7.36s
+mmlupro-622: wttttt dom=philosophy 1.71s
+mmlupro-10793: tttwtt dom=philosophy 4.24s
+mmlupro-2320: wtwtww dom=psychology 4.18s
+mmlupro-2203: wwwwtt dom=psychology 1.86s
+mmlupro-178: wwwwwt dom=business 1.94s
+mmlupro-4812: wwwttt dom=history 16.22s
+mmlupro-4789: tttttt dom=history 48.9s
+mmlupro-4713: ttwtwt dom=history 2.91s
+mmlupro-409: tttttt dom=business 1.17s
+mmlupro-11060: wttwww dom=philosophy 2.79s
+mmlupro-2420: tttttt dom=psychology 8.22s
+mmlupro-2261: wwwwww dom=law 1.69s
+mmlupro-4786: ttwtwt dom=history 1.16s
+mmlupro-822: wwwwtt dom=business 1.05s
+mmlupro-88: tttttt dom=business 8.83s
+mmlupro-381: tttttt dom=business 10.48s
+mmlupro-4797: wwwwwt dom=history 7.84s
+mmlupro-2375: twtttt dom=psychology 2.29s
+mmlupro-879: ttttwt dom=law 1.1s
+mmlupro-758: tttttt dom=business 7.27s
+mmlupro-1525: twtttt dom=law 1.8s
+mmlupro-2087: wwtwww dom=psychology 4.09s
+mmlupro-4791: wttttt dom=history 1.72s
+mmlupro-497: wwwwwt dom=business 1.83s
+mmlupro-2440: wwwwww dom=psychology 1.37s
+mmlupro-308: tttttt dom=business 2.44s
+mmlupro-11224: tttwtw dom=None 10.14s
+mmlupro-590: tttttt dom=business 1.15s
+mmlupro-1598: tttttt dom=law 1.18s
+mmlupro-782: wtwttt dom=business 8.11s
+mmlupro-898: twtwwt dom=law 4.55s
+mmlupro-4748: tttwtt dom=history 1.25s
+mmlupro-1246: wwtttt dom=law 2.41s
+mmlupro-2554: wwwwwt dom=psychology 3.79s
+mmlupro-326: tttttt dom=business 2.45s
+mmlupro-4779: tttwtw dom=history 2.56s
+mmlupro-10904: wtwwww dom=philosophy 10.74s
+mmlupro-2327: ttwtww dom=psychology 15.11s
+mmlupro-616: wwwwtw dom=business 1.58s
+mmlupro-2069: tttwww dom=psychology 2.04s
+mmlupro-4916: tttttt dom=history 3.22s
+mmlupro-10972: wwwwww dom=history 1.82s
+mmlupro-1543: tttttw dom=law 5.27s
+mmlupro-10895: wwwtww dom=philosophy 1.21s
+mmlupro-11197: wwwwtw dom=law 1.13s
+mmlupro-473: tttttt dom=business 4.69s
+mmlupro-2355: wttttt dom=psychology 1.53s
+mmlupro-593: wttttw dom=business 9.02s
+mmlupro-281: tttttt dom=business 0.99s
+mmlupro-2079: ttwttt dom=law 1.46s
+mmlupro-4885: ttttwt dom=law 4.22s
+mmlupro-4863: wtwwww dom=history 16.18s
+mmlupro-2019: ttwwwt dom=psychology 1.64s
+mmlupro-2160: wwwwtw dom=psychology 1.35s
+mmlupro-4717: tttttt dom=history 8.77s
+mmlupro-856: tttttt dom=business 8.99s
+mmlupro-1074: tttttt dom=law 1.57s
+mmlupro-11037: wtwtwt dom=None 1.91s
+mmlupro-768: twttwt dom=business 1.92s
+mmlupro-1157: tttttt dom=law 4.19s
+mmlupro-1114: tttttt dom=law 9.03s
+mmlupro-2418: wtwwtw dom=psychology 8.21s
+mmlupro-11082: wtwwww dom=law 7.48s
+mmlupro-10991: wwtwww dom=None 48.2s
+500 questions; errors 0; formulator unparsed 0; chunks/q mean 6.00; context chars mean 6219; kb share {'wiki': 1398, 'textbooks': 1602}
+[TW] answers 2026-12-06T06:08:55+09:00
+mmlupro-4918: (I) [III] 4.22s
+mmlupro-2658: (G) [GGG] 5.53s
+mmlupro-11249: (A) [AAA] 5.83s
+mmlupro-11190: (G) [GGG] 6.13s
+mmlupro-2790: (H) [HHH] 6.94s
+mmlupro-10998: (C) [CCB] 7.27s
+mmlupro-4991: (A) [AAC] 8.4s
+mmlupro-2417: (E) [EEE] 8.91s
+mmlupro-10843: (E) [EEE] 4.98s
+mmlupro-11007: (I) [IIJ] 3.28s
+mmlupro-1549: (F) [FFF] 5.33s
+mmlupro-4862: (F) [FFF] 3.79s
+mmlupro-1324: (D) [DDB] 7.08s
+mmlupro-5048: (E) [EEG] 5.23s
+mmlupro-11057: (B) [BBB] 5.62s
+mmlupro-10923: (C) [CDF] 9.4s
+mmlupro-11064: (A) [AAA] 4.73s
+mmlupro-602: (A) [AAA] 2.78s
+mmlupro-10909: (B) [BBB] 9.63s
+mmlupro-1384: (A) [AAB] 8.69s
+mmlupro-973: (H) [HHH] 3.68s
+mmlupro-10948: (H) [HHH] 4.93s
+mmlupro-4774: (C) [CCC] 3.59s
+mmlupro-2309: (H) [HAH] 7.8s
+mmlupro-2518: (F) [AFF] 5.86s
+mmlupro-11018: (H) [HHG] 4.57s
+mmlupro-2145: (C) [CCC] 9.53s
+mmlupro-4790: (B) [BBB] 8.76s
+mmlupro-484: (A) [CAA] 10.34s
+mmlupro-2442: (G) [GGG] 3.92s
+mmlupro-11080: (G) [BGG] 4.9s
+mmlupro-4954: (H) [HHJ] 13.31s
+mmlupro-2719: (D) [DDD] 4.67s
+mmlupro-1196: (I) [III] 6.36s
+mmlupro-4800: (J) [JIJ] 4.57s
+mmlupro-10974: (C) [CCC] 4.99s
+mmlupro-2767: (D) [DCA] 7.68s
+mmlupro-11201: (B) [BIG] 6.14s
+mmlupro-1745: (A) [AAA] 15.35s
+mmlupro-988: (B) [BBB] 16.62s
+mmlupro-1377: (A) [AAA] 13.4s
+mmlupro-1706: (C) [CCC] 9.23s
+mmlupro-11200: (A) [CAA] 7.34s
+mmlupro-4768: (H) [HBH] 11.94s
+mmlupro-1339: (F) [FFF] 13.21s
+mmlupro-1419: (D) [DFD] 7.45s
+mmlupro-4998: (C) [CCC] 19.6s
+mmlupro-10817: (G) [GGG] 5.13s
+mmlupro-2188: (J) [JJJ] 11.05s
+mmlupro-1382: (D) [DBC] 7.78s
+mmlupro-583: (I) [III] 4.0s
+mmlupro-72: (J) [DJJ] 24.97s
+mmlupro-2488: (E) [EEE] 17.35s
+mmlupro-4982: (H) [HCB] 20.28s
+mmlupro-2796: (D) [DDD] 17.07s
+mmlupro-4857: (A) [AAA] 17.08s
+mmlupro-4866: (E) [EEE] 6.16s
+mmlupro-1424: (F) [FHF] 14.04s
+mmlupro-1392: (A) [AAA] 10.35s
+mmlupro-4695: (D) [DDG] 6.68s
+mmlupro-2157: (G) [GHA] 6.72s
+mmlupro-2282: (B) [BBH] 8.5s
+mmlupro-11217: (G) [GGG] 4.81s
+mmlupro-921: (F) [JFF] 19.88s
+mmlupro-955: (A) [AAA] 23.72s
+mmlupro-137: (F) [FFF] 13.66s
+mmlupro-1438: (E) [AEE] 12.23s
+mmlupro-797: (C) [CCC] 6.23s
+mmlupro-2766: (I) [III] 6.74s
+mmlupro-937: (D) [DDD] 10.11s
+mmlupro-101: (H) [HHH] 15.27s
+mmlupro-1844: (B) [CBB] 33.16s
+mmlupro-1201: (B) [BBB] 9.63s
+mmlupro-2095: (F) [FFF] 7.52s
+mmlupro-1191: (H) [HHH] 12.56s
+mmlupro-2185: (D) [DDD] 5.42s
+mmlupro-11036: (C) [CCC] 15.29s
+mmlupro-4939: (A) [AAA] 7.26s
+mmlupro-4763: (J) [JJJ] 5.39s
+mmlupro-172: (F) [FDI] 79.05s
+mmlupro-1026: (E) [EEE] 8.81s
+mmlupro-10893: (G) [GGE] 14.74s
+mmlupro-10815: (E) [EEE] 7.38s
+mmlupro-10940: (B) [BBB] 29.86s
+mmlupro-4978: (B) [DBB] 15.68s
+mmlupro-2635: (J) [JJH] 12.82s
+mmlupro-818: (J) [JEJ] 7.98s
+mmlupro-2258: (A) [AAA] 4.6s
+mmlupro-4772: (I) [EII] 27.64s
+mmlupro-11107: (D) [DGC] 8.59s
+mmlupro-11094: (B) [CBB] 25.03s
+mmlupro-582: (G) [GFJ] 8.96s
+mmlupro-11119: (A) [AAA] 5.48s
+mmlupro-11165: (E) [EEE] 7.8s
+mmlupro-11009: (C) [ACC] 15.03s
+mmlupro-934: (I) [III] 10.52s
+mmlupro-2287: (E) [EGA] 7.4s
+mmlupro-10994: (B) [BFB] 21.81s
+mmlupro-4938: (H) [HHH] 9.26s
+mmlupro-4726: (C) [CCC] 3.67s
+mmlupro-1110: (C) [CCC] 8.74s
+mmlupro-4835: (A) [AAA] 32.45s
+mmlupro-2278: (I) [III] 15.57s
+mmlupro-11135: (I) [III] 5.41s
+mmlupro-526: (D) [DDD] 5.52s
+mmlupro-5021: (F) [FAI] 4.22s
+mmlupro-1218: (E) [EED] 13.96s
+mmlupro-402: (A) [AAA] 27.28s
+mmlupro-1391: (A) [AAE] 22.82s
+mmlupro-2737: (F) [FFF] 7.81s
+mmlupro-1587: (A) [AHE] 11.44s
+mmlupro-770: (A) [AAA] 10.72s
+mmlupro-237: (I) [IDF] 16.6s
+mmlupro-10851: (I) [III] 24.88s
+mmlupro-2184: (E) [EEE] 25.27s
+mmlupro-2472: (I) [ICI] 13.6s
+mmlupro-2062: (C) [CCC] 5.52s
+mmlupro-4679: (H) [HHC] 6.88s
+mmlupro-4814: (C) [ACC] 6.32s
+mmlupro-2639: (H) [HIH] 12.95s
+mmlupro-525: (H) [HHH] 15.61s
+mmlupro-2490: (C) [CCC] 14.48s
+mmlupro-2174: (A) [AAA] 10.5s
+mmlupro-4963: (G) [GCG] 16.91s
+mmlupro-5036: (A) [AAA] 5.38s
+mmlupro-1998: (B) [BBB] 6.54s
+mmlupro-1320: (C) [GCC] 10.3s
+mmlupro-2279: (A) [AAA] 15.04s
+mmlupro-10920: (F) [FFF] 18.41s
+mmlupro-4723: (G) [DGG] 13.89s
+mmlupro-10860: (C) [CCC] 14.7s
+mmlupro-10782: (B) [ABB] 4.39s
+mmlupro-555: (A) [AB-] 14.86s
+mmlupro-4686: (J) [JJJ] 4.09s
+mmlupro-1340: (D) [DDD] 16.32s
+mmlupro-5023: (I) [IIA] 17.07s
+mmlupro-1079: (G) [CGG] 11.47s
+mmlupro-407: (F) [FFE] 101.5s
+mmlupro-2692: (G) [GGG] 4.52s
+mmlupro-1463: (A) [AAI] 27.0s
+mmlupro-4704: (A) [AHA] 23.05s
+mmlupro-2128: (I) [III] 13.53s
+mmlupro-2126: (A) [AAA] 16.98s
+mmlupro-283: (F) [FFF] 7.86s
+mmlupro-11077: (D) [DDD] 18.98s
+mmlupro-2754: (F) [HFF] 9.88s
+mmlupro-2344: (A) [AAA] 17.05s
+mmlupro-11166: (A) [AAC] 16.34s
+mmlupro-2579: (B) [BBB] 8.09s
+mmlupro-443: (F) [FFF] 5.07s
+mmlupro-1210: (C) [CCC] 17.31s
+mmlupro-2496: (C) [CCC] 8.74s
+mmlupro-790: (C) [CCC] 16.96s
+mmlupro-10976: (D) [DDD] 19.56s
+mmlupro-2795: (B) [BBJ] 5.08s
+mmlupro-10802: (G) [GGD] 18.73s
+mmlupro-1179: (F) [FFF] 31.42s
+mmlupro-606: (H) [HHH] 22.39s
+mmlupro-1589: (D) [DDD] 8.32s
+mmlupro-1666: (F) [FFF] 7.33s
+mmlupro-11104: (D) [-DA] 15.69s
+mmlupro-4905: (H) [HHH] 8.76s
+mmlupro-4974: (I) [III] 5.19s
+mmlupro-5018: (C) [CCC] 6.01s
+mmlupro-11250: (A) [AAA] 15.85s
+mmlupro-10915: (D) [DAD] 17.84s
+mmlupro-10858: (A) [AAA] 16.8s
+mmlupro-4950: (F) [FFF] 9.31s
+mmlupro-577: (B) [BBB] 6.02s
+mmlupro-1091: (A) [IAA] 14.39s
+mmlupro-10906: (J) [JJF] 6.86s
+mmlupro-1304: (A) [AAA] 23.91s
+mmlupro-1146: (E) [EEE] 8.9s
+mmlupro-1449: (I) [III] 11.17s
+mmlupro-10814: (F) [FFA] 10.76s
+mmlupro-2595: (C) [CCC] 9.28s
+mmlupro-10871: (C) [CFG] 6.59s
+mmlupro-1753: (A) [ACB] 34.51s
+mmlupro-1578: (B) [BBG] 7.81s
+mmlupro-1414: (D) [DDD] 15.46s
+mmlupro-1426: (D) [FDD] 9.05s
+mmlupro-5005: (A) [AAE] 9.47s
+mmlupro-11150: (D) [DDD] 18.85s
+mmlupro-833: (G) [GHG] 11.43s
+mmlupro-1796: (H) [HGH] 25.85s
+mmlupro-2063: (G) [GGG] 8.6s
+mmlupro-637: (G) [GGG] 5.43s
+mmlupro-2259: (B) [BBB] 4.07s
+mmlupro-591: (G) [GGG] 9.76s
+mmlupro-11263: (C) [--C] 17.6s
+mmlupro-100: (E) [EEE] 5.28s
+mmlupro-4945: (H) [HFH] 12.29s
+mmlupro-10924: (C) [CFC] 6.47s
+mmlupro-1499: (D) [DAD] 9.59s
+mmlupro-739: (F) [FFF] 17.71s
+mmlupro-207: (A) [AAA] 20.46s
+mmlupro-10945: (B) [BBB] 21.49s
+mmlupro-4691: (H) [HHH] 9.6s
+mmlupro-2010: (E) [BEE] 13.81s
+mmlupro-2437: (I) [IIB] 8.17s
+mmlupro-11211: (F) [FFF] 5.95s
+mmlupro-11148: (C) [CCC] 14.23s
+mmlupro-1153: (I) [IEC] 21.2s
+mmlupro-5042: (H) [FHH] 7.88s
+mmlupro-571: (G) [GCD] 17.1s
+mmlupro-136: (H) [HHH] 26.05s
+mmlupro-1353: (D) [DDD] 8.91s
+mmlupro-710: (B) [BBB] 8.5s
+mmlupro-121: (F) [AFF] 20.07s
+mmlupro-2760: (A) [AAA] 16.91s
+mmlupro-791: (A) [AAB] 16.81s
+mmlupro-2520: (G) [GGG] 3.98s
+mmlupro-4745: (B) [BBA] 9.54s
+mmlupro-4692: (B) [BBB] 11.05s
+mmlupro-5003: (J) [JJE] 9.21s
+mmlupro-2564: (D) [DDD] 4.49s
+mmlupro-1643: (C) [CAF] 19.84s
+mmlupro-1946: (I) [IBH] 24.38s
+mmlupro-4841: (D) [DDD] 5.31s
+mmlupro-4683: (F) [FFF] 6.58s
+mmlupro-4959: (A) [AAA] 13.33s
+mmlupro-2293: (D) [DDD] 9.42s
+mmlupro-4935: (A) [AJE] 16.9s
+mmlupro-925: (J) [JHB] 18.11s
+mmlupro-1429: (I) [IBA] 8.16s
+mmlupro-103: (I) [III] 17.16s
+mmlupro-1048: (A) [AAB] 9.32s
+mmlupro-2271: (C) [CCC] 6.15s
+mmlupro-4956: (C) [CAC] 10.32s
+mmlupro-10884: (A) [GAA] 9.11s
+mmlupro-11108: (D) [DDD] 3.18s
+mmlupro-844: (I) [III] 29.7s
+mmlupro-951: (B) [BBG] 13.09s
+mmlupro-10903: (B) [JBB] 10.42s
+mmlupro-1486: (F) [FHF] 3.62s
+mmlupro-293: (D) [DID] 21.8s
+mmlupro-280: (F) [FFF] 8.29s
+mmlupro-437: (C) [CCC] 10.55s
+mmlupro-2190: (I) [FII] 17.34s
+mmlupro-4718: (D) [DDD] 5.4s
+mmlupro-99: (C) [CCF] 14.35s
+mmlupro-1966: (D) [DGD] 7.54s
+mmlupro-2667: (J) [JJ] 169.89s ERROR
+mmlupro-2507: (E) [DEE] 13.21s
+mmlupro-4776: (H) [CHH] 14.32s
+mmlupro-10774: (A) [AAA] 15.77s
+mmlupro-720: (J) [JJE] 7.35s
+mmlupro-2130: (E) [EEE] 17.45s
+mmlupro-10877: (E) [EEE] 8.19s
+mmlupro-11078: (A) [AAA] 9.13s
+mmlupro-2649: (A) [ACI] 7.31s
+mmlupro-4831: (D) [DDD] 6.31s
+mmlupro-370: (G) [GIA] 46.45s
+mmlupro-1858: (C) [CCC] 19.04s
+mmlupro-2660: (D) [HDD] 7.98s
+mmlupro-1459: (E) [EEA] 23.19s
+mmlupro-215: (A) [AAA] 5.47s
+mmlupro-2637: (B) [BBB] 11.38s
+mmlupro-1635: (F) [DFF] 11.92s
+mmlupro-4754: (B) [BBB] 15.26s
+mmlupro-463: (I) [III] 15.55s
+mmlupro-599: (F) [FDF] 8.6s
+mmlupro-2682: (H) [HHH] 10.18s
+mmlupro-532: (J) [JJJ] 14.88s
+mmlupro-11061: (B) [BBB] 9.69s
+mmlupro-4849: (A) [AAA] 39.82s
+mmlupro-1108: (G) [GFG] 11.04s
+mmlupro-1722: (J) [JJJ] 11.29s
+mmlupro-2718: (H) [HHH] 6.19s
+mmlupro-1730: (B) [BBB] 17.2s
+mmlupro-2389: (E) [EEE] 6.29s
+mmlupro-10881: (I) [III] 27.96s
+mmlupro-5032: (D) [DBA] 15.28s
+mmlupro-2362: (D) [DDD] 17.5s
+mmlupro-504: (G) [GGA] 11.23s
+mmlupro-10805: (B) [BBB] 4.65s
+mmlupro-1337: (A) [CAA] 13.49s
+mmlupro-10820: (G) [GGB] 3.57s
+mmlupro-2526: (A) [AAA] 5.05s
+mmlupro-1645: (H) [HHH] 6.23s
+mmlupro-518: (A) [AA-] 34.92s
+mmlupro-1849: (B) [BBH] 9.85s
+mmlupro-4883: (A) [AAA] 18.64s
+mmlupro-4720: (D) [DDD] 19.53s
+mmlupro-1252: (A) [AAF] 22.69s
+mmlupro-4975: (C) [CCC] 6.1s
+mmlupro-596: (F) [FFF] 21.88s
+mmlupro-2241: (I) [IJI] 16.06s
+mmlupro-4844: (J) [JJJ] 6.88s
+mmlupro-2508: (D) [DDH] 9.35s
+mmlupro-1208: (F) [FIF] 17.32s
+mmlupro-1152: (D) [BDD] 37.99s
+mmlupro-11233: (D) [CDD] 14.6s
+mmlupro-11275: (C) [CCC] 5.03s
+mmlupro-10838: (C) [CCC] 6.66s
+mmlupro-2494: (G) [GGG] 9.01s
+mmlupro-11102: (B) [BBB] 7.17s
+mmlupro-5013: (J) [JJE] 23.0s
+mmlupro-4951: (C) [CCC] 5.23s
+mmlupro-2240: (D) [DDD] 11.16s
+mmlupro-1759: (D) [DDD] 19.67s
+mmlupro-1550: (G) [GGG] 9.42s
+mmlupro-2485: (A) [AAA] 4.82s
+mmlupro-10981: (A) [ADA] 18.62s
+mmlupro-364: (G) [GGG] 17.6s
+mmlupro-146: (H) [HHH] 8.08s
+mmlupro-2523: (D) [DDD] 12.41s
+mmlupro-1083: (A) [AAA] 20.16s
+mmlupro-1224: (I) [III] 7.6s
+mmlupro-435: (F) [FFF] 4.91s
+mmlupro-11040: (C) [CCC] 7.08s
+mmlupro-10816: (B) [BBB] 47.66s
+mmlupro-4784: (C) [JCC] 7.57s
+mmlupro-410: (D) [DDD] 4.6s
+mmlupro-152: (E) [EEE] 31.83s
+mmlupro-10866: (I) [III] 6.33s
+mmlupro-300: (H) [HHH] 29.9s
+mmlupro-299: (J) [JJJ] 18.86s
+mmlupro-877: (F) [FJI] 18.86s
+mmlupro-762: (I) [IIB] 6.89s
+mmlupro-2368: (C) [CCC] 3.64s
+mmlupro-1137: (E) [EEE] 32.91s CUT1
+mmlupro-196: (E) [EEE] 3.15s
+mmlupro-10799: (C) [CCC] 13.62s
+mmlupro-4893: (C) [CCC] 20.28s
+mmlupro-2374: (E) [EEE] 7.28s
+mmlupro-1897: (F) [FFA] 8.9s
+mmlupro-77: (J) [JJJ] 13.0s
+mmlupro-1557: (C) [CCC] 23.74s
+mmlupro-11063: (I) [III] 17.21s
+mmlupro-10792: (A) [AAA] 7.58s
+mmlupro-187: (I) [III] 12.37s
+mmlupro-4795: (E) [EEE] 9.31s
+mmlupro-11114: (J) [JJJ] 6.55s
+mmlupro-11144: (C) [CCC] 14.33s
+mmlupro-11028: (B) [BBB] 9.11s
+mmlupro-618: (F) [FFF] 39.33s
+mmlupro-4693: (A) [DAA] 13.02s
+mmlupro-2590: (F) [FFC] 16.12s
+mmlupro-319: (C) [CCC] 7.29s
+mmlupro-2122: (A) [AAA] 9.63s
+mmlupro-431: (C) [CCC] 13.81s
+mmlupro-1526: (A) [AAA] 7.79s
+mmlupro-2723: (E) [IEE] 42.99s
+mmlupro-1956: (H) [HHH] 17.52s
+mmlupro-734: (F) [FFF] 12.69s
+mmlupro-2108: (B) [BBB] 5.21s
+mmlupro-4968: (I) [IBI] 9.82s
+mmlupro-906: (J) [JJD] 16.77s
+mmlupro-4702: (B) [BBB] 18.13s
+mmlupro-403: (J) [JJJ] 12.88s
+mmlupro-1052: (A) [AAA] 22.94s
+mmlupro-10992: (A) [AAA] 16.22s
+mmlupro-900: (A) [DAA] 6.1s
+mmlupro-10952: (H) [HHG] 9.89s
+mmlupro-76: (D) [DAD] 9.1s
+mmlupro-11029: (G) [GGG] 5.38s
+mmlupro-5015: (H) [HHH] 33.76s
+mmlupro-2353: (F) [FFF] 4.32s
+mmlupro-566: (I) [IDI] 15.62s
+mmlupro-4944: (G) [GGG] 6.64s
+mmlupro-10979: (E) [EAB] 17.99s
+mmlupro-306: (J) [IJJ] 9.6s
+mmlupro-4673: (G) [GGG] 23.47s
+mmlupro-696: (E) [EEE] 24.7s
+mmlupro-4789: (B) [BBJ] 7.94s
+mmlupro-2011: (C) [CCC] 15.63s
+mmlupro-1552: (C) [CCJ] 4.56s
+mmlupro-143: (I) [III] 4.37s
+mmlupro-1483: (A) [AEC] 22.52s
+mmlupro-2509: (B) [HBB] 9.31s
+mmlupro-1574: (A) [ABF] 8.57s
+mmlupro-119: (F) [FFF] 4.71s
+mmlupro-11283: (F) [AFF] 5.48s
+mmlupro-759: (F) [CFF] 3.37s
+mmlupro-113: (J) [JAD] 42.64s CUT1
+mmlupro-594: (D) [DDD] 22.83s
+mmlupro-2540: (C) [CCC] 9.27s
+mmlupro-2312: (E) [EGE] 9.28s
+mmlupro-1408: (D) [DBD] 35.65s
+mmlupro-10812: (I) [III] 23.47s
+mmlupro-4806: (A) [AAA] 7.7s
+mmlupro-569: (A) [AAA] 12.04s
+mmlupro-11182: (A) [AIA] 6.64s
+mmlupro-4813: (A) [ACA] 13.44s
+mmlupro-10828: (G) [GGG] 5.41s
+mmlupro-2516: (B) [BBB] 4.91s
+mmlupro-5019: (I) [III] 12.89s
+mmlupro-2574: (C) [CCC] 19.38s
+mmlupro-4737: (J) [IJJ] 13.38s
+mmlupro-2060: (F) [FFF] 26.83s
+mmlupro-2521: (B) [BBB] 7.65s
+mmlupro-4848: (C) [CCC] 14.27s
+mmlupro-708: (E) [IEE] 3.99s
+mmlupro-10964: (B) [BBH] 9.41s
+mmlupro-139: (G) [IGG] 57.51s
+mmlupro-897: (G) [GGB] 12.08s
+mmlupro-656: (H) [HCH] 11.65s
+mmlupro-309: (G) [GGG] 10.78s
+mmlupro-4952: (A) [AAA] 19.64s
+mmlupro-712: (E) [EEE] 4.68s
+mmlupro-4738: (C) [CFC] 15.11s
+mmlupro-5006: (D) [DBD] 24.78s
+mmlupro-4705: (H) [HHH] 5.07s
+mmlupro-10944: (A) [AAA] 16.74s
+mmlupro-4932: (J) [J-F] 40.28s
+mmlupro-2531: (B) [BBB] 6.16s
+mmlupro-654: (A) [AAA] 11.59s
+mmlupro-2570: (H) [HHH] 19.58s
+mmlupro-11194: (A) [AAA] 7.34s
+mmlupro-180: (E) [EEE] 15.34s
+mmlupro-974: (F) [FBF] 17.74s
+mmlupro-4880: (G) [GGG] 9.53s
+mmlupro-10840: (H) [AHH] 4.32s
+mmlupro-922: (D) [DDD] 21.71s
+mmlupro-10791: (A) [AAH] 11.77s
+mmlupro-349: (A) [AAA] 10.89s
+mmlupro-1171: (C) [CCC] 12.07s
+mmlupro-1667: (C) [CCB] 21.62s
+mmlupro-4853: (C) [CCC] 6.38s
+mmlupro-11212: (A) [AAA] 3.04s
+mmlupro-10953: (A) [AAA] 26.16s
+mmlupro-1605: (D) [ADD] 7.18s
+mmlupro-4812: (B) [BDB] 17.99s
+mmlupro-4955: (A) [AAA] 8.1s
+mmlupro-892: (C) [FCC] 22.82s
+mmlupro-2735: (H) [HBJ] 30.7s
+mmlupro-4824: (C) [FCC] 7.4s
+mmlupro-2430: (G) [GGG] 16.72s
+mmlupro-4711: (C) [HCC] 28.29s
+mmlupro-1242: (A) [AAA] 21.86s
+mmlupro-4816: (I) [IIJ] 13.84s
+mmlupro-646: (G) [GCB] 7.63s
+mmlupro-10844: (H) [HHJ] 8.53s
+mmlupro-4758: (I) [III] 12.44s
+mmlupro-10793: (D) [DDD] 10.33s
+mmlupro-2420: (A) [AAA] 7.7s
+mmlupro-11207: (C) [CCC] 15.34s
+mmlupro-11031: (E) [EEE] 16.92s
+mmlupro-381: (I) [III] 6.18s
+mmlupro-4713: (H) [HHH] 4.52s
+mmlupro-622: (D) [JDD] 16.66s
+mmlupro-178: (C) [CCC] 10.4s
+mmlupro-2320: (F) [FJF] 24.34s
+mmlupro-10991: (C) [CCC] 6.65s
+mmlupro-4797: (C) [CCC] 13.4s
+mmlupro-2203: (J) [JJJ] 18.77s
+mmlupro-11060: (I) [IJC] 12.39s
+mmlupro-758: (E) [EEE] 7.91s
+mmlupro-822: (A) [AAA] 7.39s
+mmlupro-2046: (D) [DDD] 45.9s
+mmlupro-2261: (D) [FDD] 12.45s
+mmlupro-88: (B) [BBB] 31.81s
+mmlupro-2327: (E) [EEE] 9.31s
+mmlupro-782: (G) [GGG] 4.25s
+mmlupro-4786: (I) [III] 17.16s
+mmlupro-10904: (I) [III] 4.51s
+mmlupro-11224: (F) [FFF] 21.71s
+mmlupro-1525: (B) [BBB] 8.4s
+mmlupro-409: (A) [AEA] 32.31s
+mmlupro-2375: (D) [DDD] 15.74s
+mmlupro-4791: (A) [AAE] 8.59s
+mmlupro-879: (I) [AII] 16.62s
+mmlupro-497: (A) [ABC] 11.06s
+mmlupro-4863: (B) [BBB] 6.27s
+mmlupro-590: (I) [III] 8.97s
+mmlupro-308: (C) [CCC] 15.77s
+mmlupro-1598: (A) [AAA] 8.67s
+mmlupro-2440: (C) [CCC] 17.69s
+mmlupro-4779: (A) [AAA] 6.14s
+mmlupro-593: (C) [CCC] 4.61s
+mmlupro-898: (F) [CFF] 20.38s
+mmlupro-2087: (G) [GGG] 38.28s
+mmlupro-1246: (B) [BBD] 18.5s
+mmlupro-4916: (E) [EEE] 9.23s
+mmlupro-616: (C) [CCC] 9.99s
+mmlupro-4748: (F) [FFF] 20.15s
+mmlupro-2554: (A) [AAA] 26.66s
+mmlupro-473: (J) [JJE] 8.36s
+mmlupro-326: (G) [GGF] 23.45s
+mmlupro-10972: (G) [GGG] 9.51s
+mmlupro-1543: (D) [DDD] 20.29s
+mmlupro-11197: (D) [DDC] 7.55s
+mmlupro-4717: (F) [FFF] 14.16s
+mmlupro-10895: (A) [AJA] 13.87s
+mmlupro-2355: (B) [BBB] 7.56s
+mmlupro-281: (E) [EEJ] 6.57s
+mmlupro-4885: (J) [JJJ] 11.25s
+mmlupro-2069: (B) [BBB] 25.05s
+mmlupro-1114: (C) [BCC] 12.17s
+mmlupro-11082: (I) [DII] 5.4s
+mmlupro-2418: (H) [FHH] 9.0s
+mmlupro-2160: (E) [ECB] 8.9s
+mmlupro-11037: (A) [JAA] 8.32s
+mmlupro-2079: (B) [BBB] 18.34s
+mmlupro-2019: (I) [III] 18.14s
+mmlupro-856: (I) [III] 34.91s
+mmlupro-1157: (H) [-HD] 18.48s
+mmlupro-1074: (A) [ADJ] 19.25s
+mmlupro-768: (B) [BAB] 17.24s
+Saved 500 responses to results/bookrag_tw_none_vote_t10_dev.csv; log: logs/bookrag_tw_none_vote_t10_dev.jsonl
+  LLM calls/question: max 3, mean 3.00; fallbacks 0; errors 1; unparsed samples 7; truncated (finish=length) 2/1499
+  completion tokens: median 252, p95 708, max 4096
+  vote acc all         :  60.6%  (500 q)
+  vote acc business    :  73.3%  (101 q)
+  vote acc history     :  55.2%  (96 q)
+  vote acc law         :  43.6%  (101 q)
+  vote acc philosophy  :  57.4%  (101 q)
+  vote acc psychology  :  73.3%  (101 q)
+[TW] done 2026-12-06T06:23:23+09:00

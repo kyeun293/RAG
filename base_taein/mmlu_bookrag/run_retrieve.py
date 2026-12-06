@@ -34,6 +34,9 @@ def main():
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--resume", action="store_true")
+    ap.add_argument("--plans-from", default=None,
+                    help="reuse the Formulator output of an earlier run_retrieve log (same questions; the "
+                         "system still makes that 1 call per question, it is just not repeated here)")
     args = ap.parse_args()
 
     df = pd.read_csv(args.input, encoding="utf-8", usecols=lambda c: c in ("question_id", "prompts"))
@@ -75,6 +78,11 @@ def main():
                 r = json.loads(line)
                 if "error" not in r:
                     done[r["question_id"]] = r
+    plans = {}
+    if args.plans_from:
+        with open(args.plans_from, encoding="utf-8") as f:
+            plans = {r["question_id"]: r for r in map(json.loads, f) if "error" not in r}
+        assert all(q in plans for q in df["question_id"]), "--plans-from lacks some questions"
     lock = threading.Lock()
     out = open(args.output, "a" if args.resume else "w", encoding="utf-8")
 
@@ -86,7 +94,10 @@ def main():
         rec = {"question_id": qid, "llm_calls": 0}
         try:
             rec["llm_calls"] = 1
-            plan, raw, attempts = retriever.formulate(prompt)
+            if qid in plans:
+                plan, raw, attempts = plans[qid]["plan"], plans[qid]["formulator_raw"], 0
+            else:
+                plan, raw, attempts = retriever.formulate(prompt)
             hits, trace = retriever.retrieve(prompt, plan)
             rec.update(plan=plan, formulator_raw=raw, api_attempts=attempts, retrieved=hits, trace=trace)
         except Exception as exc:

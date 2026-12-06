@@ -47,5 +47,5 @@ SECTION_POOL = 8            # all chunks of the best sections become candidates
 DENSE_POOL = 40             # best chunks by text score become candidates
 GRAPH_POOL = 20             # best chunks by entity-graph score become candidates
 STRUCTURE_WEIGHT = 0.4      # final rank = 0.4 x structure + text
-MAX_CHUNKS = 6              # context: at most 6 chunks ...
-MAX_CHARS = 7000            # ... and 7,000 characters of chunk text
+MAX_CHUNKS = 3              # context: at most 3 chunks ... (v1, commit a2cffa7: 6 chunks / 7,000 chars,
+MAX_CHARS = 3000            # ... and 3,000 characters    which made more reasoning samples hit 4096 tokens)

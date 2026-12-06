@@ -1,0 +1,22 @@
+48 documents -> 76,504 chunks, 69,238,739 chars (median 1017, max 1200); 24,825 leaf sections
+shards: 19 total, 0 done, 19 to embed
+shard 2/19 saved (1/19, ~85 min left)
+shard 1/19 saved (2/19, ~44 min left)
+shard 3/19 saved (3/19, ~57 min left)
+shard 4/19 saved (4/19, ~41 min left)
+shard 6/19 saved (5/19, ~46 min left)
+shard 5/19 saved (6/19, ~39 min left)
+shard 7/19 saved (7/19, ~40 min left)
+shard 8/19 saved (8/19, ~33 min left)
+shard 10/19 saved (9/19, ~33 min left)
+shard 9/19 saved (10/19, ~27 min left)
+shard 11/19 saved (11/19, ~26 min left)
+shard 12/19 saved (12/19, ~21 min left)
+shard 13/19 saved (13/19, ~19 min left)
+shard 14/19 saved (14/19, ~15 min left)
+shard 15/19 saved (15/19, ~13 min left)
+shard 16/19 saved (16/19, ~10 min left)
+shard 17/19 saved (17/19, ~7 min left)
+shard 18/19 saved (18/19, ~3 min left)
+shard 19/19 saved (19/19, ~0 min left)
+saved /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_bookrag/index/textbooks/vectors.npy [76504, 1024]

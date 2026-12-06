@@ -9,8 +9,11 @@ Operators (BookRAG paper -> here); ideas borrowed from yeeun openstax_BookRAG (d
                all chunks of the best SECTION_POOL sections become candidates
     graph      entities (OpenStax key terms, Wikipedia titles) matched in concepts / options /
                stem -> linked chunks (and their section neighbours at half weight)
-  Skyline      Pareto frontier over (structure score = max(tree, graph), text score), then
-               filled by combined score up to MAX_CHUNKS / MAX_CHARS [y]
+  Skyline      Pareto frontier over (structure score, text score), then filled by combined score
+               up to MAX_CHUNKS / MAX_CHARS [y]. Structure score = max(graph, section support),
+               where section support is the section score from the OTHER chunks of the chunk's
+               section (v2, 12/06). In v1 (commit a2cffa7) it used the chunk's own score as well, so
+               the best text chunk always dominated and the skyline had one point (dev: 91% / 83%).
 
 No LLM call except the Formulator. Vectors are memory-mapped.
 """
@@ -134,8 +137,9 @@ class TreeIndex:
         return np.asarray(self.bm25[:, cols].sum(axis=1)).ravel()
 
     def entity_hits(self, concepts, options, stem):
-        """{entity key: weight}: concept exactly 1.0; entity inside an option 0.8 (one word 0.4);
-        multi-word entity inside the stem 0.6."""
+        """{entity key: weight}: concept exactly 1.0; multi-word entity inside an option 0.8;
+        multi-word entity inside the stem 0.6. (v1 also took one-word entities in options at 0.4:
+        mostly generic titles such as "Gold", "Recall"; dropped in v2.)"""
         hits = {}
 
         def put(k, w):
@@ -143,12 +147,11 @@ class TreeIndex:
                 hits[k] = w
         for c in concepts:
             put(norm_terms(c), 1.0)
-        for src, w, single in [(" ".join(options), 0.8, True), (stem, 0.6, False)]:
+        for src, w in [(" ".join(options), 0.8), (stem, 0.6)]:
             toks = norm_terms(src).split()
-            for n in range(1, min(5, self.max_ent_words) + 1):
+            for n in range(2, min(5, self.max_ent_words) + 1):
                 for i in range(len(toks) - n + 1):
-                    if n > 1 or single:
-                        put(" ".join(toks[i:i + n]), w if n > 1 else 0.5 * w)
+                    put(" ".join(toks[i:i + n]), w)
         return hits
 
     def graph_scores(self, hits, domain):
@@ -205,7 +208,8 @@ class BookRetriever:
         for g in top:
             ix, i = loc(g)
             sec_vals.setdefault((int(owner[g]), int(ix.sec[i])), []).append(float(text[g]))
-        sec_score = {s: max(v) + 0.3 * float(np.mean(sorted(v, reverse=True)[:3])) for s, v in sec_vals.items()}
+        sec_fn = lambda v: max(v) + 0.3 * float(np.mean(sorted(v, reverse=True)[:3])) if v else 0.0  # noqa: E731
+        sec_score = {s: sec_fn(v) for s, v in sec_vals.items()}
         hi = max(sec_score.values())
         top_secs = sorted(sec_score, key=sec_score.get, reverse=True)[:p.SECTION_POOL]
 
@@ -223,9 +227,13 @@ class BookRetriever:
                               for k, w in sorted(hits.items(), key=lambda kv: -kv[1])[:6]})
         pool |= set(sorted(graph, key=graph.get, reverse=True)[:p.GRAPH_POOL])
 
-        def structure(g):
+        def structure(g):                             # support from the section's other chunks, or graph
             ix, i = loc(g)
-            return max(sec_score.get((int(owner[g]), int(ix.sec[i])), 0.0) / hi, graph.get(g, 0.0))
+            vals = list(sec_vals.get((int(owner[g]), int(ix.sec[i])), []))
+            if g in top_set:
+                vals.remove(float(text[g]))
+            return max(sec_fn(vals) / hi, graph.get(g, 0.0))
+        top_set = {int(g) for g in top}
         cands = {g: (structure(g), float(text[g])) for g in pool}
 
         # Skyline, then fill by combined score
