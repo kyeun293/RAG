@@ -1,0 +1,68 @@
+=== cut3 t 2026-12-06T19:13:09+09:00
+161/170 labeled (errors 0)
+  all         n=161  any decisive  34.2%  any on-topic  57.8%
+  business    n= 18  any decisive  22.2%  any on-topic  38.9%
+  history     n= 27  any decisive  48.1%  any on-topic  70.4%
+  law         n= 65  any decisive  35.4%  any on-topic  60.0%
+  philosophy  n= 34  any decisive  23.5%  any on-topic  58.8%
+  psychology  n= 17  any decisive  41.2%  any on-topic  47.1%
+  G wrong     n= 85  any decisive  31.8%
+  decisive passages by KB: {'textbooks': 73}
+=== cut3 tw 2026-12-06T19:13:56+09:00
+163/170 labeled (errors 0)
+  all         n=163  any decisive  51.5%  any on-topic  66.9%
+  business    n= 16  any decisive  37.5%  any on-topic  50.0%
+  history     n= 29  any decisive  48.3%  any on-topic  58.6%
+  law         n= 66  any decisive  63.6%  any on-topic  81.8%
+  philosophy  n= 35  any decisive  37.1%  any on-topic  54.3%
+  psychology  n= 17  any decisive  52.9%  any on-topic  64.7%
+  G wrong     n= 86  any decisive  43.0%
+  decisive passages by KB: {'wiki': 57, 'textbooks': 57}
+=== cut3 tw_v2 2026-12-06T19:17:17+09:00
+165/170 labeled (errors 0)
+  all         n=165  any decisive  36.4%  any on-topic  60.6%
+  business    n= 18  any decisive  11.1%  any on-topic  55.6%
+  history     n= 28  any decisive  35.7%  any on-topic  60.7%
+  law         n= 68  any decisive  48.5%  any on-topic  63.2%
+  philosophy  n= 36  any decisive  25.0%  any on-topic  58.3%
+  psychology  n= 15  any decisive  40.0%  any on-topic  60.0%
+  G wrong     n= 84  any decisive  29.8%
+  decisive passages by KB: {'wiki': 31, 'textbooks': 36}
+=== cut3 B1 control 2026-12-06T19:20:18+09:00
+170/170 labeled (errors 0)
+  all         n=170  any decisive  30.6%  any on-topic  62.9%
+  business    n= 19  any decisive   0.0%  any on-topic  52.6%
+  history     n= 29  any decisive  31.0%  any on-topic  55.2%
+  law         n= 68  any decisive  41.2%  any on-topic  73.5%
+  philosophy  n= 37  any decisive  24.3%  any on-topic  59.5%
+  psychology  n= 17  any decisive  35.3%  any on-topic  52.9%
+  G wrong     n= 89  any decisive  25.8%
+  decisive passages by KB: {'wiki': 40, 'textbooks': 38}
+=== dev150 t 2026-12-06T19:23:10+09:00
+140/150 labeled (errors 1)
+  all         n=140  any decisive  42.9%  any on-topic  61.4%
+  business    n= 29  any decisive  37.9%  any on-topic  55.2%
+  history     n= 30  any decisive  53.3%  any on-topic  70.0%
+  law         n= 28  any decisive  42.9%  any on-topic  60.7%
+  philosophy  n= 23  any decisive  39.1%  any on-topic  60.9%
+  psychology  n= 30  any decisive  40.0%  any on-topic  60.0%
+  decisive passages by KB: {'textbooks': 95}
+=== dev150 tw 2026-12-06T19:26:31+09:00
+144/150 labeled (errors 0)
+  all         n=144  any decisive  58.3%  any on-topic  72.9%
+  business    n= 30  any decisive  43.3%  any on-topic  50.0%
+  history     n= 29  any decisive  51.7%  any on-topic  72.4%
+  law         n= 28  any decisive  78.6%  any on-topic  92.9%
+  philosophy  n= 28  any decisive  50.0%  any on-topic  67.9%
+  psychology  n= 29  any decisive  69.0%  any on-topic  82.8%
+  decisive passages by KB: {'textbooks': 62, 'wiki': 70}
+=== dev150 tw_v2 2026-12-06T19:28:24+09:00
+145/150 labeled (errors 0)
+  all         n=145  any decisive  49.0%  any on-topic  71.7%
+  business    n= 30  any decisive  40.0%  any on-topic  63.3%
+  history     n= 28  any decisive  46.4%  any on-topic  78.6%
+  law         n= 29  any decisive  55.2%  any on-topic  79.3%
+  philosophy  n= 28  any decisive  28.6%  any on-topic  57.1%
+  psychology  n= 30  any decisive  73.3%  any on-topic  80.0%
+  decisive passages by KB: {'textbooks': 43, 'wiki': 38}
+=== end 2026-12-06T19:29:25+09:00

@@ -1,0 +1,19 @@
+=== salvage tw 2026-12-06T19:13:56+09:00
+297 questions to salvage (0 already done)
+Saved to logs/bookrag_tw_re-low_salvnoctx_dev.salvage_all.jsonl
+B0 vote (T=1.0, none): 67.2%  (500 q)
+bookrag_tw_re-low_salvnoctx_dev.jsonl: 500 q, truncated 730/1500, errors 0
+  plain     58.4%  vs B0 vote +30/-74 p=0.000  calls mean 3.00 max 3  | busi 71.3 hist 47.9 law 38.6 phil 57.4 psyc 76.2
+  combined salvage: 297 questions (needed 297)
+  all-rep   69.8%  vs B0 vote +47/-34 p=0.182  calls mean 3.59 max 4  | busi 85.1 hist 62.5 law 58.4 phil 64.4 psyc 78.2
+  all-one   70.2%  vs B0 vote +50/-35 p=0.128  calls mean 3.59 max 4  | busi 85.1 hist 63.5 law 57.4 phil 64.4 psyc 80.2
+=== salvage tw_v2 2026-12-06T19:20:23+09:00
+289 questions to salvage (0 already done)
+Saved to logs/bookrag_tw_v2_re-low_salvnoctx_dev.salvage_all.jsonl
+B0 vote (T=1.0, none): 67.2%  (500 q)
+bookrag_tw_v2_re-low_salvnoctx_dev.jsonl: 500 q, truncated 709/1500, errors 0
+  plain     59.8%  vs B0 vote +35/-72 p=0.000  calls mean 3.00 max 3  | busi 72.3 hist 49.0 law 39.6 phil 60.4 psyc 77.2
+  combined salvage: 289 questions (needed 289)
+  all-rep   70.8%  vs B0 vote +52/-34 p=0.066  calls mean 3.58 max 4  | busi 86.1 hist 60.4 law 60.4 phil 68.3 psyc 78.2
+  all-one   71.8%  vs B0 vote +53/-30 p=0.015  calls mean 3.58 max 4  | busi 87.1 hist 61.5 law 63.4 phil 67.3 psyc 79.2
+=== end 2026-12-06T19:26:22+09:00

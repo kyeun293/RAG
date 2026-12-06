@@ -10,6 +10,95 @@ salvage, analysis).
 - dev/test split `../mmlu_improved/splits/split.csv`. **Everything below is dev 500. Test has not been used.**
 - Status (12/06): v1 and v2 run on dev. **No final system chosen.**
 
+## 0. 사용법 (팀원용)
+
+BookRAG v2(지금 코드)를 실행하거나 그 위에 다른 RAG 기법을 붙일 때 읽는 절이다. 1절부터는 실험 기록이다.
+
+### 0.1 준비
+
+- 브랜치 `wiseji`. 이 폴더(`base_taein/mmlu_bookrag/`)가 BookRAG이고, 지금 코드는 **v2**다
+  (v1은 커밋 `a2cffa7`, 차이는 1.2절).
+- 전처리 결과(트리, 청크, 임베딩, BM25, 엔티티 그래프)는 git에 없다. Drive
+  `NLP_RAG_Project/kb/mmlu_bookrag_v2_preprocessed/`(3.5GB)에서 받아 `index/`, `data/`를 이 폴더에 그대로 둔다.
+  받은 폴더에서 `sha256sum -c SHA256SUMS`로 확인한다. 실행에는 `index/`만 필요하고 `data/`는 인덱스를 다시 만들 때 쓴다.
+  임베딩을 다시 하면 교재 약 1시간, Wiki 약 5시간이 걸린다.
+- Python 3.10, numpy, scipy, pandas, openai (만든 환경: numpy 2.2.6, scipy 1.15.3, pandas 2.3.3, openai 3.51.0).
+- API 키: 환경변수 `UPSTAGE_API_KEY` 또는 `base_taein/.env` 한 줄(`UPSTAGE_API_KEY=...`). `base_taein/llm.py`가 읽는다.
+- Wiki 벡터(2.0GB)는 memory-map으로 읽고 문항마다 전체와 내적한다. 여유 RAM이 3GB 정도 없으면 느려진다.
+
+### 0.2 실행 (dev 기준, 모든 명령은 이 폴더에서)
+
+```bash
+# 1) Formulator(LLM 1회) + BookRAG 검색 → 문항별 검색 결과 로그
+python run_retrieve.py --kbs textbooks wiki --split dev --output logs/retr_mine.jsonl
+# 2) 답변: reasoning low 3회 (T=1.0), 검색 결과를 context로
+python ../mmlu_rag2/run_gen.py --split dev --n 3 --temperature 1.0 --reasoning-effort low \
+    --hits-from logs/retr_mine.jsonl --output results/mine.csv --log-dir logs
+# 3) 4096 토큰에서 잘린 샘플을 한 번에 이어 답하기(salvage, LLM 1회)
+python ../mmlu_rag2/salvage.py --combined --log logs/mine.jsonl --temperature 1.0
+# 4) 채점: 정답은 여기서만 읽는다. dev B0 다수결과 대응 비교
+python ../mmlu_rag2/analyze.py logs/mine.jsonl
+```
+
+- 문항당 LLM 호출: Formulator 1 + 답변 3 + salvage 1 = 최대 5회(명세서 한도). 임베딩은 세지 않는다.
+- 결과는 4)의 `all-one` 줄을 본다(salvage 답을 한 표로 세는 투표). v2의 dev 결과는 70.8%이고, 검색 없는 같은
+  설정(G)은 74.6%다(1.2절). **3)의 salvage까지 반영한 최종 답 CSV를 만드는 스크립트는 아직 없다.**
+  2)의 `results/mine.csv`는 salvage 전 다수결이다.
+- 2)의 로그 이름은 `--output`의 파일 이름을 따른다(`results/mine.csv` → `logs/mine.jsonl`).
+- `--limit 2`를 붙이면 앞 2문항만 돈다(이 순서로 2문항 실행 확인, 12/06). `--resume`으로 중단된 실행을 이어간다.
+- dev 500문항의 v2 검색 결과는 `logs/retr_bookrag_tw_v2_dev.jsonl`에 이미 있다. 검색을 바꾸지 않는다면 1)을 건너뛰고 2)부터 해도 된다.
+- 교재만 쓰려면 1)에서 `--kbs textbooks`.
+- 기록에 쓴 실제 실행 스크립트는 `logs/run_g_tw_v2_dev.sh`다(경로가 wiseji 환경으로 고정되어 있음).
+- test 1,477문항은 최종 보고에 한 번만 쓰기로 했다(`--split test`). 설정 조정은 dev에서 한다.
+
+### 0.3 기법을 붙일 수 있는 지점
+
+1. **검색 단계** (`bookrag_retriever.py`)
+   ```python
+   from bookrag_retriever import BookRetriever
+   r = BookRetriever(["textbooks", "wiki"])
+   plan, raw, attempts = r.formulate(prompt)   # LLM 1회: {domain, concepts, queries, parsed}
+   hits, trace = r.retrieve(prompt, plan)       # LLM 없음: context 청크 목록(최대 3개, 3,000자)
+   ```
+   설정(가중치, 후보 수, context 크기)은 `bookrag_config.py`에 있다.
+2. **검색 결과 로그를 가공하는 단계**. 2)의 `--hits-from`은 한 줄에 `{"question_id", "retrieved": [...]}`인 jsonl을
+   읽는다. `retrieved`의 각 원소는 `kb, chunk_id, doc_id, char_start, score, text` 키가 필요하다(`char_start`는 None 가능,
+   `text`가 context에 그대로 들어간다). 재정렬, 압축, 필터링 등은 `logs/retr_bookrag_tw_v2_dev.jsonl`을 읽어 이 형식으로
+   다시 쓰면 2)~4)를 그대로 쓸 수 있다.
+3. **호출 예산**. 기법이 LLM을 1회 더 쓰면 2)의 `--n`을 2로 줄여야 5회 안에 든다(1 + 1 + 2 + salvage 1).
+   이 경우 비교 기준도 같은 샘플 수의 실행이어야 한다.
+
+### 0.4 이미 해 본 것 (dev 500, 답변은 모두 위 2)~4) 설정)
+
+| 실행 | all-one |
+|---|---:|
+| 검색 없음 (G) | 74.6% |
+| BookRAG v2 | 70.8% |
+| v2 + HyDE (Formulator가 가상 문단도 생성, 검색 query로만 사용) | 70.0% |
+| v2 + 문장 압축 (LLM 없이 질문과 가까운 문장만 1,500자) | 72.6% |
+| v2 + CRAG (LLM이 청크를 판정해 결정적 문장만 남김, 답변 2회) | 70.6% (같은 2회 검색 없음 73.8%) |
+
+- HyDE, 압축, CRAG는 wiseji의 별도 폴더 `mmlu_bookrag_plus/`에서 실험했다(12/06 기준 GitHub에 없음).
+- 지금까지 검색 근거를 넣은 구성은 모두 검색 없는 G보다 낮거나 비슷하다. 원인 진단은 1.5절, 알려진 약점은 4절에 있다.
+  - 특히 OpenStax가 아닌 교재 24개 문서(doc_id가 L·PS·B·PH·H로 시작)는 엔티티 링크가 없어 그래프 점수가 항상 0이다.
+- dev 500에서 두 실행의 차이 95% 신뢰구간 반폭은 ±3~4%p다. 1~2%p 차이는 실행 간 변동과 구분하기 어렵다.
+
+### 0.5 필요한 코드와 무시해도 되는 코드
+
+| 폴더 | 실행에 쓰는 파일 |
+|---|---|
+| `mmlu_bookrag/` | `bookrag_config.py`, `bookrag_retriever.py`, `build_aux.py`, `build_tree_index.py`(breadcrumb만), `run_retrieve.py` |
+| `mmlu_rag2/` | `run_gen.py`, `salvage.py`, `option_compare.py`(import됨), `analyze.py` |
+| `mmlu_improved/` | `run_vote.py`, `splits/split.csv`, `logs/b0_vote_t10_dev.jsonl`(analyze의 비교 기준) |
+| `mmlu_b1/` | `config.py`(모델, prompt), `build_index.py`(임베딩·재시도), `run.py`(B1 메시지 형식) |
+| `base_taein/` | `llm.py`, `utils.py`(답 파싱), `retriever.py`, `data/mmlu_pro_subset.csv` |
+
+- `mmlu_b1/index/`(B1 인덱스, 약 4.7GB)는 필요 없다.
+- 인덱스를 다시 만들 때만: `tree_extract.py`, `build_tree_index.py`, `build_aux.py`. 원본 코퍼스가 필요하고 경로는
+  `mmlu_b1/config.py`의 `B1_CORPUS_DIR` 등 환경변수로 바꾼다.
+- 그 밖의 `mmlu_improved/*_vote.py`, `mmlu_rag2/`의 `evidence.py`, `hyde_topk.py`, `doc_harm.py`, `retrieve_variants.py`,
+  `src_breakdown.py`는 실험 기록용이라 실행에 필요 없다.
+
 ## 1. Results (dev 500)
 
 Paired comparisons: exact McNemar on the same 500 questions ("+a/−b" = questions only the
@@ -87,7 +176,73 @@ Formulator: unparsed 0 of 500; domain null for 24–27 questions. Entities match
 - The 13-question check of the original plan was replaced by a smoke test on a 4,096-chunk test index.
 - v2 was not run with the none vote.
 
+### 1.5 Diagnosis: evidence found vs evidence used (12/06, `logs/run_d1_dev.sh`, `logs/run_salv_noctx_dev.sh`)
+
+D1 evidence rate (`../mmlu_rag2/evidence.py` unchanged; analysis only, the judge sees the gold answer;
+share of questions with at least one passage labelled 2). B1 on the 170 was judged again in the same
+session as a control. Unlabelled questions (label count ≠ passage count; the judge prompt shows five
+slots) are left out: 5–9 of 170, 5–10 of 150.
+
+| retrieval | passages / chars | 170 all-cut | on G-wrong | dev 150 |
+|---|---|---:|---:|---:|
+| B1-TW (control rerun / earlier) | 5 / ~2.5k | 30.6 / 30.6% | 25.8 / 27.0% | – / 46.7% |
+| HyDE (`../mmlu_rag2`, two judgments) | 5 / ~2.5k | 45.0 / 37.6% | 43.2 / 33.7% | – |
+| BookRAG-T v1 | 6 / 6.7k | 34.2% | 31.8% | 42.9% |
+| BookRAG-TW v1 | 6 / 6.2k | 51.5% | 43.0% | 58.3% |
+| BookRAG-TW v2 | 3 / 3.0k | 36.4% | 29.8% | 49.0% |
+
+BookRAG-TW v1 has the highest rate measured so far, but with 2.5× the text of B1 / HyDE, so the
+rates are not equal-budget comparisons.
+
+Accuracy on the 170 by D1 label of the BookRAG passages (G = no retrieval, first run / rerun):
+
+| run | decisive passage | n | BookRAG + G | G |
+|---|---|---:|---:|---:|
+| v1 TW | yes | 84 | 48.8% | 56.0 / 57.1% |
+| v1 TW | no | 79 | 35.4% | 38.0 / 45.6% |
+| v2 TW | yes | 60 | 61.7% | 58.3 / 66.7% |
+| v2 TW | no | 105 | 40.0% | 43.8 / 45.7% |
+
+Paired tests on these subsets (12/06, recomputed with the all-one vote of `../mmlu_rag2/analyze.py`;
+"+a/−b" = BookRAG + G only / G only):
+
+| run | decisive passage | vs G first | vs G rerun | G first vs rerun |
+|---|---|---|---|---|
+| v1 TW | yes | +8/−14, p=0.29 | +6/−13, p=0.17 | +4/−5, p=1.00 |
+| v1 TW | no | +9/−11, p=0.82 | +5/−13, p=0.10 | +2/−8, p=0.11 |
+| v2 TW | yes | +9/−7, p=0.80 | +4/−7, p=0.55 | +2/−7, p=0.18 |
+| v2 TW | no | +12/−16, p=0.57 | +14/−20, p=0.39 | +4/−6, p=0.75 |
+
+Same split on dev 150 (D1 labels of `logs/d1_bookrag_tw*_dev150.jsonl`): v1 decisive 84 q, 79.8% vs
+G 79.8 / 83.3% (p=1.00 / 0.58); none 60 q, 61.7% vs 66.7 / 65.0%. v2 decisive 71 q, 78.9% vs 78.9 /
+81.7%; none 74 q, 70.3% vs 68.9 / 68.9% (all p≥0.5).
+
+Notes on the 170: the set is defined by G's own samples being all cut off, so it is not symmetric
+between the runs. On it, BookRAG-TW + G has fewer all-cut questions (v1 decisive: 64 vs 84) and a
+higher accuracy before salvage (v1 decisive 31.0% vs G 19.0%; v2 decisive 46.7% vs 21.7%). The salvage
+rerun alone moves G by up to 7.6%p on these subsets.
+
+Passages only in the reasoning calls, salvage without passages (same reasoning samples, calls unchanged):
+v1 70.2% (= with passages in salvage, +6/−6), v2 71.8% (+1.0%p vs 70.8%, +13/−8, p=0.38). Against G:
+v1 −4.4 / −5.8%p (p=0.010 / 0.001), v2 −2.8 / −4.2%p (p=0.11 / 0.015). Before salvage ("plain"):
+v1 58.4%, v2 59.8% vs G 62.6% (on all 500: v1 +28/−49, p=0.022; v2 +32/−46, p=0.14).
+
+Questions G got right in both runs but BookRAG-TW + G got wrong: v1 44, v2 42 (28 in both); 28–29 of
+them had all three reasoning samples cut off in the BookRAG run. The reverse: v1 20, v2 18.
+Inspected law / philosophy losses (15): mostly passages on the topic without the deciding fact
+(e.g. general utilitarianism for a Ross question, Rawls for an Ashford question).
+
 ## 2. Judgment (tentative, not verified)
+
+- (12/06, 1.5, revised the same day) Whether the loss comes from finding or from using the passages
+  is not settled by these data. The first reading ("even with a decisive passage it is below G") does
+  not hold up: v1 −7.2%p on 84 questions is not significant (p=0.17–0.29), v2 and dev 150 show no
+  difference, the salvage rerun alone moves G by a similar amount, the 170 are selected on G's
+  truncation, and D1 labels are lenient and unstable. What holds: BookRAG + G is below G on all 500
+  (p=0.001–0.03), and for v1 already before salvage (p=0.022; v2 p=0.14). Taking the passages out of
+  the salvage call did not change accuracy, which does not rule out a small effect. Changing how
+  passages enter the reasoning calls and improving retrieval (e.g. entity links for the non-OpenStax
+  textbooks) remain equally open candidates.
 
 - Neither answer setting nor either retrieval version gained from BookRAG passages on dev. This
   matches the earlier retrieval variants in `../mmlu_rag2/` (no gain over the matching run without
@@ -172,6 +327,7 @@ Answer generation reuses `../mmlu_rag2/run_gen.py` (`--hits-from`, B1 prompt for
 | `run_retrieve.py --kbs ... --split dev --output ... [--plans-from LOG]` | Formulator + retrieval log |
 | `logs/run_overnight.sh` | index builds → v1 T / TW retrieval → none vote |
 | `logs/run_g_tw_dev.sh`, `logs/run_g_tw_v2_dev.sh` | v1 / v2 TW retrieval → G |
+| `logs/run_d1_dev.sh`, `logs/run_salv_noctx_dev.sh` | D1 of BookRAG retrieval; salvage without passages |
 
 Each run writes `*.meta.json` with the git commit and settings. Results: `results/*.csv`;
 logs: `logs/*.jsonl`. Paired tests: `../mmlu_b1/compare.py` (none vote, with a gold file restricted
