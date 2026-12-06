@@ -10,94 +10,58 @@ salvage, analysis).
 - dev/test split `../mmlu_improved/splits/split.csv`. **Everything below is dev 500. Test has not been used.**
 - Status (12/06): v1 and v2 run on dev. **No final system chosen.**
 
-## 0. 사용법 (팀원용)
+## 0. 전처리 결과 사용법 (팀원용)
 
-BookRAG v2(지금 코드)를 실행하거나 그 위에 다른 RAG 기법을 붙일 때 읽는 절이다. 1절부터는 실험 기록이다.
+BookRAG의 전처리 결과(트리, 엔티티 그래프, 청크·임베딩, BM25)를 가져다 쓸 때 읽는 절이다.
+1절부터는 wiseji의 실험 기록이고, 그 안의 검색·답변 설정은 wiseji의 설계다(최종 시스템은 정해지지 않았다).
 
-### 0.1 준비
+### 0.1 받기
 
-- 브랜치 `wiseji`. 이 폴더(`base_taein/mmlu_bookrag/`)가 BookRAG이고, 지금 코드는 **v2**다
-  (v1은 커밋 `a2cffa7`, 차이는 1.2절).
-- 전처리 결과(트리, 청크, 임베딩, BM25, 엔티티 그래프)는 git에 없다. Drive
-  `NLP_RAG_Project/kb/mmlu_bookrag_v2_preprocessed/`(3.5GB)에서 받아 `index/`, `data/`를 이 폴더에 그대로 둔다.
-  받은 폴더에서 `sha256sum -c SHA256SUMS`로 확인한다. 실행에는 `index/`만 필요하고 `data/`는 인덱스를 다시 만들 때 쓴다.
-  임베딩을 다시 하면 교재 약 1시간, Wiki 약 5시간이 걸린다.
-- Python 3.10, numpy, scipy, pandas, openai (만든 환경: numpy 2.2.6, scipy 1.15.3, pandas 2.3.3, openai 3.51.0).
-- API 키: 환경변수 `UPSTAGE_API_KEY` 또는 `base_taein/.env` 한 줄(`UPSTAGE_API_KEY=...`). `base_taein/llm.py`가 읽는다.
-- Wiki 벡터(2.0GB)는 memory-map으로 읽고 문항마다 전체와 내적한다. 여유 RAM이 3GB 정도 없으면 느려진다.
+- Drive `NLP_RAG_Project/kb/mmlu_bookrag_v2_preprocessed/`(3.5GB)의 `index/`, `data/`를 이 폴더(`base_taein/mmlu_bookrag/`)에
+  그대로 둔다. 받은 폴더에서 `sha256sum -c SHA256SUMS`로 확인한다. git에는 없다(gitignore).
+- `index/`를 다시 만들면 임베딩에 교재 약 1시간, Wiki 약 5시간이 걸린다. `data/`는 인덱스를 다시 만들 때의 입력이다.
 
-### 0.2 실행 (dev 기준, 모든 명령은 이 폴더에서)
+### 0.2 구조와 파일 형식 (`<kb>` = `textbooks` 또는 `wiki`)
 
-```bash
-# 1) Formulator(LLM 1회) + BookRAG 검색 → 문항별 검색 결과 로그
-python run_retrieve.py --kbs textbooks wiki --split dev --output logs/retr_mine.jsonl
-# 2) 답변: reasoning low 3회 (T=1.0), 검색 결과를 context로
-python ../mmlu_rag2/run_gen.py --split dev --n 3 --temperature 1.0 --reasoning-effort low \
-    --hits-from logs/retr_mine.jsonl --output results/mine.csv --log-dir logs
-# 3) 4096 토큰에서 잘린 샘플을 한 번에 이어 답하기(salvage, LLM 1회)
-python ../mmlu_rag2/salvage.py --combined --log logs/mine.jsonl --temperature 1.0
-# 4) 채점: 정답은 여기서만 읽는다. dev B0 다수결과 대응 비교
-python ../mmlu_rag2/analyze.py logs/mine.jsonl
+| 파일 | 형식 |
+|---|---|
+| `data/sections_<kb>.jsonl` | **트리.** 한 줄이 한 섹션: `{doc_id, kb, domain(교재) / domains(Wiki), doc_title, seq, path, text}`. `seq`는 문서 안 순서, `path`는 루트부터의 제목 목록이다. 부모·자식 ID는 따로 없고 `path`의 접두어로 계층을 안다. |
+| `index/<kb>/chunks.jsonl` | **트리의 잎(청크).** `{chunk_id, doc_id, sec, path, part, text}`. `chunk_id`는 `vectors.npy`의 행 번호다. 200자 미만 섹션은 다음 섹션에 합쳤고, `sec`는 합친 뒤의 섹션 번호다(KB 전체에서 0부터, `sections`의 `seq`와 다름). 같은 `sec`의 청크는 한 섹션을 1,200자 이하로 나눈 조각이고 `part` 순서다. |
+| `index/<kb>/docs.jsonl` | `{doc_id, kb, doc_title, domain / domains}` |
+| `index/<kb>/entities.json` | **엔티티 그래프.** `{"links": {엔티티 키: [chunk_id, ...]}, "surface": {키: 원래 표기}}`. 엔티티 → 청크 링크만 있고 엔티티끼리의 간선은 없다. 섹션 안의 이웃 청크는 `sec`로 찾는다. |
+| `index/<kb>/vectors.npy` | float32 `[청크 수, 1024]`, L2 정규화. 입력은 `breadcrumb + 줄바꿈 + 본문`(breadcrumb = `문서 제목 > path...`), 모델 `solar-embedding-2-passage`. query는 `solar-embedding-2-query`로 임베딩한다. |
+| `index/<kb>/bm25.npz`, `bm25_vocab.json` | scipy sparse 행렬 `[청크, 단어]`(BM25 가중치, k1 1.2, b 0.75, breadcrumb+본문). `bm25_vocab.json`은 `{단어: 열 번호}`. |
+| `index/<kb>/build_meta.json` | 구축 설정, 입력 SHA-256, 청크 수, 완료 시각 |
+
+엔티티 그래프는 LLM 없이 원본에 이미 표시된 구조로 만들었다(`build_aux.py` 첫 주석).
+- OpenStax: `<span data-type="term">` 용어 → 그 책에서 처음 나오는 청크와 Key Terms 청크
+- Wikipedia: 문서 제목 → 그 문서의 첫 청크
+- **OpenStax가 아닌 교재 24개 문서(doc_id가 L·PS·B·PH·H로 시작)는 링크가 없다.**
+- 키는 `build_aux.norm_terms`로 정규화했다(소문자, 불용어 제거, 간단한 복수형 제거).
+- 규모: 교재 키 17,268개·링크 32,227개, Wiki 키 21,196개·링크 21,755개.
+
+청크 수는 교재 76,504개(48개 문서), Wiki 514,594개(22,068개 문서)다. 트리 텍스트는 B1(`../mmlu_b1/`) 추출 텍스트와
+문서별로 같다(`data/tree_report_<kb>.json`의 `text_equals_b1`).
+
+### 0.3 불러오기
+
+파일은 json, numpy, scipy로 바로 읽을 수 있다. 이 폴더의 코드로 읽으려면:
+
+```python
+from bookrag_retriever import TreeIndex
+ix = TreeIndex("textbooks")   # index/textbooks/ (API 호출 없음)
+# ix.chunks, ix.docs, ix.vectors (memory-map), ix.sec_chunks {sec: [chunk_id]},
+# ix.links, ix.surface (엔티티 그래프), ix.bm25, ix.vocab
 ```
 
-- 문항당 LLM 호출: Formulator 1 + 답변 3 + salvage 1 = 최대 5회(명세서 한도). 임베딩은 세지 않는다.
-- 결과는 4)의 `all-one` 줄을 본다(salvage 답을 한 표로 세는 투표). v2의 dev 결과는 70.8%이고, 검색 없는 같은
-  설정(G)은 74.6%다(1.2절). **3)의 salvage까지 반영한 최종 답 CSV를 만드는 스크립트는 아직 없다.**
-  2)의 `results/mine.csv`는 salvage 전 다수결이다.
-- 2)의 로그 이름은 `--output`의 파일 이름을 따른다(`results/mine.csv` → `logs/mine.jsonl`).
-- `--limit 2`를 붙이면 앞 2문항만 돈다(이 순서로 2문항 실행 확인, 12/06). `--resume`으로 중단된 실행을 이어간다.
-- dev 500문항의 v2 검색 결과는 `logs/retr_bookrag_tw_v2_dev.jsonl`에 이미 있다. 검색을 바꾸지 않는다면 1)을 건너뛰고 2)부터 해도 된다.
-- 교재만 쓰려면 1)에서 `--kbs textbooks`.
-- 기록에 쓴 실제 실행 스크립트는 `logs/run_g_tw_v2_dev.sh`다(경로가 wiseji 환경으로 고정되어 있음).
-- test 1,477문항은 최종 보고에 한 번만 쓰기로 했다(`--split test`). 설정 조정은 dev에서 한다.
+이때 필요한 코드는 이 폴더의 `bookrag_config.py`, `bookrag_retriever.py`, `build_aux.py`, `build_tree_index.py`와
+`../mmlu_b1/config.py`, `../mmlu_b1/build_index.py`, `../llm.py`, `../retriever.py`다(numpy, scipy, pandas, openai).
 
-### 0.3 기법을 붙일 수 있는 지점
+### 0.4 참고: wiseji의 검색(v2)
 
-1. **검색 단계** (`bookrag_retriever.py`)
-   ```python
-   from bookrag_retriever import BookRetriever
-   r = BookRetriever(["textbooks", "wiki"])
-   plan, raw, attempts = r.formulate(prompt)   # LLM 1회: {domain, concepts, queries, parsed}
-   hits, trace = r.retrieve(prompt, plan)       # LLM 없음: context 청크 목록(최대 3개, 3,000자)
-   ```
-   설정(가중치, 후보 수, context 크기)은 `bookrag_config.py`에 있다.
-2. **검색 결과 로그를 가공하는 단계**. 2)의 `--hits-from`은 한 줄에 `{"question_id", "retrieved": [...]}`인 jsonl을
-   읽는다. `retrieved`의 각 원소는 `kb, chunk_id, doc_id, char_start, score, text` 키가 필요하다(`char_start`는 None 가능,
-   `text`가 context에 그대로 들어간다). 재정렬, 압축, 필터링 등은 `logs/retr_bookrag_tw_v2_dev.jsonl`을 읽어 이 형식으로
-   다시 쓰면 2)~4)를 그대로 쓸 수 있다.
-3. **호출 예산**. 기법이 LLM을 1회 더 쓰면 2)의 `--n`을 2로 줄여야 5회 안에 든다(1 + 1 + 2 + salvage 1).
-   이 경우 비교 기준도 같은 샘플 수의 실행이어야 한다.
-
-### 0.4 이미 해 본 것 (dev 500, 답변은 모두 위 2)~4) 설정)
-
-| 실행 | all-one |
-|---|---:|
-| 검색 없음 (G) | 74.6% |
-| BookRAG v2 | 70.8% |
-| v2 + HyDE (Formulator가 가상 문단도 생성, 검색 query로만 사용) | 70.0% |
-| v2 + 문장 압축 (LLM 없이 질문과 가까운 문장만 1,500자) | 72.6% |
-| v2 + CRAG (LLM이 청크를 판정해 결정적 문장만 남김, 답변 2회) | 70.6% (같은 2회 검색 없음 73.8%) |
-
-- HyDE, 압축, CRAG는 wiseji의 별도 폴더 `mmlu_bookrag_plus/`에서 실험했다(12/06 기준 GitHub에 없음).
-- 지금까지 검색 근거를 넣은 구성은 모두 검색 없는 G보다 낮거나 비슷하다. 원인 진단은 1.5절, 알려진 약점은 4절에 있다.
-  - 특히 OpenStax가 아닌 교재 24개 문서(doc_id가 L·PS·B·PH·H로 시작)는 엔티티 링크가 없어 그래프 점수가 항상 0이다.
-- dev 500에서 두 실행의 차이 95% 신뢰구간 반폭은 ±3~4%p다. 1~2%p 차이는 실행 간 변동과 구분하기 어렵다.
-
-### 0.5 필요한 코드와 무시해도 되는 코드
-
-| 폴더 | 실행에 쓰는 파일 |
-|---|---|
-| `mmlu_bookrag/` | `bookrag_config.py`, `bookrag_retriever.py`, `build_aux.py`, `build_tree_index.py`(breadcrumb만), `run_retrieve.py` |
-| `mmlu_rag2/` | `run_gen.py`, `salvage.py`, `option_compare.py`(import됨), `analyze.py` |
-| `mmlu_improved/` | `run_vote.py`, `splits/split.csv`, `logs/b0_vote_t10_dev.jsonl`(analyze의 비교 기준) |
-| `mmlu_b1/` | `config.py`(모델, prompt), `build_index.py`(임베딩·재시도), `run.py`(B1 메시지 형식) |
-| `base_taein/` | `llm.py`, `utils.py`(답 파싱), `retriever.py`, `data/mmlu_pro_subset.csv` |
-
-- `mmlu_b1/index/`(B1 인덱스, 약 4.7GB)는 필요 없다.
-- 인덱스를 다시 만들 때만: `tree_extract.py`, `build_tree_index.py`, `build_aux.py`. 원본 코퍼스가 필요하고 경로는
-  `mmlu_b1/config.py`의 `B1_CORPUS_DIR` 등 환경변수로 바꾼다.
-- 그 밖의 `mmlu_improved/*_vote.py`, `mmlu_rag2/`의 `evidence.py`, `hyde_topk.py`, `doc_harm.py`, `retrieve_variants.py`,
-  `src_breakdown.py`는 실험 기록용이라 실행에 필요 없다.
+wiseji가 이 구조를 검색에 쓴 방식(Formulator + dense/BM25 + 섹션 점수 + 엔티티 그래프 + skyline)은 3절에, dev 결과는
+1절에 있다. `python run_retrieve.py --kbs textbooks wiki --split dev --output logs/<이름>.jsonl`로 실행하고(문항당 LLM 1회),
+dev 500문항의 v2 검색 결과는 `logs/retr_bookrag_tw_v2_dev.jsonl`에 있다.
 
 ## 1. Results (dev 500)
 
