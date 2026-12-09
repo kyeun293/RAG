@@ -1,0 +1,8 @@
+500 questions; errors 0; formulator unparsed 1; chunks/q mean 3.00; context chars mean 2981; kb share {'wiki': 597, 'textbooks': 903}
+  business    n= 29  any decisive  24.1%  any on-topic  55.2%
+  history     n= 26  any decisive  30.8%  any on-topic  53.8%
+  law         n= 29  any decisive  58.6%  any on-topic  79.3%
+  philosophy  n= 27  any decisive  33.3%  any on-topic  55.6%
+  psychology  n= 27  any decisive  70.4%  any on-topic  88.9%
+  decisive passages by KB: {'textbooks': 31, 'wiki': 36}
+new 43.5% (n=138), control 45.7% (n=138); paired n=131: 44.3% vs 45.8%, +14/-16, p=0.856 -> C3b PASS

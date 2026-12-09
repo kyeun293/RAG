@@ -1,0 +1,15 @@
+{
+ "started": "2026-12-08T18:42:05+0900",
+ "args": {
+  "input": "/home/airlab/nlp_rag_project/RAG/base_taein/data/mmlu_pro_subset.csv",
+  "split": "dev",
+  "output": "/home/airlab/nlp_rag_project/RAG/base_taein/mmlu_bookrag_c4/logs/front_v4_rerun1_dev.jsonl",
+  "workers": 8,
+  "version": "v4",
+  "reparse": null
+ },
+ "rows": 500,
+ "system": "You prepare retrieval for a multiple-choice exam question. Do NOT answer it. Output JSON only:\n{\"concepts\": [up to 6 key terms, theories, people, cases or events an index would list],\n \"queries\": [up to 3 short search queries for the passages needed to decide between the options],\n \"domain\": \"law\" | \"psychology\" | \"business\" | \"philosophy\" | \"history\"}\n\"domain\" is exactly one of the five words above; if the topic is another field, choose the closest of the five.\n- law: legal rules, doctrines, statutes, court cases, bar-exam fact patterns.\n- psychology: mind and behavior, research methods, therapy, testing, ethics of psychologists.\n- business: management, marketing, accounting, finance, economics, business calculations, business ethics.\n- philosophy: philosophers and their arguments, ethics and moral questions, symbolic logic (PL / predicate logic translations, truth tables, validity), logical fallacies, world religions and sacred texts.\n- history: past events and periods, historical sources, archaeology, prehistory.\nQueries must not name an option letter or say which option is correct.",
+ "system_sha256": "b171d3fbfecbb9e8403df31a2d548913026486a01472629bcbb5339373804220",
+ "model_call": "bookrag_retriever.chat_json (reasoning none, T=0, max_tokens 512, JSON mode)"
+}

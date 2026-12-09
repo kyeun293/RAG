@@ -1,0 +1,23 @@
+=== front v4 rerun 2026-12-08T18:42:05+09:00
+500 questions; errors 0; no domain 6
+== /home/airlab/nlp_rag_project/RAG/base_taein/mmlu_bookrag_c4/logs/front_v4m_rerun1_dev.jsonl  (n=500)
+C1 FAIL: calls {1: 500}, errors 0, unusable 6
+C2 PASS: domain 92.2%; business 95.0%, history 93.8%, law 96.0%, philosophy 88.1%, psychology 88.1%
+C3a FAIL: plans without query 1, leaking queries 0
+misses (source -> predicted): world_religions->history 5, moral_disputes->law 5, stemez-Psychology->business 4, high_school_us_history->law 3, professional_psychology->business 3, professional_law->None 2, high_school_european_history->philosophy 2, jurisprudence->philosophy 2, stemez-Psychology->None 2, business_ethics->philosophy 2, philosophy->history 1, world_religions->law 1, high_school_psychology->None 1, stemez-Business->law 1, high_school_psychology->business 1, management->philosophy 1, marketing->psychology 1, prehistory->None 1, high_school_psychology->philosophy 1
+=== retrieval 2026-12-08T18:46:33+09:00
+mmlupro-4885: ttt dom=law 14.87s
+500 questions; errors 0; formulator unparsed 0; chunks/q mean 3.00; context chars mean 2964; kb share {'textbooks': 886, 'wiki': 614}
+=== D1 new 2026-12-08T18:50:42+09:00
+  history     n= 28  any decisive  35.7%  any on-topic  75.0%
+  law         n= 27  any decisive  59.3%  any on-topic  77.8%
+  philosophy  n= 29  any decisive  34.5%  any on-topic  51.7%
+  psychology  n= 28  any decisive  75.0%  any on-topic  89.3%
+  decisive passages by KB: {'textbooks': 38, 'wiki': 39}
+=== D1 control (current Formulator, v2 retrieval) 2026-12-08T18:53:06+09:00
+  history     n= 27  any decisive  48.1%  any on-topic  70.4%
+  law         n= 30  any decisive  53.3%  any on-topic  76.7%
+  philosophy  n= 24  any decisive  29.2%  any on-topic  58.3%
+  psychology  n= 28  any decisive  67.9%  any on-topic  85.7%
+  decisive passages by KB: {'textbooks': 35, 'wiki': 37}
+=== end 2026-12-08T18:55:56+09:00
