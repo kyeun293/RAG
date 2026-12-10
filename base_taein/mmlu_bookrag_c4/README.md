@@ -234,3 +234,56 @@ Field numbers are about 100 questions each and were not tested.
   format had no parse failure. A3 vs A4 is not significant.
 - Running two evaluators at the same time hit the rate limit once; later parallel evaluator runs
   should use fewer workers.
+
+## 3. Per-option BookRAG evidence and a verifier call (12/10–11, criteria set before implementation)
+
+Both reuse the 3 reasoning samples of the no-retrieval G log (`../mmlu_rag2/logs/g_re-low_vote_t10_dev.jsonl`,
+reasoning low, T=1.0, no context in the reasoning calls), so every run here differs from G only in the 4th
+agent call. Calls per question: front 1 + reasoning 3 + 4th call ≤ 1 = max 5. Comparison runs with the same
+reasoning samples: G (combined salvage) 74.6%, G salvage rerun 76.0%, salvage minimal 76.2%, B1 per-option
+passages in the salvage call 76.6% (`../mmlu_rag2/README.md`).
+
+### 3.1 Experiment E: per-option BookRAG passages in the salvage call
+
+Same as the B1 per-option salvage run (`../mmlu_rag2/salvage.py --combined --option-evidence`, unchanged),
+but the passages come from BookRAG-TW v2 retrieval (`../mmlu_bookrag/bookrag_retriever.py`, unchanged), run
+once per option: prompt = stem + that one option, plan = front v5 run 1 plan with `queries` emptied (the
+prompt itself is the option query); top-2 chunks of the output per option.
+
+Variant choice, rule fixed before the run:
+- (a) keep the front concepts (dense query, BM25 words, entity match); (c) drop them (domain only).
+- Overlap measured on the 296 questions with a combined salvage call (the only questions where the passages
+  are used), against the B1 per-option passages of the same questions: unique-chunk ratio = distinct chunks /
+  (2 × number of options), mean over questions; also share of questions where every option has the same
+  top-1 chunk, and share of chunks already in the A1 question-level context.
+- (a) is used if its unique-chunk ratio is not lower than B1's by 10%p or more (10%p is an arbitrary
+  threshold). Otherwise (c) is retrieved on the same questions and used only if its ratio is higher than
+  (a)'s by 10%p or more.
+- No tuning: one run. Validity: max 5 calls, 0 API errors after resume, salvage parse failures ≤ 1%.
+
+### 3.2 Experiment V: 3-sample vote + 1 verifier / re-answer call
+
+The 4th call sees the question, per-option passages and the 3 earlier attempts (final answer text of
+finished samples, reasoning of cut-off samples), checks for each option whether the passages agree with
+the answer, and gives the final answer (re-answers when they do not agree). Unparsed or cut-off verifier
+output → vote of the finished samples (as G).
+
+Validity (a run failing one is fixed and rerun, not counted as a result): V1 ≤ 5 calls per question;
+V2 0 API errors after resume; V3 verifier parse failures ≤ 1% of its calls; V4 every final response has
+exactly one `[ANSWER]: (X)`.
+
+Combination rules (fixed now, computed offline from one run where the verifier is called on all 500):
+R1 the verifier answer is final; R2 the verifier answer is one vote with the finished samples (all-one);
+R3 the verifier answer is final only when the finished samples are not 3/3 unanimous (otherwise the call is
+not made and the vote stands).
+
+Success (stop tuning): the best rule of a run is higher than both G (74.6%) and the G salvage rerun (76.0%)
+with paired exact McNemar p < 0.05. A success must then be compared with the same verifier without
+passages (needed to attribute any gain to retrieval rather than to the extra check).
+
+Stop without success: 8 verifier runs in total, or 3 runs in a row that do not raise the best accuracy so
+far by ≥ 1.0%p, or 12/11 09:00 KST.
+
+What may change between runs: prompt wording (short and exact), attempt content, passages (none, per-option
+k, re-retrieval for the voted option), reasoning effort of the verifier (none / low). All choices are made
+on dev 500; every run counts toward the number of dev comparisons.
