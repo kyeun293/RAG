@@ -8,7 +8,7 @@ MMLU-Pro only. Each question gets at most 5 LLM calls (retrieval and embedding n
 - **4 agent calls**: the part being designed here.
 
 - dev/test split `../mmlu_improved/splits/split.csv`. Test is not used until the final report.
-- Status (12/10): front call fixed (v5, section 1.4). Agent candidates A1, A2 run on dev (section 2).
+- Status (12/10): front call fixed (v5, section 1.4). Agent candidates A1–A4 run on dev (section 2).
   No final agent chosen.
 - Imported, not modified: `../mmlu_bookrag/` (retrieval, `run_retrieve.py --plans-from`),
   `../mmlu_bookrag_plus/`, `../mmlu_rag2/` (generation, salvage, analysis, D1 judge `evidence.py`),
@@ -163,3 +163,74 @@ Run details:
 - Swapping the old Formulator for front v5 did not change accuracy for either technique (p = 0.76,
   1.00), consistent with the C3b result (D1 not lower).
 - The number of truncated samples is higher with context (732–738 vs 693), as in the earlier BookRAG runs.
+
+### 2.3 CRAG candidates A3, A4 (2 reasoning samples)
+
+Same as CRAG / CRAGk of `../mmlu_bookrag_plus/` (README there), with front v5 plans. The evaluator call
+(`../mmlu_bookrag_plus/crag.py`, reasoning none, T=0, JSON, does not see the answer) labels the 6-chunk
+pool 2 / 1 / 0; the copied deciding sentences of label-2 chunks are the context. Questions with no
+label-2 chunk (or an unparsed evaluator output) get no context and reuse the first 2 samples of the
+no-retrieval G log (same B0 messages, `../mmlu_bookrag_plus/make_log.py`). Then 1 combined salvage call.
+Calls per question: front 1 + evaluator 1 + reasoning 2 + salvage ≤ 1 = max 5.
+
+| run | evaluator output format | pool | script |
+|---|---|---|---|
+| A3 | list (`crag.py`, as CRAG) | `logs/retr_front_v5_plus_tw_dev.jsonl` (front v5 plans, no HyDE passage; same pool as A2) | `logs/run_crag_front_v5_tw_dev.sh` |
+| A4 | keyed per passage (`crag.py --keyed`, as CRAGk) | same | same |
+
+Difference from the earlier CRAG / CRAGk: those pools came from the old Formulator plans **plus the HyDE
+passage** as an extra query; here there is no HyDE passage. So A3 vs CRAG and A4 vs CRAGk change two
+things (plans, HyDE).
+
+Run 12/10 at commit `ac0169b3` (code unchanged), A3 and A4 at the same time.
+Rerun of 1 question: in A4 the evaluator call for `mmlupro-1796` failed with 429 after all retries
+(the two evaluators ran at the same time) and the question was first treated as "no context". The
+evaluator was called again for that question only (labels `[0,0,0,0,2,0]`), then its 2 reasoning
+samples (`run_gen.py --resume`, the other 394 skipped) and its salvage call. Its result did not change
+(correct before and after: both times 2 truncated samples, salvage E = gold). Files before the fix:
+`*.before_fix1796`; rerun outputs: `logs/fix1796_*`, `logs/fix1796.out`. The evaluator record carries a
+`rerun` field. `logs/cragk_front_v5_strips_re-low_n2_dev.meta.json` was rewritten by the resume run
+(original in `.before_fix1796`).
+
+#### Results (objective)
+
+Evaluator (500 questions; A4 after the fix):
+
+| run | with context (label 2) | no context | unparsed | API errors | label-2 chunks / q | quotes not found (chunk kept whole) | context chars / q |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A3 | 398 | 102 | 57 | 0 | 2.44 | 21 / 972 | 1,218 |
+| A4 | 395 | 105 | 0 | 0 | 1.95 | 28 / 772 | 1,082 |
+| CRAG (old plans + HyDE) | 398 | 102 | 68 | 0 | 2.47 | 26 / 982 | 1,213 |
+| CRAGk (old plans + HyDE) | 391 | 109 | 0 | 0 | 1.99 | 21 / 778 | 1,075 |
+
+A4 numbers before the fix: 394 with context, 1 API error. "Chars" counts questions with context only.
+
+Accuracy (`../mmlu_bookrag_plus/compare_runs.py`, all-one; G2 = first 2 samples of the no-retrieval G
++ combined salvage, `../mmlu_bookrag_plus/logs/g2_dev.jsonl`). Output: `logs/compare_crag_front_v5.out`.
+
+| run | acc | truncated / 1,000 | both cut | salvage | calls mean / max | busi | hist | law | phil | psyc |
+|---|---:|---:|---:|---:|---|---:|---:|---:|---:|---:|
+| G2 | 73.8% | 461 | 188 | 273/273 | 2.55 / 3 | 87.1 | 62.5 | 67.3 | 73.3 | 78.2 |
+| CRAG | 70.6% | 461 | 197 | 264/264 | 4.53 / 5 | 88.1 | 64.6 | 60.4 | 65.3 | 74.3 |
+| CRAGk | 71.6% | 460 | 190 | 270/270 | 4.54 / 5 | 89.1 | 62.5 | 62.4 | 66.3 | 77.2 |
+| **A3** | 68.8% | 473 | 195 | 278/278 | 4.56 / 5 | 84.2 | 62.5 | 61.4 | 62.4 | 73.3 |
+| **A4** | 71.2% | 452 | 191 | 261/261 | 4.52 / 5 | 84.2 | 67.7 | 58.4 | 67.3 | 78.2 |
+
+| pair | diff | wins / losses | p |
+|---|---:|---:|---:|
+| A3 vs G2 | −5.0%p | +18 / −43 | 0.002 |
+| A4 vs G2 | −2.6%p | +29 / −42 | 0.154 |
+| A3 vs CRAG | −1.8%p | +18 / −27 | 0.233 |
+| A4 vs CRAGk | −0.4%p | +24 / −26 | 0.888 |
+| A4 vs A3 | +2.4%p | +34 / −22 | 0.141 |
+
+Field numbers are about 100 questions each and were not tested.
+
+#### Reading (judgement, not a decision)
+
+- Neither CRAG candidate was higher than G2; A3 is significantly lower and A4 is not significantly
+  different.
+- The list output format again failed to parse for about 11% of questions (57 vs 68 earlier); the keyed
+  format had no parse failure. A3 vs A4 is not significant.
+- Running two evaluators at the same time hit the rate limit once; later parallel evaluator runs
+  should use fewer workers.

@@ -1,0 +1,15 @@
+Resuming: 394 questions already done
+mmlupro-1796: (A) [--] 42.5s (fallback) CUT2
+Saved 395 responses to results/cragk_front_v5_strips_re-low_n2_dev.csv; log: logs/cragk_front_v5_strips_re-low_n2_dev.jsonl
+  LLM calls/question: max 2, mean 2.00; fallbacks 150; errors 0; unparsed samples 358; truncated (finish=length) 358/790
+  completion tokens: median 2383, p95 4096, max 4096
+  vote acc all         :  57.0%  (395 q)
+  vote acc business    :  74.6%  (67 q)
+  vote acc history     :  51.9%  (79 q)
+  vote acc law         :  37.9%  (87 q)
+  vote acc philosophy  :  57.3%  (75 q)
+  vote acc psychology  :  66.7%  (87 q)
+500 questions, 395 from logs/cragk_front_v5_strips_re-low_n2_dev.jsonl, first 2 samples -> logs/cragk_front_v5_strips_g2_dev.jsonl
+1 questions to salvage (260 already done)
+mmlupro-1796#[0, 1]: E
+Saved to logs/cragk_front_v5_strips_g2_dev.salvage_all.jsonl

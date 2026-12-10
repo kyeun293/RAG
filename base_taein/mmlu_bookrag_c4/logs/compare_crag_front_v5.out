@@ -1,0 +1,21 @@
+G2              73.8%  n=500  truncated 461/1000  all-cut 188  salvage 273/273  calls mean 2.55 max 3  errors 0 | busi 87.1 hist 62.5 law 67.3 phil 73.3 psyc 78.2
+CRAG            70.6%  n=500  truncated 461/1000  all-cut 197  salvage 264/264  calls mean 4.53 max 5  errors 0 | busi 88.1 hist 64.6 law 60.4 phil 65.3 psyc 74.3
+CRAGk           71.6%  n=500  truncated 460/1000  all-cut 190  salvage 270/270  calls mean 4.54 max 5  errors 0 | busi 89.1 hist 62.5 law 62.4 phil 66.3 psyc 77.2
+A3              68.8%  n=500  truncated 473/1000  all-cut 195  salvage 278/278  calls mean 4.56 max 5  errors 0 | busi 84.2 hist 62.5 law 61.4 phil 62.4 psyc 73.3
+A4              71.2%  n=500  truncated 452/1000  all-cut 191  salvage 261/261  calls mean 4.52 max 5  errors 0 | busi 84.2 hist 67.7 law 58.4 phil 67.3 psyc 78.2
+A4-before       71.2%  n=500  truncated 452/1000  all-cut 191  salvage 261/261  calls mean 4.52 max 5  errors 0 | busi 84.2 hist 67.7 law 58.4 phil 67.3 psyc 78.2
+  G2 vs CRAG: +3.2%p  +41/-25  p=0.064  (n=500)
+  G2 vs CRAGk: +2.2%p  +40/-29  p=0.228  (n=500)
+  G2 vs A3: +5.0%p  +43/-18  p=0.002  (n=500)
+  G2 vs A4: +2.6%p  +42/-29  p=0.154  (n=500)
+  G2 vs A4-before: +2.6%p  +42/-29  p=0.154  (n=500)
+  CRAG vs CRAGk: -1.0%p  +20/-25  p=0.551  (n=500)
+  CRAG vs A3: +1.8%p  +27/-18  p=0.233  (n=500)
+  CRAG vs A4: -0.6%p  +29/-32  p=0.798  (n=500)
+  CRAG vs A4-before: -0.6%p  +29/-32  p=0.798  (n=500)
+  CRAGk vs A3: +2.8%p  +34/-20  p=0.076  (n=500)
+  CRAGk vs A4: +0.4%p  +26/-24  p=0.888  (n=500)
+  CRAGk vs A4-before: +0.4%p  +26/-24  p=0.888  (n=500)
+  A3 vs A4: -2.4%p  +22/-34  p=0.141  (n=500)
+  A3 vs A4-before: -2.4%p  +22/-34  p=0.141  (n=500)
+  A4 vs A4-before: +0.0%p  +0/-0  p=1.000  (n=500)
