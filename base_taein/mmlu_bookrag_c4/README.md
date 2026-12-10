@@ -287,3 +287,50 @@ far by ≥ 1.0%p, or 12/11 09:00 KST.
 What may change between runs: prompt wording (short and exact), attempt content, passages (none, per-option
 k, re-retrieval for the voted option), reasoning effort of the verifier (none / low). All choices are made
 on dev 500; every run counts toward the number of dev comparisons.
+
+### 3.3 Results (dev 500, 12/10, objective)
+
+Runs: `logs/run_opt_verify_dev.sh` (retrieval, E, V1, V0; report in `logs/report_v1.out`) and
+`logs/run_verify_v2v3_dev.sh` (V2, V3; `logs/report_v3.out`). Code at commit `db1f4db6`; `verify.py` prompt p2
+and the report's `changed` count fix were added after that commit (committed with this section). Verifier:
+solar-mini4, T=0, max_tokens 4096. All runs: 0 API errors, 0 cut-off or unparsed verifier outputs, max 5 calls.
+
+Overlap (296 salvage questions, top-2 per option; `logs/overlap_a.out`, `logs/overlap_ac.out`):
+
+| passages | unique chunks | same top-1 for all options | in A1 context |
+|---|---:|---:|---:|
+| B1 per-option | 33.5% | 23.3% | – |
+| BookRAG (a) concepts kept | 23.0% | 46.6% | 63.1% |
+| BookRAG (c) domain only | 32.2% | 31.1% | 39.8% |
+
+(a) was 10.5%p below B1, so (c) was retrieved; (c) was 9.2%p above (a), short of the 10%p rule, so (a) was used.
+Per-option retrieval took about 2 s per question (500 questions, 4 threads), 0 errors.
+
+Experiment E (BookRAG per-option passages in the combined salvage call, 296 calls): **75.6%**, calls 3.59 / 4
+agent (+1 front). vs G 74.6% +10/−5 p=0.30; vs G rerun 76.0% +9/−11 p=0.82; vs G minimal 76.2% +7/−10 p=0.63;
+vs B1 per-option 76.6% +7/−12 p=0.36.
+
+Experiment V (verifier on all 500; R1–R3 from README 3.2; agent calls R1/R2 4.00, R3 3.60):
+
+| run | prompt | passages | effort | changed majority | R1 | R2 | R3 |
+|---|---|---|---|---:|---:|---:|---:|
+| V1 | p1 (keep unless contradicted) | BookRAG (a), k=2, deduplicated | none | 7 | 74.8% | 75.0% | 74.8% |
+| V0 | p1 | none | none | 3 | 75.2% | 75.2% | 75.2% |
+| V2 | p1 | BookRAG (a) | minimal | 6 | 74.4% | 74.4% | 74.4% |
+| V3 | p2 (neutral re-answer) | BookRAG (a) | none | 12 | 73.8% | 74.2% | 74.0% |
+
+Paired (exact McNemar), best rule of each run: V1 R2 vs G +10/−8 p=0.82, vs G rerun +7/−12 p=0.36;
+V0 vs G +12/−9 p=0.66, vs G rerun +6/−10 p=0.45; V1 R2 vs V0 (with vs without passages) not tested;
+V2 R2 vs G rerun +6/−14 p=0.12; V3 R2 vs G rerun +5/−14 p=0.064, vs G minimal +4/−14 p=0.031,
+vs B1 per-option +6/−18 p=0.023. All pairs: `logs/report_v3.out`.
+
+By vote pattern of the 3 samples (4th-call answer alone correct / n): 0 cut 193 (V1) of 204; 1 cut 54–55 of 69
+for all runs; 2 cut V1 42, V0 44, salvage runs 33–38 of 57; 3 cut (no finished sample) V1 84, V0 85, salvage
+runs 81–91 of 170.
+
+Stopping: none reached the success rule (p < 0.05 above both G and G rerun). V0, V2, V3 were 3 runs in a row
+that did not raise the best so far (V1 75.0%) by ≥ 1.0%p, so tuning stopped after 4 verifier runs (12/10 23:07).
+`research.py` (re-retrieval for the candidate letters) was written but not run: offline, its candidates
+contained the gold letter in 51 of the 170 all-cut questions (gold used for this check only).
+
+Dev comparisons added: E, V0–V3 (5 runs; R1–R3 are offline rules of each run).

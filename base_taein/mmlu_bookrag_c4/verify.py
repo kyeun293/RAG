@@ -32,6 +32,12 @@ PROMPTS = {
            "Verify it. For each option, write one short line saying whether {source} support or contradict it. "
            "If {source} contradict the majority answer or clearly support a different option, answer again; "
            "otherwise keep the majority answer. Finish with exactly one final line: [ANSWER]: (X)"),
+    # p2: neutral re-answer; the attempts are only input, not a default.
+    "p2": ("Earlier attempts at this question (they may be wrong; a cut-off attempt has no answer):\n{attempts}\n\n"
+           "Majority answer so far: {majority}\n\n"
+           "For each option, state in a few words whether {source} support it, contradict it, or say nothing about it. "
+           "Then choose the option that best fits {source} and expert knowledge, even if it differs from the "
+           "earlier attempts. Finish with exactly one final line: [ANSWER]: (X)"),
 }
 SOURCE = {True: "the passages", False: "your knowledge"}
 

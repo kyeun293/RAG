@@ -54,7 +54,7 @@ def main():
         missing = [q for q in recs if q not in rows]
         n_cut = sum(r.get("finish_reason") == "length" for r in rows.values())
         n_unp = sum(r.get("letter") is None and r.get("finish_reason") != "length" for r in rows.values())
-        changed = sum(r.get("letter") and r["majority"] and r["letter"] != r["majority"] for r in rows.values())
+        changed = sum(bool(r.get("letter") and r["majority"] and r["letter"] != r["majority"]) for r in rows.values())
         print(f"\n{name}: {path}\n  rows {len(rows)}, missing/error {len(missing)}, verifier cut off {n_cut}, "
               f"unparsed {n_unp} ({100 * (n_cut + n_unp) / max(1, len(rows)):.1f}%), changed majority {changed}")
         if missing:
