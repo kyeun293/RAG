@@ -140,7 +140,8 @@ Two HyDE generations for the same questions share 69% of their passages.
   No accuracy run with k > 5 was made; every single-query retrieval in attempts 1 and 2 used k=5.
 
 ### 3.5 Using retrieved passages
-- B1-TW top-5 in the 3 reasoning calls (medium) + salvage: 72.0% vs 72.8% without (+25/−29, p=0.68).
+- B1-TW top-5 in the 3 reasoning calls (medium) + per-sample salvage: 72.0% vs 72.8% without (+25/−29, p=0.68);
+  + combined salvage: 71.8% vs 72.8% (+23/−28, p=0.58).
   By field (with / without): business 87.1/86.1, history 61.5/64.6, law 64.4/65.3,
   philosophy 69.3/71.3, psychology 77.2/76.2. Truncated 746/1500 (vs 711).
 - 5th re-decision call on the 231 weak-vote questions (fewer than two finished samples agree;
