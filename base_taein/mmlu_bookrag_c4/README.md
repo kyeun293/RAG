@@ -8,7 +8,8 @@ MMLU-Pro only. Each question gets at most 5 LLM calls (retrieval and embedding n
 - **4 agent calls**: the part being designed here.
 
 - dev/test split `../mmlu_improved/splits/split.csv`. Test is not used until the final report.
-- Status (12/08): front call fixed (v5, section 1.4). No agent design yet.
+- Status (12/10): front call fixed (v5, section 1.4). Agent candidates A1, A2 run on dev (section 2).
+  No final agent chosen.
 - Imported, not modified: `../mmlu_bookrag/` (retrieval, `run_retrieve.py --plans-from`),
   `../mmlu_bookrag_plus/`, `../mmlu_rag2/` (generation, salvage, analysis, D1 judge `evidence.py`),
   `../mmlu_b1/` (LLM client, statistics).
@@ -96,3 +97,69 @@ even with `--plans-from`. The plans used and their prompt are in the `--plans-fr
 (`logs/front_*_dev.jsonl`) and its `.meta.json`.
 
 Scripts: `logs/run_front.sh`, `logs/run_front2.sh`, `logs/run_front_c3b.sh`, `logs/run_front_v5_c3b.sh`.
+
+## 2. Agent candidates (dev 500)
+
+Each candidate = front v5 (1 call) + an existing BookRAG technique + G as the 4 agent calls. Only the
+plans change: front v5 run 1 (`logs/front_v5_run1_dev.jsonl`) instead of the old Formulator.
+Retrieval, compression and answering code are imported unchanged.
+
+G = 3 reasoning samples (solar-mini4, reasoning low, T=1.0, max_tokens 4096,
+`../mmlu_rag2/run_gen.py --hits-from`) + 1 combined salvage call for the truncated samples
+(`../mmlu_rag2/salvage.py --combined`, reasoning none), vote "all-one" (salvage answer counted once).
+Calls per question: front 1 + reasoning 3 + salvage ≤ 1 = max 5.
+
+| run | retrieval / context | script |
+|---|---|---|
+| A1 | BookRAG-TW v2, 3 chunks / ≤ 3,000 chars (`logs/retr_front_v5_tw_dev.jsonl`, the C3b retrieval of section 1.4) | `logs/run_g_front_v5_tw_dev.sh` |
+| A2 | Comp-noHyDE: 6-chunk pool from the same scores (`../mmlu_bookrag_plus/retrieve_plus.py --plans-from`), sentences ranked by embedding similarity to the question only, 1,500 chars (`../mmlu_bookrag_plus/compress.py`, no LLM call) | `logs/run_compnohyde_front_v5_tw_dev.sh` |
+
+Run 12/10, at commit `24f379d1` (code unchanged since). The two runs overlapped in time; 0 API errors.
+
+### 2.1 Results (objective)
+
+Comparison: `../mmlu_bookrag_plus/compare_runs.py` (all-one vote, exact McNemar on the same 500
+questions). G and G rerun = G without retrieval (`../mmlu_rag2/logs/g_re-low_vote_t10_dev.jsonl`,
+salvage `.salvage_all.jsonl` / `.salvage_all_rerun.jsonl`); v2 and Comp-noHyDE = the same techniques
+with the old Formulator plans (`../mmlu_bookrag/`, `../mmlu_bookrag_plus/`).
+
+| run | plans | acc | truncated / 1,500 | all 3 cut | salvage | calls mean / max | busi | hist | law | phil | psyc |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|---:|---:|
+| G | – | 74.6% | 693 | 170 | 296/296 | 3.59 / 4 | 89.1 | 69.8 | 63.4 | 72.3 | 78.2 |
+| G rerun | – | 76.0% | 693 | 170 | 296/296 | 3.59 / 4 | 88.1 | 68.8 | 69.3 | 73.3 | 80.2 |
+| v2 | old Formulator | 70.8% | 709 | 179 | 289/289 | 4.58 / 5 | 88.1 | 61.5 | 61.4 | 63.4 | 79.2 |
+| Comp-noHyDE | old Formulator | 73.2% | 737 | 189 | 301/301 | 4.60 / 5 | 91.1 | 65.6 | 61.4 | 69.3 | 78.2 |
+| **A1** | front v5 | 71.4% | 738 | 191 | 302/302 | 4.60 / 5 | 86.1 | 62.5 | 64.4 | 66.3 | 77.2 |
+| **A2** | front v5 | 73.0% | 732 | 185 | 298/298 | 4.60 / 5 | 87.1 | 67.7 | 66.3 | 65.3 | 78.2 |
+
+Paired (first − second, +first only / −second only):
+
+| pair | diff | wins / losses | p |
+|---|---:|---:|---:|
+| A1 vs G | −3.2%p | +26 / −42 | 0.068 |
+| A1 vs G rerun | −4.6%p | +19 / −42 | 0.004 |
+| A2 vs G | −1.6%p | +29 / −37 | 0.389 |
+| A2 vs G rerun | −3.0%p | +23 / −38 | 0.072 |
+| A1 vs v2 | +0.6%p | +22 / −19 | 0.755 |
+| A2 vs Comp-noHyDE | −0.2%p | +27 / −28 | 1.000 |
+| A2 vs A1 | +1.6%p | +29 / −21 | 0.322 |
+
+Field numbers are about 100 questions each and were not tested.
+
+Run details:
+- Before salvage (3 reasoning samples only): A1 60.0%, A2 61.4%. Completion tokens median 3,809 (A1) /
+  3,615 (A2), p95 4,096.
+- A2 retrieval: 500 questions, 0 errors, 1 front plan unparsed (used without a domain), pool 6 chunks
+  per question, context (v2 list) textbooks 60% / wiki 40%. Compression: 0 empty, 5.08 passages and
+  12.6 of 53.8 sentences per question, 2,057 context chars per question (with breadcrumb lines).
+- A2 ran the retrieval again (`logs/retr_front_v5_plus_tw_dev.jsonl`). Its 3-chunk list differs from
+  `logs/retr_front_v5_tw_dev.jsonl` in 3 of 500 questions: query embeddings differ slightly between
+  calls (scores move by ~0.0005), which swaps near-tied chunks.
+
+### 2.2 Reading (judgement, not a decision)
+
+- Neither candidate was higher than G without retrieval; A1 is significantly lower than the G rerun
+  and A2 is not significantly different from either G run (dev CI half-width ±3–4%p).
+- Swapping the old Formulator for front v5 did not change accuracy for either technique (p = 0.76,
+  1.00), consistent with the C3b result (D1 not lower).
+- The number of truncated samples is higher with context (732–738 vs 693), as in the earlier BookRAG runs.
