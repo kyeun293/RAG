@@ -430,3 +430,63 @@ comparison `logs/compare_r3.out`. 0 API errors, 0 retries of whole runs; salvage
 - Field numbers (about 100 questions each) were not tested.
 
 Dev comparisons added: T07, SHUF, SHUF2, BUDGET (4); SHUF3 partial (40 questions) not counted as a result.
+
+### 3.6 G with the front output in the agent calls: FG, FGOE (12/11)
+
+Up to 3.5 the no-retrieval G runs did not read the front output (the front call only counted toward the 5 calls).
+Here every agent call uses the front v5 run 1 plan (`logs/front_v5_run1_dev.jsonl`, the call is not repeated).
+Script `front_g.py`, run `logs/run_fg_dev.sh`. Agent = 3 new reasoning calls (low, T=1.0) + 1 combined salvage
+call (none, T=1.0, `../mmlu_rag2/salvage.py --combined` prompt text), vote all-one. Calls: front 1 + agent ≤ 4.
+
+| run | use of the plan |
+|---|---|
+| FG | system prompt "You are an expert **in {domain}** answering ..."; user message starts with "Key concepts (from a preprocessing step; they may be incomplete or off-target): c1; c2; ...". Same in the reasoning and salvage calls |
+| FGOE | FG + per-option passages in the salvage call as Goe (`../mmlu_rag2/salvage.py --option-evidence`: B1 index, query = stem + one option, top 2 per option, textbooks + wiki, EVIDENCE_SENTENCE), but only chunks of documents of the front domain (textbook `domain`, wiki `domains` contains it) |
+
+- The plan `queries` are not used. A plan without a domain (4 of 500) gets the plain B0 system prompt and unfiltered
+  retrieval; empty concepts (1) → no concept line.
+- Goe = G reasoning samples + per-option passages in the salvage call, no domain filter (`../mmlu_rag2/README.md`, 76.6%).
+- FG and FGOE make their own reasoning samples, so FG vs FGOE also includes reasoning sampling noise.
+- No success rule was set before the runs; one run each, no tuning.
+- An earlier start of the same two runs without the front output (12/11 17:06, G and Goe with new reasoning samples)
+  was stopped after 151 / 143 questions; logs kept as `logs/*.stopped1`, not counted as results.
+
+#### Results (dev 500, 12/11, objective)
+
+17:31–18:54, both runs at the same time (6 workers each); comparison `logs/compare_fg.out`
+(`../mmlu_bookrag_plus/compare_runs.py`). 0 API errors, 0 retries of whole runs; salvage parse failures FG 0, FGOE 1.
+Agent calls mean 3.61 (FG) / 3.60 (FGOE), max 4; with the front call max 5.
+
+| run | acc | truncated / 1,500 | all 3 cut | salvage calls | salvage correct | finished samples correct (1 / 2 / 3) | busi | hist | law | phil | psyc |
+|---|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|---:|
+| G | 74.6% | 693 | 170 | 296 | 58.4% | 89.4 / 90.9 / 90.7 | 89.1 | 69.8 | 63.4 | 72.3 | 78.2 |
+| G rerun | 76.0% | 693 | 170 | 296 | 59.8% | (same samples) | 88.1 | 68.8 | 69.3 | 73.3 | 80.2 |
+| Goe | 76.6% | 693 | 170 | 296 | 60.5% | (same samples) | 90.1 | 68.8 | 70.3 | 74.3 | 79.2 |
+| FG | 73.8% | 757 | 196 | 305 | 60.0% | 85.8 / 90.3 / 90.3 | 88.1 | 63.5 | 67.3 | 69.3 | 80.2 |
+| FGOE | 73.4% | 735 | 186 | 300 | 60.7% | 87.3 / 86.8 / 88.2 | 92.1 | 63.5 | 66.3 | 66.3 | 78.2 |
+
+Paired exact McNemar (row run minus column run):
+
+| | G | G rerun | Goe | FG |
+|---|---|---|---|---|
+| FG | −0.8%p, +25/−29, p=0.68 | −2.2%p, p=0.15 | −2.8%p, p=0.070 | – |
+| FGOE | −1.2%p, +20/−26, p=0.46 | −2.6%p, p=0.079 | −3.2%p, +16/−32, p=0.029 | −0.4%p, +23/−25, p=0.89 |
+
+- By front domain correctness (front v5 run 1: correct 460, wrong 40): correct-domain questions G 74.3, G rerun 75.7,
+  Goe 76.1, FG 73.7, FGOE 73.3% (FG vs G +24/−27 p=0.78, FGOE vs G +19/−24 p=0.54); wrong-domain questions
+  G 77.5, G rerun 80.0, Goe 82.5, FG 75.0, FGOE 75.0% (FG vs G +1/−2, FGOE vs G +1/−2, p=1.0).
+- FGOE passages (300 questions, 5,584 chunks): wiki 59%; 2 questions without a domain (unfiltered).
+- Field numbers (about 100 questions each) were not tested.
+
+#### Reading (judgement, not a decision)
+
+- Putting the front domain and concepts into G did not raise accuracy on dev; the point estimates are below G,
+  G rerun and Goe, significant only for FGOE vs Goe. With one run each and reasoning noise of the size seen in 3.5
+  (G vs T07/BUDGET within ±2%p), a small effect in either direction is not excluded.
+- Both runs cut more samples than G (757 / 735 vs 693); the added system/user text may lengthen reasoning. Not tested.
+- The loss is not concentrated on wrong-domain questions (40 questions, 1–3 discordant pairs each); on
+  correct-domain questions the direction is the same as overall.
+- Domain-filtered per-option passages (FGOE vs FG) showed no difference; this comparison mixes two sets of
+  reasoning samples, unlike Goe vs G.
+
+Dev comparisons added: FG, FGOE (2).
