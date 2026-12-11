@@ -20,7 +20,7 @@ EMBED_QUERY_MODEL = "solar-embedding-2-query"
 MAX_TOKENS = 4096                       # assignment upper bound
 TEMPERATURE = 0
 REASONING_EFFORT = "none"               # run.py --reasoning overrides; None = do not send the parameter
-FORMULATOR_REASONING = "low"          # per-stage override (None = use REASONING_EFFORT; "off" = omit the parameter)
+FORMULATOR_REASONING = "none"          # per-stage override (None = use REASONING_EFFORT; "off" = omit the parameter)
 ANSWER_REASONING = "low"               # run.py --formulator-reasoning / --answer-reasoning (dev300: low 0.710 > none 0.630)
 MAX_LLM_CALLS_PER_QUESTION = 5          # assignment limit (enforced by llm.CallBudget)
 
@@ -85,6 +85,10 @@ TRUNCATION_RETRY = "carry"   # dev300: plain 0.710 -> carry+concise 0.737. answe
                              # "carry" = give the cut-off reasoning back and ask for the final answer only
 CARRY_REASONING_CHARS = 6000 # tail of the cut-off reasoning passed to the "carry" retry
 TRUNCATION_REASON_RETRY = False  # cut-off answer: one more reasoning call that continues the carried analysis (+1 LLM call, max 4/question)
+FORMULATOR_STYLE = "rich"   # "rich" = + rewrites (2-3, Wikipedia vocabulary) + hypothetical passage (HyDE), same 1 call
+                            # "rich2" = rich + option_entities (named concepts in the options) + needs_retrieval
+                            # "rich_dom" = rich + domain-specific wording guide for the queries
+RETRIEVAL_GATING = False    # skip retrieval when the formulator says needs_retrieval=false (calculation questions)
 EWHA_BY_RULE = True         # Ewha vs MMLU decided by domain_router.rule_route only (formulator's Ewha label ignored)
 TRUNCATION_VOTE = False     # cut-off answer: 2nd reasoning attempt + carry/vote, max 5 calls/question
 LAW_CONCISE = False         # extra 'one issue, one rule, commit' rule when the formulator's top domain is Law

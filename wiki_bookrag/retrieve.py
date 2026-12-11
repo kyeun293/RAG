@@ -63,7 +63,36 @@ LAW_RULE = ("This is a law question. Identify the one controlling legal issue an
             "a full analysis of every option or argue both sides at length: bar-exam questions have one best answer "
             "even when several options look partly right, so choose the one that best fits the rule and commit.")
 
-EMPTY_PLAN = {"domains": [], "entities": [], "search_query": "", "sub_questions": []}
+RICH_FIELDS = """
+- "rewrites": 2-3 alternative search queries written in the vocabulary of encyclopedia (Wikipedia) articles: replace everyday wording with the technical term, doctrine, theory or named concept (e.g. "the company broke its promise" -> "breach of contract"), and aim each query at a different concept needed to judge the options. Do not include the answer options verbatim.
+- "hypothetical": 1-2 sentences written like a Wikipedia article passage stating the fact, rule or theory that would settle this question (it may be inexact; it is used only for searching)."""
+FORMULATOR_SYSTEM_RICH = FORMULATOR_SYSTEM.replace(
+    '\nFormat: {"domains": [...], "entities": [...], "search_query": "...", "sub_questions": [...]}',
+    RICH_FIELDS + '\nFormat: {"domains": [...], "entities": [...], "search_query": "...", "sub_questions": [...], '
+    '"rewrites": [...], "hypothetical": "..."}')
+assert FORMULATOR_SYSTEM_RICH != FORMULATOR_SYSTEM
+
+DOMAIN_REWRITE_GUIDE = """
+Write "search_query", "rewrites" and "hypothetical" in the way articles of the domain you chose name things:
+  Law: the legal doctrine, rule, cause of action or defense and its area of law (e.g. "hearsay exception dying declaration", "adverse possession requirements").
+  Psychology: the theory, researcher, phenomenon, disorder, therapy or test (e.g. "Piaget preoperational stage", "classical conditioning extinction").
+  Business: the concept, model, accounting rule or formula (e.g. "net present value", "Porter's five forces"); for a calculation, the formula or definition it uses.
+  Philosophy: the philosopher, the work and the concept or argument (e.g. "Kant categorical imperative", "Mill harm principle"); for religions, the tradition and its term.
+  History: the event, period, place and people, or the author and document of a quoted source (e.g. "Treaty of Versailles 1919 reparations")."""
+FORMULATOR_SYSTEM_RICH_DOM = FORMULATOR_SYSTEM_RICH.replace(
+    '\nFormat: {"domains"', DOMAIN_REWRITE_GUIDE + '\nFormat: {"domains"', 1)
+assert FORMULATOR_SYSTEM_RICH_DOM != FORMULATOR_SYSTEM_RICH
+
+RICH2_FIELDS = RICH_FIELDS + """
+- "option_entities": up to 6 encyclopedia article titles for the named concepts that appear in the answer options and must be told apart (theories, doctrines, people, works, events, effects, e.g. "Self-perception theory", "Hearsay"). Use [] when the options are numbers, dates or plain statements without a named concept.
+- "needs_retrieval": false ONLY when the question is fully solvable from the information it gives, by calculation or logic (e.g. interest, NPV, ratios, depreciation, break-even, a fully stated syllogism); true whenever outside knowledge (a fact, rule, definition, theory or historical context) could help."""
+FORMULATOR_SYSTEM_RICH2 = FORMULATOR_SYSTEM.replace(
+    '\nFormat: {"domains": [...], "entities": [...], "search_query": "...", "sub_questions": [...]}',
+    RICH2_FIELDS + '\nFormat: {"domains": [...], "entities": [...], "search_query": "...", "sub_questions": [...], '
+    '"rewrites": [...], "hypothetical": "...", "option_entities": [...], "needs_retrieval": true}')
+assert FORMULATOR_SYSTEM_RICH2 != FORMULATOR_SYSTEM
+
+EMPTY_PLAN = {"domains": [], "entities": [], "search_query": "", "sub_questions": [], "rewrites": [], "hypothetical": ""}
 
 
 # -----------------------------------------------------------------------------
@@ -170,7 +199,10 @@ class WikiRetriever:
         return plan
 
     def _formulate_once(self, prompt, budget, reasoning, max_tokens):
-        raw = llm.chat([{"role": "system", "content": FORMULATOR_SYSTEM},
+        system = {"rich": FORMULATOR_SYSTEM_RICH, "rich2": FORMULATOR_SYSTEM_RICH2,
+                  "rich_dom": FORMULATOR_SYSTEM_RICH_DOM}.get(
+            config.FORMULATOR_STYLE, FORMULATOR_SYSTEM)
+        raw = llm.chat([{"role": "system", "content": system},
                         {"role": "user", "content": prompt}],
                        budget=budget, json_mode=True, max_tokens=max_tokens, reasoning=reasoning)
         fmeta = llm.last_meta()
@@ -184,7 +216,13 @@ class WikiRetriever:
         return {"domains": domains[:config.MAX_DOMAINS_PER_QUESTION],
                 "entities": as_list(plan.get("entities"))[:6],
                 "search_query": str(plan.get("search_query") or "").strip(),
-                "sub_questions": as_list(plan.get("sub_questions"))[:3], "raw": raw,
+                "sub_questions": as_list(plan.get("sub_questions"))[:3],
+                "rewrites": as_list(plan.get("rewrites"))[:3],
+                "hypothetical": str(plan.get("hypothetical") or "").strip(),
+                "option_entities": as_list(plan.get("option_entities"))[:6],
+                "needs_retrieval": plan.get("needs_retrieval") is not False
+                                   and str(plan.get("needs_retrieval")).strip().lower() != "false",
+                "raw": raw,
                 "formulator_call": fmeta}
 
     def pick_domains(self, plan, domain_mode="llm"):
@@ -203,10 +241,12 @@ class WikiRetriever:
         if config.OPTION_AWARE:
             queries += [f"{stem}\n{o}" for o in options]
         queries += plan["sub_questions"]
+        queries += plan.get("rewrites", []) + ([plan["hypothetical"]] if plan.get("hypothetical") else [])
         queries = list(dict.fromkeys(q for q in queries if q))
-        qv = unit(llm.embed(queries + plan["entities"], config.EMBED_QUERY_MODEL))
+        ents = list(dict.fromkeys(plan["entities"] + plan.get("option_entities", [])))   # graph seeds
+        qv = unit(llm.embed(queries + ents, config.EMBED_QUERY_MODEL))
         Q, E = qv[:len(queries)], qv[len(queries):]
-        lex_query = " ".join([plan["search_query"], stem] + options + plan["entities"])
+        lex_query = " ".join([plan["search_query"], stem] + options + ents + plan.get("rewrites", []))
 
         cands = {}                                           # chunk id -> (graph, text, domain, pos)
         for rank_i, dom in enumerate(domains):
@@ -218,8 +258,8 @@ class WikiRetriever:
             if rank_i == 0 and len(domains) > 1:
                 text = text + config.DOMAIN_PRIOR
             g = np.zeros(len(text), dtype=np.float32)
-            if ix.graph is not None and plan["entities"]:
-                seeds = ix.graph.match(plan["entities"], E)
+            if ix.graph is not None and ents:
+                seeds = ix.graph.match(ents, E)
                 doc_score = ix.graph.ppr(seeds)
                 if doc_score.max() > 0:
                     g = (doc_score / doc_score.max())[ix.chunk_doc]
@@ -413,6 +453,9 @@ def answer(retriever, prompt, letters, budget, mode="rag", domain_mode="llm", ew
             why = ("closed-domain-policy" if [d for d in plan["domains"] if d in retriever.available]
                    else "closed-no-domain")
             context, trace = "(none)", {"route": why, "plan": {k: v for k, v in plan.items() if k != "raw"}}
+        elif config.RETRIEVAL_GATING and plan.get("needs_retrieval") is False:
+            context, trace = "(none)", {"route": "no-retrieval-needed",      # calculation / self-contained
+                                        "plan": {k: v for k, v in plan.items() if k != "raw"}}
         else:
             t0 = time.time()
             picks, plan, trace = retriever.retrieve(prompt, budget, domain_mode, plan=plan)
