@@ -397,3 +397,36 @@ both G (74.6%) and the G salvage rerun (76.0%) with paired exact McNemar p < 0.0
 so each difference includes sampling noise of the 3 reasoning calls (not only the salvage noise of G vs G rerun).
 The three runs are made at the same time with 6 workers each (rate limit 100 RPM; 429 is retried, `--resume`
 repeats only failed questions).
+
+SHUF2 (added after the SHUF result, 12/11): the SHUF salvage call was found to answer far worse than G's (35% vs
+58% correct on the salvaged questions; 31% where a shuffled attempt was included, 75% on the 28 questions with
+only the original-order attempt cut), while the finished SHUF samples were as accurate as G's (88–91%). SHUF2
+reuses the SHUF reasoning samples and repeats only the salvage call, showing each shuffled attempt's option list
+as it saw it instead of a letter table, and adding "Give X as the letter of the question above." (`gen3.py
+--salvage-style list --tag _list`). One run; counts as one more dev comparison.
+
+#### Results (dev 500, 12/11, objective)
+
+`logs/run_r3_dev.sh` (12:13–13:38, the three variants at the same time), SHUF2 salvage `logs/r3_SHUF_dev.salv_list.out`;
+comparison `logs/compare_r3.out`. 0 API errors, 0 retries of whole runs; salvage parse failures: SHUF 1, others 0.
+
+| run | acc | truncated / 1,500 | all 3 cut | salvage calls | salvage correct | busi | hist | law | phil | psyc | vs G | vs G rerun |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
+| G | 74.6% | 693 | 170 | 296 | 58.4% | 89.1 | 69.8 | 63.4 | 72.3 | 78.2 | – | p=0.17 |
+| G rerun | 76.0% | 693 | 170 | 296 | 59.8% | 88.1 | 68.8 | 69.3 | 73.3 | 80.2 | | – |
+| T07 | 74.2% | 598 | 131 | 264 | 57.2% | 89.1 | 67.7 | 66.3 | 68.3 | 79.2 | −0.4%p, +17/−19, p=0.87 | −1.8%p, p=0.21 |
+| SHUF | 67.8% | 719 | 168 | 308 | 35.1% | 81.2 | 69.8 | 47.5 | 62.4 | 78.2 | −6.8%p, +17/−51, p<0.001 | −8.2%p, p<0.001 |
+| SHUF2 | 66.2% | 719 | 168 | 308 | 28.2% | 81.2 | 63.5 | 42.6 | 64.4 | 79.2 | −8.4%p, +17/−59, p<0.001 | −9.8%p, p<0.001 |
+| BUDGET | 74.0% | 687 | 167 | 290 | 58.3% | 90.1 | 66.7 | 65.3 | 68.3 | 79.2 | −0.6%p, +16/−19, p=0.74 | −2.0%p, p=0.15 |
+
+- No variant met the success rule. T07 and BUDGET: no significant difference from G or G rerun. SHUF and SHUF2:
+  significantly lower; SHUF vs SHUF2 p=0.28.
+- SHUF finished samples were as accurate as G's (sample 1 / 2 / 3: 90.0 / 90.9 / 87.9% vs G 89.4 / 90.9 / 90.7%),
+  so the letters were mapped back correctly; the loss is in the salvage call. In SHUF2, 119 of the 221 wrong
+  salvage answers were the gold option's letter in a shuffled attempt's lettering.
+- SHUF3 (`gen3.py --salvage-style per`: the call names the option each cut attempt supports in that attempt's
+  letters, the code maps and votes) was tried on the first 40 dev questions only (27 salvage calls, outputs in a
+  scratch directory, not in logs/): 25.9% correct, 5 unparsed. Not run on dev 500; SHUF stopped here.
+- Field numbers (about 100 questions each) were not tested.
+
+Dev comparisons added: T07, SHUF, SHUF2, BUDGET (4); SHUF3 partial (40 questions) not counted as a result.

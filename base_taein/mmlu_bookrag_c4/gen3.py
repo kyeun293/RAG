@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import random
+import re
 import sys
 import threading
 from concurrent.futures import ThreadPoolExecutor
@@ -21,12 +22,18 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "mmlu_rag2"))
 from option_compare import split_options                # noqa: E402
-from run_gen import SPLIT_CSV, chat, config, llm_messages  # noqa: E402  (not modified)
+from run_gen import SPLIT_CSV, chat, config, llm_messages, vote  # noqa: E402  (not modified)
 from salvage import COMBINED_PROMPT                      # noqa: E402
 from utils import extract_letter, option_letters         # noqa: E402
 
 BUDGET_SENTENCE = ("Your reasoning has a hard length limit. Check each option at most once; if you are still "
                    "unsure, choose the most likely option instead of re-checking.")
+# SHUF salvage "per": the call names, for each cut attempt, the option it supports in that attempt's own
+# letters; the code maps them to the question's letters and votes (ties: first attempt).
+PER_PROMPT = ("Your earlier reasoning attempts on this question were cut off before you gave an answer. Each "
+              "attempt used its own option lettering, shown inside it:\n{attempts}\n\n"
+              "For each attempt, choose the option its reasoning supports best, using that attempt's own letters. "
+              "Reply with exactly these lines:\n{lines}")
 VARIANTS = {"T07": dict(temperature=0.7), "SHUF": dict(temperature=1.0, shuffle=True),
             "BUDGET": dict(temperature=1.0, extra=BUDGET_SENTENCE)}
 
@@ -57,6 +64,9 @@ def main():
     ap.add_argument("--salvage", action="store_true")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--salvage-style", choices=["table", "list", "per"], default="table",
+                    help="SHUF only: how a shuffled attempt's lettering is shown to the salvage call")
+    ap.add_argument("--tag", default="", help="suffix of the salvage output name")
     args = ap.parse_args()
     v = VARIANTS[args.variant]
     df = pd.read_csv(os.path.join(config.BASE_DIR, "data", "mmlu_pro_subset.csv"), dtype={"question_id": str})
@@ -66,7 +76,7 @@ def main():
     if args.limit:
         df = df.head(args.limit)
     rows = {r.question_id: r for r in df.itertuples()}
-    out_path = (os.path.splitext(args.output)[0] + ".salvage_all.jsonl") if args.salvage else args.output
+    out_path = (os.path.splitext(args.output)[0] + ".salvage_all" + args.tag + ".jsonl") if args.salvage else args.output
     done = set()
     if os.path.exists(out_path):
         done = {r["question_id"] for r in map(json.loads, open(out_path, encoding="utf-8")) if "error" not in r}
@@ -109,16 +119,36 @@ def main():
             s = rec["samples"][j]
             note = ""
             if s.get("perm") and any(a != b for a, b in s["perm"].items()):
-                note = ("(This attempt saw the options in a different order; its letters map to the question's "
-                        "letters as " + ", ".join(f"its ({a}) = ({b})" for a, b in s["perm"].items()) + ".)\n")
+                if args.salvage_style == "table":
+                    note = ("(This attempt saw the options in a different order; its letters map to the question's "
+                            "letters as " + ", ".join(f"its ({a}) = ({b})" for a, b in s["perm"].items()) + ".)\n")
+                else:   # "list" / "per": the options exactly as this attempt saw them
+                    opts = split_options(str(rows[qid].prompts))[1]
+                    note = ("This attempt saw the options in this order (its letters refer to this list):\n"
+                            + "\n".join(f"({a}) {opts[b]}" for a, b in s["perm"].items()) + "\n\n")
             parts.append(f"<attempt {k}>\n{note}{s['reasoning'] or ''}\n</attempt {k}>")
         m = messages_for(str(rows[qid].prompts), letters, v.get("extra"))
-        m[-1] = {"role": "user", "content": m[-1]["content"] + "\n\n" + COMBINED_PROMPT.format(attempts="\n".join(parts))}
+        per = args.salvage_style == "per" and v.get("shuffle")
+        if per:
+            tail = PER_PROMPT.format(attempts="\n".join(parts),
+                                     lines="\n".join(f"Attempt {k}: (X)" for k in range(1, len(cut) + 1)))
+        else:
+            tail = COMBINED_PROMPT.format(attempts="\n".join(parts)) + (
+                "\nGive X as the letter of the question above." if args.salvage_style == "list" and v.get("shuffle") else "")
+        m[-1] = {"role": "user", "content": m[-1]["content"] + "\n\n" + tail}
         r = {"question_id": qid, "sample": cut}
         try:
             raw, _, finish, usage, attempts = chat(m, 1.0, "none")
-            r.update(raw=raw, letter=extract_letter(raw, letters), finish_reason=finish, usage=usage,
-                     api_attempts=attempts)
+            letter = extract_letter(raw, letters)
+            if per:
+                mapped = []
+                for k, j in enumerate(cut, 1):
+                    hit = re.search(rf"Attempt {k}\s*:\s*\(?([A-J])\)?", raw or "")
+                    perm = rec["samples"][j].get("perm") or {c: c for c in letters}
+                    mapped.append(perm.get(hit.group(1)) if hit else None)
+                r["per_attempt"] = mapped
+                letter = vote(mapped)
+            r.update(raw=raw, letter=letter, finish_reason=finish, usage=usage, api_attempts=attempts)
         except Exception as exc:
             r["error"] = f"{type(exc).__name__}: {exc}"
         return r
