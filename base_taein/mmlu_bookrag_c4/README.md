@@ -334,3 +334,48 @@ that did not raise the best so far (V1 75.0%) by ≥ 1.0%p, so tuning stopped af
 contained the gold letter in 51 of the 170 all-cut questions (gold used for this check only).
 
 Dev comparisons added: E, V0–V3 (5 runs; R1–R3 are offline rules of each run).
+
+### 3.4 Mixed reasoning effort for the 3 samples (12/11, criteria set before the runs)
+
+The 3 reasoning calls take samples from two existing dev logs of the same B0 prompt and T=1.0:
+low = `../mmlu_rag2/logs/g_re-low_vote_t10_dev.jsonl` (the G samples), minimal =
+`../mmlu_rag2/logs/g_re-minimal_vote_t10_dev.jsonl`. Every call is independent, so taking sample i of one log
+equals making that call; the sequential rules (S) are exact for the same reason (a later call's setting
+depends only on earlier outputs). Samples are used in log order (low 1, 2, 3; minimal 1, 2, 3). Then one
+combined salvage call for the cut-off samples (`../mmlu_rag2/salvage.py --combined`, unchanged, none, T=1.0)
+is made again for each mix, because the existing G salvage saw all 3 low samples. Vote all-one.
+Agent calls ≤ 4 (+ front 1).
+
+| mix | samples |
+|---|---|
+| M1 | low 1, low 2, minimal 1 |
+| M2 | low 1, minimal 1, minimal 2 |
+| S1 | low 1; if it was cut off: minimal 1, minimal 2; else low 2, low 3 |
+| S2 | low 1, low 2; if both were cut off: minimal 1; else low 3 |
+| D1 | front v5 domain law: M1; other domains (and no domain): low 1–3 |
+| D2 | front v5 domain law, history or philosophy: M1; others: low 1–3 |
+
+Validity: 0 API errors after resume, salvage parse failures ≤ 1%. Success: higher than both G (74.6%) and the
+G salvage rerun (76.0%) with paired exact McNemar p < 0.05. No tuning beyond these six; all six count as dev
+comparisons. A mix that equals G on a question (D1, D2, S1, S2 when low samples are kept) still gets a new
+salvage call there, so its difference from G includes salvage run-to-run noise (G vs rerun: +13/−6).
+
+#### Results (dev 500, 12/11, objective)
+
+`logs/run_mix_dev.sh`, `make_mix.py`; comparison `logs/compare_mix.out` (`../mmlu_bookrag_plus/compare_runs.py`,
+all-one). 0 API errors, all salvage calls parsed. Agent calls max 4 (+ front 1).
+
+| run | acc | truncated / 1,500 | all 3 cut | salvage calls | busi | hist | law | phil | psyc | vs G | vs G rerun |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
+| G | 74.6% | 693 | 170 | 296 | 89.1 | 69.8 | 63.4 | 72.3 | 78.2 | – | −1.4%p, p=0.17 |
+| G rerun | 76.0% | 693 | 170 | 296 | 88.1 | 68.8 | 69.3 | 73.3 | 80.2 | | – |
+| M1 | 68.4% | 465 | 4 | 273 | 85.1 | 62.5 | 54.5 | 65.3 | 74.3 | −6.2%p, +10/−41, p<0.001 | −7.6%p, p<0.001 |
+| M2 | 68.2% | 245 | 0 | 239 | 83.2 | 62.5 | 56.4 | 65.3 | 73.3 | −6.4%p, +14/−46, p<0.001 | −7.8%p, p<0.001 |
+| S1 | 70.2% | 321 | 0 | 296 | 87.1 | 63.5 | 58.4 | 67.3 | 74.3 | −4.4%p, +12/−34, p=0.002 | −5.8%p, p<0.001 |
+| S2 | 69.4% | 527 | 4 | 296 | 87.1 | 63.5 | 54.5 | 66.3 | 75.2 | −5.2%p, +10/−36, p<0.001 | −6.6%p, p<0.001 |
+| D1 | 72.8% | 610 | 98 | 289 | 88.1 | 68.8 | 55.4 | 71.3 | 80.2 | −1.8%p, +11/−20, p=0.15 | −3.2%p, p=0.009 |
+| D2 | 70.0% | 520 | 37 | 278 | 87.1 | 63.5 | 55.4 | 65.3 | 78.2 | −4.6%p, +8/−31, p<0.001 | −6.0%p, p<0.001 |
+
+No mix met the success rule; every mix was lower than G, significantly except D1 vs G (D1 vs G rerun p=0.009).
+Between mixes: D1 > D2 +2.8%p (p=0.001); M1 vs M2 p=1.00; S1 vs S2 p=0.57. Field numbers (about 100
+questions each) were not tested.
