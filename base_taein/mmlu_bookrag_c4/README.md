@@ -379,3 +379,21 @@ all-one). 0 API errors, all salvage calls parsed. Agent calls max 4 (+ front 1).
 No mix met the success rule; every mix was lower than G, significantly except D1 vs G (D1 vs G rerun p=0.009).
 Between mixes: D1 > D2 +2.8%p (p=0.001); M1 vs M2 p=1.00; S1 vs S2 p=0.57. Field numbers (about 100
 questions each) were not tested.
+
+### 3.5 New reasoning samples: temperature, option shuffling, answer-budget sentence (12/11, criteria set before the runs)
+
+Each variant makes 3 new reasoning calls per question (solar-mini4, reasoning low, max_tokens 4096, B0 prompt
+unless stated) and one combined salvage call for the cut-off samples (reasoning none, T=1.0, the prompt text of
+`../mmlu_rag2/salvage.py --combined`), vote all-one. Script `gen3.py`. Agent calls ≤ 4 (+ front 1).
+
+| variant | change from G |
+|---|---|
+| T07 | reasoning calls at T=0.7 (G: 1.0) |
+| SHUF | sample 1 sees the options in the original order, samples 2 and 3 in a random order (seeded by question id and sample); letters are mapped back before voting. The salvage call sees the original question and, for each attempt, its letter mapping |
+| BUDGET | the system prompt adds "Your reasoning has a hard length limit. Check each option at most once; if you are still unsure, choose the most likely option instead of re-checking." (the salvage call uses the same system prompt) |
+
+One run each, no tuning. Validity: 0 API errors after resume, salvage parse failures ≤ 1%. Success: higher than
+both G (74.6%) and the G salvage rerun (76.0%) with paired exact McNemar p < 0.05. The reasoning samples are new,
+so each difference includes sampling noise of the 3 reasoning calls (not only the salvage noise of G vs G rerun).
+The three runs are made at the same time with 6 workers each (rate limit 100 RPM; 429 is retried, `--resume`
+repeats only failed questions).
