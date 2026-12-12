@@ -1,0 +1,7 @@
+logs/smoke/
+results/smoke/
+logs/run_smoke.out
+logs/full/g.jsonl
+logs/full/e_g.jsonl
+logs/full/*.option_hits.jsonl
+logs/full/optret_a.jsonl

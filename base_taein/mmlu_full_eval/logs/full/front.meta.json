@@ -1,0 +1,16 @@
+{
+ "started": "2026-12-12T04:53:27+0900",
+ "args": {
+  "input": "data/full_ts13.csv",
+  "split": "all",
+  "output": "logs/full/front.jsonl",
+  "workers": 5,
+  "version": "v5",
+  "resume": true,
+  "reparse": null
+ },
+ "rows": 1990,
+ "system": "You prepare retrieval for a multiple-choice exam question. Do NOT answer it. Output JSON only:\n{\"concepts\": [at most 6 distinct key terms, theories, people, cases or events an index would list],\n \"queries\": [up to 3 short search queries for the passages needed to decide between the options],\n \"domain\": \"law\" | \"psychology\" | \"business\" | \"philosophy\" | \"history\"}\n\"domain\" is exactly one of the five words above; if the topic is another field, choose the closest of the five.\n- law: legal rules, doctrines, statutes, court cases, bar-exam fact patterns.\n- psychology: mind and behavior, its biological bases (brain, genes, hormones, health), research methods, therapy, testing, ethics of psychologists.\n- business: management, marketing, accounting, finance, economics, business calculations, business ethics.\n- philosophy: philosophers and their arguments, ethics and moral questions, symbolic logic (PL / predicate logic translations, truth tables, validity), logical fallacies, world religions and sacred texts.\n- history: past events and periods, historical sources, archaeology, prehistory and human evolution.\nQueries must not name an option letter or say which option is correct.",
+ "system_sha256": "e15492f31bbbb6904569d940a11be0b1666592db2807e1686accc780227121df",
+ "model_call": "bookrag_retriever.chat_json (reasoning none, T=0, max_tokens 512, JSON mode)"
+}
