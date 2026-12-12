@@ -1,0 +1,12 @@
+{
+ "started": "2026-12-12T14:49:02+0900",
+ "git_commit": "67381672c9bc2ac94f5cd297fca3f330161c9eec",
+ "chat_model": "solar-mini4-260922",
+ "max_tokens": 4096,
+ "reasoning_effort": "none",
+ "split_sha256": "c60df2c59fcdbd9c916fcd51b33c39d254470982669d881680808444165e1b79",
+ "stage": "call1",
+ "temperature": 1.0,
+ "system_prompt": "You are an expert answering a multiple-choice exam question.\nFirst, list 2-3 short search queries (a few words each) naming the concepts, legal doctrines, theories, or terms needed to solve the question, in exactly this format:\n[QUERIES]\n- first query\n- second query\n[/QUERIES]\nThe queries must not mention option letters or say which option is correct.\nThen write \"Reasoning:\" and solve the question:\n- For calculations, write out each step.\n- Compare the options carefully and eliminate wrong ones.\nReason concisely, then finish with exactly one final line: [ANSWER]: (X)",
+ "system_prompt_sha256": "f77a6eaf4167f0b8a61fe7c23a0c3431c3de3b4ea09cb47006e8a9bcfb816bc9"
+}

@@ -1,0 +1,56 @@
+{
+ "started": "2026-12-12T14:54:22+0900",
+ "git_commit": "67381672c9bc2ac94f5cd297fca3f330161c9eec",
+ "chat_model": "solar-mini4-260922",
+ "max_tokens": 4096,
+ "reasoning_effort": "none",
+ "split_sha256": "c60df2c59fcdbd9c916fcd51b33c39d254470982669d881680808444165e1b79",
+ "stage": "retrieve",
+ "query_embed_model": "solar-embedding-2-query",
+ "top_k": 5,
+ "cand_per_list": 50,
+ "rrf_k": 60,
+ "bm25": {
+  "built": "2026-12-12T14:47:20+0900",
+  "k1": 1.2,
+  "b": 0.75,
+  "kbs": [
+   "textbooks",
+   "wiki"
+  ],
+  "n_chunks": {
+   "textbooks": 173301,
+   "wiki": 988535
+  },
+  "row_offset": {
+   "textbooks": 0,
+   "wiki": 173301
+  },
+  "b1_chunks_sha256": {
+   "textbooks": "6a783dfad21e89c9df3f5274c6964caa01f35c057e156e750bb4c849afa982cd",
+   "wiki": "02825e08ffcac3a64203957b1112f7dda9e4c78c83d0e17965afdef09b9c74ba"
+  },
+  "n_words": 827742,
+  "nnz": 44975708,
+  "mean_length": 44.63603973388672,
+  "tokenizer_sha256": "a3058cd60254606626366a688488d4c984a8e56332aa6c0b3f08364f20b3821a"
+ },
+ "arms": {
+  "hq": [
+   true,
+   true
+  ],
+  "h0": [
+   false,
+   true
+  ],
+  "dq": [
+   true,
+   false
+  ],
+  "d0": [
+   false,
+   false
+  ]
+ }
+}
