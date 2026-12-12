@@ -56,6 +56,17 @@ def support(options, context):
 
 def run(args):
     config.FORMULATOR_STYLE = args.style
+    config.KB_SOURCES = args.kb
+    plans = {}
+    if args.plans_from:                      # reuse logged formulator plans (same queries, 0 formulator calls)
+        with open(args.plans_from, encoding="utf-8") as f:
+            for line in f:
+                o = json.loads(line)
+                if "plan" in o and not o.get("error"):
+                    p = {k: (v if v is not None else ([] if k != "hypothetical" else "")) for k, v in o["plan"].items()}
+                    p.setdefault("option_entities", [])
+                    p["domains"] = o.get("domains", [])
+                    plans[o["qid"]] = p
     df = pd.read_csv(args.input, encoding="utf-8")
     df["qid"] = df["question_id"].astype(str)
     done = {}
@@ -80,7 +91,7 @@ def run(args):
         try:
             budget = llm.CallBudget()
             t0 = time.time()
-            plan = retriever.formulate(prompt, budget)
+            plan = dict(plans[row.qid]) if row.qid in plans else retriever.formulate(prompt, budget)
             rec["formulate_sec"] = round(time.time() - t0, 2)
             plan["domains"] = [d for d in plan["domains"] if d != "Ewha"]
             t0 = time.time()
@@ -93,6 +104,7 @@ def run(args):
                                                        "rewrites", "hypothetical", "option_entities", "needs_retrieval")},
                        needs_retrieval=plan.get("needs_retrieval", True),
                        titles=[n["title"] for n in trace["nodes"]], n_passages=len(picks),
+                       n_tb=sum(1 for n in trace["nodes"] if str(n["domain"]).startswith("TB:")),
                        gold_support=sup[gold] if gold < len(sup) else 0.0,
                        distractor_support=float(np.mean([s for i, s in enumerate(sup) if i != gold])) if len(sup) > 1 else 0.0,
                        gold_top=bool(gold < len(sup) and sup[gold] >= max(sup)))
@@ -154,6 +166,8 @@ def main():
     ap.add_argument("--input", default="dev300.csv")
     ap.add_argument("--style", default="base", choices=["base", "rich", "rich2", "rich_dom"])
     ap.add_argument("--log", default=None)
+    ap.add_argument("--kb", default="wiki", choices=["wiki", "wiki+tb", "tb"])
+    ap.add_argument("--plans-from", default=None, help="jsonl log whose formulator plans are reused")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--judge", type=int, default=1)
     ap.add_argument("--report", nargs="*", default=None)

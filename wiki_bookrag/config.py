@@ -90,6 +90,8 @@ FORMULATOR_STYLE = "rich"   # "rich" = + rewrites (2-3, Wikipedia vocabulary) + 
                             # "rich_dom" = rich + domain-specific wording guide for the queries
 RETRIEVAL_GATING = False    # skip retrieval when the formulator says needs_retrieval=false (calculation questions)
 EWHA_BY_RULE = True         # Ewha vs MMLU decided by domain_router.rule_route only (formulator's Ewha label ignored)
+ANSWER_MODE = "adaptive"    # "adaptive" (v2, 12/12) = Business: single answer; others: student A (passages) + B (closed-book), agree -> done, differ -> teacher (reasoning none), one cut off -> other answer, both cut off -> carry. dev 74.0 / holdout 78.7 vs single 71.0 / 76.0. "single" = one answer call (+carry)
+ADAPTIVE_EXTRA = False       # adaptive: one student cut off -> carry its answer too, differ -> teacher (max 5 calls)
 TRUNCATION_VOTE = False     # cut-off answer: 2nd reasoning attempt + carry/vote, max 5 calls/question
 LAW_CONCISE = False         # extra 'one issue, one rule, commit' rule when the formulator's top domain is Law
 ANSWER_CONCISE = True        # add a "decide once, do not keep re-checking" rule to the answer prompt
@@ -98,6 +100,8 @@ OTHER_POLICY = "closed"      # question labelled Other / no valid domain: "close
 RAG_DOMAINS = None           # None = retrieval for every domain; e.g. ["Law"] = other domains answer closed-book
 RAG_MAX_PROMPT_CHARS = 0     # >0: prompts longer than this skip retrieval (closed-book, 1 call)
 RAG_MIN_SCORE = 0.0          # >0: if the best passage's text score is below this, answer closed-book
+KB_SOURCES = "wiki+tb"      # "wiki" | "wiki+tb" (team textbook index, OpenStax 24 + external 21, ../textbook_index) | "tb"
+TEXTBOOK_INDEX_DIR = os.environ.get("TEXTBOOK_INDEX_DIR", os.path.join(HERE, "..", "textbook_index"))
 CONTEXT_NODES = 6            # passages given to the answer call (skyline first, then by rank)
 MAX_CONTEXT_NODES = 8
 MAX_CONTEXT_CHARS = 12000

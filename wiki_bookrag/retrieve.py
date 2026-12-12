@@ -180,6 +180,9 @@ class WikiRetriever:
         self._cache, self._lock = {}, threading.Lock()
 
     def domain_index(self, domain):
+        if domain.startswith("TB:"):
+            import textbook_index
+            return textbook_index.load()[domain[3:]]
         with self._lock:
             if domain not in self._cache:
                 self._cache[domain] = DomainIndex(self.root, domain, self.kg_mode)
@@ -249,7 +252,13 @@ class WikiRetriever:
         lex_query = " ".join([plan["search_query"], stem] + options + ents + plan.get("rewrites", []))
 
         cands = {}                                           # chunk id -> (graph, text, domain, pos)
-        for rank_i, dom in enumerate(domains):
+        search = [(i, d) for i, d in enumerate(domains)]
+        if config.KB_SOURCES in ("wiki+tb", "tb"):
+            import textbook_index
+            tb = textbook_index.load()
+            tbs = [(i, "TB:" + d) for i, d in enumerate(domains) if d in tb]
+            search = tbs if config.KB_SOURCES == "tb" else search + tbs
+        for rank_i, dom in search:
             ix = self.domain_index(dom)
             dense = ix.dense(Q)
             lex = ix.lex.scores(lex_query)
@@ -325,7 +334,8 @@ class WikiRetriever:
             for pos in sorted(groups[(dom, doc)]):
                 i += 1
                 ch = ix.chunks[pos]
-                blocks.append(f"[{i}] {dom} > {ix.docs[doc]['title']} > {ch['h']}\n{ch['t']}")
+                src = f"Textbook ({dom[3:]})" if dom.startswith("TB:") else dom
+                blocks.append(f"[{i}] {src} > {ix.docs[doc]['title']} > {ch['h']}\n{ch['t']}")
         return "\n\n".join(blocks)
 
 
@@ -413,6 +423,116 @@ def _truncation_vote(messages, system, user, valid, letters, thought1, budget, t
     return out
 
 
+# ----------------------------------------------------------------------------- domain-adaptive answering
+# Formulator's top domain decides how many answer agents a question gets (budget 5 incl. the formulator):
+#   Business               : student (no passages, + carry) -> calculation teacher                <= 4
+#   Psychology, Philosophy : student A (passages) + student B (closed-book) -> teacher if they differ <= 4
+#   Law, History, other    : A + B -> teacher if they differ -> final check                          <= 5
+TEACHER_SYSTEM = """You are the teacher who settles a multiple-choice exam question that two students answered.
+You get the question, optional encyclopedia passages, and each student's answer with their reasoning (a reasoning
+may be cut off). The students disagree or one did not finish. Do not trust either student by default: check the
+disputed points yourself against what you know and the passages, then decide. Reason briefly.
+Finish with exactly one final line: [ANSWER]: (X)"""
+
+CALC_TEACHER_SYSTEM = """You check a student's solution to a multiple-choice business/economics question.
+Recompute every step yourself: the formula used, each number taken from the question, and each arithmetic step.
+Keep the student's answer unless you find a specific error (wrong formula, misread number, arithmetic mistake);
+in that case give the corrected option. Reason briefly.
+Finish with exactly one final line: [ANSWER]: (X)"""
+
+FINAL_CHECK_SYSTEM = """You give a final check of a chosen answer to a multiple-choice exam question.
+Keep the chosen answer unless you find a clear, specific error in it (a misstated rule or fact, a misread detail of
+the question, a calculation mistake). Do not switch answers on a vague doubt. Reason briefly.
+Finish with exactly one final line: [ANSWER]: (X)"""
+
+ADAPTIVE_GROUP = {"Business": "calc", "Psychology": "pair", "Philosophy": "pair",
+                  "Law": "pair_check", "History": "pair_check"}
+
+
+def _student(system, user, valid, letters, budget, carry=True):
+    """one reasoning answer; carry the cut-off reasoning into a 1-line commit call when allowed."""
+    raw = llm.chat([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                   budget=budget, reasoning=llm.stage_reasoning(config.ANSWER_REASONING))
+    meta, thought = llm.last_meta(), llm.last_reasoning()
+    out = {"letter": extract_letter(raw, letters), "raw": raw, "thought": thought,
+           "finish": meta.get("finish_reason"), "carried": False}
+    if out["letter"] is None and carry and thought and budget.left >= 1:
+        out["letter"] = extract_letter(_carry_call(user, valid, [thought[-config.CARRY_REASONING_CHARS:]], budget),
+                                       letters)
+        out["carried"] = True
+    return out
+
+
+def _work(s, n=3000):
+    """what a teacher sees of a student's work: the written solution, else the end of the reasoning."""
+    text = (s["raw"] or "").strip()
+    if len(text) < 80 and s["thought"]:
+        text = "(reasoning, last part)\n..." + s["thought"][-n:]
+    return text[-n:] + f"\n=> answer: ({s['letter']})" if s["letter"] else text[-n:] + "\n=> (no answer given)"
+
+
+def _teacher(system, user, budget, letters):
+    raw = llm.chat([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                   budget=budget, reasoning=llm.stage_reasoning(config.ANSWER_REASONING))
+    return extract_letter(raw, letters), llm.last_meta().get("finish_reason")
+
+
+ADAPTIVE_GROUP_V2 = {"Business": "single"}     # v2: Business = the normal single answer (teacher never helped there)
+
+TEACHER_PICK_SYSTEM = """You are the teacher who settles a multiple-choice exam question that two students answered
+differently. You get the question, optional encyclopedia passages, and each student's written work.
+Compare the two answers on the disputed point only and pick the correct one (it may also be a third option if both
+are clearly wrong). Do not explain at length.
+Finish with exactly one final line: [ANSWER]: (X)"""
+
+
+def adaptive_answer(system, user, closed_user, question, valid, letters, budget, domain, trace):
+    """v2 (12/12): student A (passages) + student B (closed-book), no carry for the students.
+    both answered & agree -> done; both answered & differ -> teacher, reasoning none (cannot be cut off);
+    only one answered -> that answer; none answered -> one carry call with both cut-off reasonings.
+    Max calls: formulator 1 + 2 students + 1 = 4."""
+    info = {"group": "pair_v2"}
+    a = _student(system, user, valid, letters, budget, carry=False)
+    b = _student(system, closed_user, valid, letters, budget, carry=False)
+    info.update(a=a["letter"], b=b["letter"], a_finish=a["finish"], b_finish=b["finish"])
+    if a["letter"] and b["letter"]:
+        if a["letter"] == b["letter"]:
+            final, info["case"] = a["letter"], "agree"
+        else:
+            final, info["case"] = a["letter"], "teacher"
+            if budget.left >= 1:
+                raw = llm.chat([{"role": "system", "content": TEACHER_PICK_SYSTEM},
+                                {"role": "user", "content": f"{user}\n\n[Student A]\n{_work(a)}\n\n[Student B]\n{_work(b)}"}],
+                               budget=budget, reasoning="none")
+                t = extract_letter(raw, letters)
+                info["teacher"] = t
+                final = t or final
+    elif a["letter"] or b["letter"]:
+        final, info["case"] = a["letter"] or b["letter"], "one"
+        cut = b if a["letter"] else a
+        if config.ADAPTIVE_EXTRA and cut["thought"] and budget.left >= 1:
+            # v3: get the cut-off student's answer too (carry); differ -> teacher picks (reasoning none). max 5 calls
+            c = extract_letter(_carry_call(user, valid, [cut["thought"][-config.CARRY_REASONING_CHARS:]], budget), letters)
+            info["cut_carry"] = c
+            if c and c != final and budget.left >= 1:
+                cut = dict(cut, letter=c)
+                sa, sb = (a, cut) if a["letter"] else (cut, b)
+                raw = llm.chat([{"role": "system", "content": TEACHER_PICK_SYSTEM},
+                                {"role": "user", "content": f"{user}\n\n[Student A]\n{_work(sa)}\n\n[Student B]\n{_work(sb)}"}],
+                               budget=budget, reasoning="none")
+                t = extract_letter(raw, letters)
+                info["teacher"] = t
+                final = t or final
+    else:
+        final, info["case"] = None, "carry"
+        tails = [s["thought"][-config.CARRY_REASONING_CHARS // 2:] for s in (a, b) if s["thought"]]
+        if tails and budget.left >= 1:
+            final = extract_letter(_carry_call(user, valid, tails, budget), letters)
+    info["final"] = final
+    trace["adaptive"] = info
+    return f"[ANSWER]: ({final})" if final else ""
+
+
 def answer(retriever, prompt, letters, budget, mode="rag", domain_mode="llm", ewha=None):
     """-> (raw model output, trace).  mode = rag | llm_only (no retrieval, 1 call)."""
     valid = ", ".join(letters)
@@ -481,6 +601,12 @@ def answer(retriever, prompt, letters, budget, mode="rag", domain_mode="llm", ew
         trace["law_rule"] = True
     messages =[{"role": "system", "content": system},
                 {"role": "user", "content": user}]
+    if config.ANSWER_MODE == "adaptive" and plan is not None:
+        top = ([d for d in plan.get("domains", []) if d != "Ewha"] or ["Other"])[0]
+        if ADAPTIVE_GROUP_V2.get(top) != "single":
+            question = f"Question:\n{prompt}\n\nValid options: {valid}"
+            raw = adaptive_answer(system, user, question, question, valid, letters, budget, top, trace)
+            return raw, trace
     raw = llm.chat(messages, budget=budget, reasoning=llm.stage_reasoning(config.ANSWER_REASONING))
     meta = llm.last_meta()
     trace["answer_call"] = meta                      # finish_reason == "length": reasoning ate max_tokens

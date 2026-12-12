@@ -72,6 +72,9 @@ def main():
     ap.add_argument("--law-concise", type=int, choices=[0, 1], default=None)
     ap.add_argument("--vote", type=int, choices=[0, 1], default=None)
     ap.add_argument("--formulator-style", default=None, choices=["base", "rich", "rich2", "rich_dom"])
+    ap.add_argument("--adaptive-extra", type=int, choices=[0, 1], default=None)
+    ap.add_argument("--kb", default=None, choices=["wiki", "wiki+tb", "tb"], help="retrieval sources")
+    ap.add_argument("--answer-mode", default=None, choices=["single", "adaptive"])
     ap.add_argument("--context-nodes", type=int, default=None, help="passages given to the answer call")
     ap.add_argument("--max-context-chars", type=int, default=None)
     ap.add_argument("--option-aware", type=int, choices=[0, 1], default=None,
@@ -108,8 +111,14 @@ def main():
         config.LAW_CONCISE = bool(args.law_concise)
     if args.vote is not None:
         config.TRUNCATION_VOTE = bool(args.vote)
+    if args.adaptive_extra is not None:
+        config.ADAPTIVE_EXTRA = bool(args.adaptive_extra)
+    if args.kb:
+        config.KB_SOURCES = args.kb
     if args.formulator_style:
         config.FORMULATOR_STYLE = args.formulator_style
+    if args.answer_mode:
+        config.ANSWER_MODE = args.answer_mode
     if args.context_nodes:
         config.CONTEXT_NODES = args.context_nodes
         config.MAX_CONTEXT_NODES = args.context_nodes
