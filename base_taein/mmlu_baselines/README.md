@@ -69,10 +69,24 @@ B1-TW = `mmlu_b1` B1(교재 45종 + Wiki, top-5, 500/100 청크). Holm 보정은
 - 잡음 기준(B0 대 B0 재실행, 1,977): psychology +3.7%p(p=0.017, Holm 0.083), 그 밖의 분야 p≥0.30.
 - 1,977은 dev를 포함하고, 이 분석은 분할 전 B1 README에서 이미 본 데이터다.
 
-## 3. G4 (준비만, 미실행)
+## 3. G4 (12/12 실행)
 
 reasoning low 4회 + 합친 salvage 1회(최대 5회, front 없음). G의 reasoning 3샘플(`mmlu_rag2/logs/g_re-low_vote_t10_dev.jsonl`, 읽기만)에 같은 설정의 4번째 샘플을 새로 받아 붙이고, salvage는 4샘플 기준으로 새로 호출한다.
 
 - 실행: `setsid nohup logs/run_g4_dev.sh > logs/run_g4_dev.out 2>&1 < /dev/null &` (다른 실행과 API 한도를 나눠 쓰므로 `WORKERS=4`로 낮출 수 있음, 단계마다 `--resume`)
 - 순서: `mmlu_rag2/run_gen.py --n 1`(→ `logs/g4_extra1_low_t10_dev.jsonl`) → `merge_g4.py`(→ `logs/g4_low_t10_dev.jsonl`) → `mmlu_rag2/salvage.py --combined`(→ `.salvage_all.jsonl`) → `analyze_g4.py`(→ `results/g4_dev.out`, G·G 재실행·B0 다수결5와 대응 비교)
 - 샘플 1~3(12/05)과 4(실행일)의 실행일이 다르다.
+
+결과 (dev 500, 2026-12-12 16:46–17:07, `results/g4_dev.out`)
+- 새 호출: reasoning 500(오류 0, 잘림 233/500) + salvage 307(필요 307문항 모두 응답, 오류 0, 파싱 실패 0, salvage 잘림 0, prompt 최대 17,243토큰). 문항당 호출 평균 4.61·최대 5.
+- 잘린 샘플 926/2,000, 4개 모두 잘린 문항 156(G: 693/1,500, 3개 모두 잘린 문항 170).
+- 정확도 75.8%. 분야별(business/history/law/philosophy/psychology) 92.1/67.7/68.3/71.3/79.2(G 89.1/69.8/63.4/72.3/78.2, G 재실행 88.1/68.8/69.3/73.3/80.2).
+
+| 대응 비교 (a → G4) | a | G4 | 차이 [95% CI] | McNemar p |
+|---|---:|---:|---|---:|
+| G | 74.6 | 75.8 | +1.2 [−0.8, +3.2] | 0.35 |
+| G 재실행 | 76.0 | 75.8 | −0.2 [−2.2, +1.8] | 1.00 |
+| B0 다수결 5 | 67.8 | 75.8 | +8.0 [+5.0, +11.0] | <0.001 |
+
+- G와 G4는 reasoning 샘플 3개를 공유한다. G와 G 재실행은 salvage만 다르다.
+- `logs/g4_low_t10_dev.jsonl`(21MB)은 커밋하지 않는다. 두 입력 로그로 `python merge_g4.py`를 실행하면 다시 만들어진다.

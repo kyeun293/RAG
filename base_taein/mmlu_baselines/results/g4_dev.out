@@ -1,0 +1,8 @@
+G4: truncated samples 926/2000, questions with all 4 cut 156, salvage needed 307, answered 307, errors 0, salvage unparsed 0, salvage cut 0
+G4 accuracy 75.8%  calls mean 4.61 max 5
+by category: business 92.1 history 67.7 law 68.3 philosophy 71.3 psychology 79.2
+
+paired (a -> G4)  n  acc_a  acc_b  diff  [95% CI]  only_a only_b
+G->G4         500   74.6   75.8   +1.2 [ -0.8,  +3.2]   11   17  p=0.345
+G-rerun->G4   500   76.0   75.8   -0.2 [ -2.2,  +1.8]   14   13  p=1.000
+B0-vote5->G4  500   67.8   75.8   +8.0 [ +5.0, +11.0]   14   54  p=0.000
