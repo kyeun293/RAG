@@ -17,13 +17,13 @@
 
 ## 0. 요약
 
-- **기준선:** 1,977문항에서 B0(검색 없음) 65.5%, B1(단순 RAG) 62.0~64.0%다. 단순 RAG는 B0보다 높지 않았다.
+- **기준선:** 1,977문항에서 B0(검색 없음) 65.5%, B1(단순 RAG) 62.0~64.0%다. B1-T·W는 B0보다 유의하게 낮았고, B1-TW는 −1.5%p(p=0.16)였다.
 - **G:** reasoning low 3회, 잘린 추론에서 답을 받는 salvage 1회, 다수결을 합친 구성이다.
   - dev 74.6~76.0%, 1,977문항 74.7%다.
   - B0 대비 +9.2%p(p<0.001)이고, 후보 선택에 쓰지 않은 test 1,477에서도 +9.0~9.3%p였다.
   - 이 향상은 생성 쪽에서 나왔고 검색 효과가 아니다.
 - **검색 근거 투입:** B1, HyDE, 선택지별 검색, BookRAG, CRAG식 필터, 압축, verifier 등을 시도했다. 대응하는 검색 없는 실행보다 유의하게 높은 구성은 없었다.
-  - 유의하게 낮은 구성: BookRAG v1·v2+G, HyDE+G, HyDE-G2, A3, SHUF 등.
+  - 유의하게 낮은 구성: BookRAG v1·v2+G, HyDE+G, HyDE-G2, A3 등.
   - 차이를 검출하지 못한 구성: Goe, E, Comp, CRAGk 등.
 - **전체 평가 (12/12, 1,977):** G 74.7, G-min 74.8, Goe 75.0, E 74.9%. 시스템 간 차이는 ≤0.3%p, p≥0.55다.
 - **상태:** 최종 MMLU 시스템은 정하지 않았다. 제출 형식으로 돌릴 단일 `run.py`는 없다(8절). 학칙 문항은 범위 밖이다.
@@ -49,10 +49,10 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 |---|---|---|---|---|
 | ~12/03 | (저장소 밖: 코퍼스) | 교재 KB 원본 | 추가 21종 수집·권리 검토·업로드, OpenStax 24종 업로드·라이선스 확인 | Drive README |
 | 12/03~04 | `mmlu_b1` | KB만 바꾼 단순 RAG | T 62.0, W 63.3, TW 64.0% 대 B0 65.5%. B0 재실행 시 문항의 12%가 정오 변경 | `mmlu_b1/README.md` 결과 |
-| 12/04 | `mmlu_improved` | 분할, 다수결, context 조건 | B0 다수결 67.2%. 검색 변형은 모두 B0 다수결 이하 | `mmlu_improved/README.md` |
-| 12/04~05 | `mmlu_rag2` | reasoning_effort, 잘림, 근거 위치 | reasoning만 켜면 낮아짐. salvage를 붙인 G 74.6~76.2%. 근거 투입은 향상 없음 | `mmlu_rag2/README.md` 1, 3절 |
+| 12/04 | `mmlu_improved` | 분할, 다수결, context 조건 | B0 다수결 67.2%. 검색 변형 중 B0 다수결보다 유의하게 높은 것 없음(최고 67.4%, +0.2%p, p=1.00) | `mmlu_improved/README.md` |
+| 12/04~05 | `mmlu_rag2` | reasoning_effort, 잘림, 근거 위치 | reasoning만 켜고 투표하면 B0 다수결보다 낮음(잘린 샘플은 답이 없음). salvage를 붙인 G 74.6~76.2%. 근거 투입은 대응 실행보다 유의하게 높은 것 없음 | `mmlu_rag2/README.md` 1, 3절 |
 | 12/05~06 | `mmlu_bookrag` | 트리·엔티티 구조 검색 | v1+G 70.2, v2+G 70.8%로 G보다 유의하게 낮음 | `mmlu_bookrag/README.md` 1절 |
-| 12/06 | `mmlu_bookrag_plus` | HyDE, CRAG식 필터, 압축 | 69.8~73.2%. 대응 G보다 높은 것 없음 | `mmlu_bookrag_plus/README.md` 3절 |
+| 12/06 | `mmlu_bookrag_plus` | HyDE, CRAG식 필터, 압축 | 69.8~73.2%. 모두 대응 G·G2보다 수치상 낮음(유의한 것: HyDE, HyDE-G2) | `mmlu_bookrag_plus/README.md` 3절 |
 | 12/08~11 | `mmlu_bookrag_c4` | front 1 + agent 4 설계 | front v5 고정. A1~A4, E, V0~V3, effort 섞기, T07/SHUF/BUDGET, FG/FGOE 모두 G보다 유의하게 높지 않음 | `mmlu_bookrag_c4/README.md` |
 | 12/12 | `mmlu_full_eval` | 후보 4개를 1,977 + 공식 샘플 13에서 | 74.7~75.0%, 시스템 간 p≥0.55 | `mmlu_full_eval/README.md` Results |
 | 12/12 | `mmlu_baselines` (미커밋) | 검색 없이 투표만 했을 때 | B0 다수결 N=1~5: 63.4~67.8%. G4는 준비만 함 | `mmlu_baselines/README.md` |
@@ -123,15 +123,15 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | B1-T / W / TW | mmlu_b1 | dense top-5 | 1 | 1,977: 62.0 / 63.3 / 64.0% | B0 대비 −3.5 (p<0.001) / −2.2 (p=0.034) / −1.5 (p=0.16) |
 | B0 다수결 | mmlu_improved, mmlu_baselines | T=1.0 | 3 (N=5는 5) | N=3 67.2, N=5 67.8% | B0 1회 대비 +3.2 (p=0.048) / +3.8 (p=0.014) |
 | B1-TW 다수결 | mmlu_improved | T=1.0, 3회 | 3 | 63.8% | B0 다수결 대비 −3.4 (p=0.09) |
-| 1차 변형 4종 | mmlu_improved | 유사도 게이트, 불확실할 때만 context, stem query, context 혼합 | ≤5 | 63.2~67.4% | B0 다수결보다 높은 것 없음 |
+| 1차 변형 4종 | mmlu_improved | 유사도 게이트, 불확실할 때만 context, stem query, context 혼합 | ≤5 | 63.2~67.4% | B0 다수결보다 유의하게 높은 것 없음(최고 67.4%, p=1.00) |
 | reasoning만 | mmlu_rag2 | effort minimal~high, 투표만 | 3 | 61.0~64.2% | B0 다수결 대비 low~high 낮음 (p≤0.025) |
 | **G** | mmlu_rag2 | low 3 + 합친 salvage | 4 | 74.6 / 재실행 76.0%; 1,977: 74.7% | B0 다수결 대비 높음 (p<0.001) |
 | G-min | mmlu_rag2 | salvage만 minimal | 4 | 76.2%; 1,977: 74.8% | 1,977에서 G 대비 p=0.81 |
 | G + B1-TW (reasoning 호출에) | mmlu_rag2 | medium | 4~5 | 72.0 / 71.8% | 검색 없는 같은 실행 72.8% 대비 p=0.68 / 0.58 |
 | **Goe** | mmlu_rag2 | salvage에 B1 선택지별 근거 | 4 | 76.6%; 1,977: 75.0% | G 재실행 대비 p=0.66; 1,977에서 G 대비 +0.3 (p=0.55) |
 | HyDE 근거 | mmlu_rag2 | salvage 또는 reasoning 호출에 | 5 | 75.0 / 73.4% | reasoning 투입: G 계열 대비 p=0.08~0.50 |
-| 5번째 재판단 | mmlu_rag2 | 약한 표에서 근거 유무로 | 5 | 69.0 / 69.2% | G보다 낮음 |
-| blind 라우팅 | mmlu_rag2 | 판정 후 context 선택 | 5~6 | 71.6~75.2% | 검색 없는 실행 이하 |
+| 5번째 재판단 | mmlu_rag2 | 약한 표에서 근거 유무로 | 5 | 69.0 / 69.2% | G보다 낮음(+13/−41, +12/−39). 근거 유무 간 검정 없음 |
+| blind 라우팅 | mmlu_rag2 | 판정 후 context 선택 | 5~6 | 71.6~75.2% | 검색 없는 대응 실행(72.8 / 74.6~76.2%)과 비슷한 범위, 검정 없음 |
 | BookRAG none 다수결 v1 | mmlu_bookrag | Formulator + none 3회 | 4 | T 61.2, TW 60.6% | B0 다수결 대비 낮음 (p=0.002 / 0.001) |
 | BookRAG-TW v1 / v2 + G | mmlu_bookrag | Formulator + G | 5 | 70.2 / 70.8% | G 대비 낮음 (p=0.015 / 0.029) |
 | HyDE / Comp / Comp-noHyDE / Comp800 + G | mmlu_bookrag_plus | BookRAG v2 + 기법 | 5 | 70.0 / 72.6 / 73.2 / 71.2% | G 대비 p=0.010 (낮음) / 0.26 / 0.48 / 0.060 |
@@ -140,7 +140,7 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | A3 / A4 | mmlu_bookrag_c4 | front v5 + CRAG / CRAGk + G2 | 5 | 68.8 / 71.2% | G2 대비 p=0.002 (낮음) / 0.15 |
 | **E** | mmlu_bookrag_c4 | salvage에 BookRAG 선택지별 근거 | 5 | 75.6%; 1,977: 74.9% | G 대비 p=0.30; 1,977에서 +0.2 (p=0.71) |
 | V0~V3 | mmlu_bookrag_c4 | verifier | 5 | 73.8~75.2% | G·G 재실행보다 높은 것 없음. V3는 G-min·Goe보다 낮음 |
-| effort 섞기 6종 | mmlu_bookrag_c4 | low와 minimal 섞기 | 5 | 68.2~72.8% | G 대비 낮음 (D1만 p=0.15) |
+| effort 섞기 6종 | mmlu_bookrag_c4 | low와 minimal 섞기 | 5 | 68.2~72.8% | 5종은 G 대비 낮음 (p≤0.002). D1은 −1.8%p, p=0.15 |
 | T07 / BUDGET / SHUF / SHUF2 | mmlu_bookrag_c4 | reasoning 새로 실행 | 5 | 74.2 / 74.0 / 67.8 / 66.2% | p≥0.15 / SHUF 둘은 p<0.001 (낮음) |
 | FG / FGOE | mmlu_bookrag_c4 | front 출력을 agent prompt에 | 5 | 73.8 / 73.4% | G 대비 p=0.68 / 0.46; FGOE는 Goe 대비 p=0.029 (낮음) |
 | cbq (HQ, CB, H0, DQ, D0) | mmlu_cbq | closed-book 답·query + dense/BM25 RRF + 4회 | 5 | 실행 중 | 주 비교: HQ 대 CB |
@@ -160,27 +160,27 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 
 | 기법 | 적용한 곳 | 결과 |
 |---|---|---|
-| Dense 검색 top-k | B1, 대부분 | B1은 B0보다 높지 않음. k>5는 D1만 측정(정확도 실행 없음) |
+| Dense 검색 top-k | B1, 대부분 | B1은 B0보다 수치상 낮음(TW는 p=0.16). k>5는 D1만 측정(정확도 실행 없음) |
 | KB 선택 T/W/TW | B1, BookRAG | B1에서 TW > T (+2.0%p, p=0.039). BookRAG T와 TW는 p=0.84 |
 | Self-consistency | 1차, 기준선, G | B0에서 N=3 +3.2%p (p=0.048). N=3/4/5 간 차이는 유의하지 않음 |
-| Temperature | 1차, T07 | 1.0으로 고정(T1.0−T0 p=0.09). T07은 G와 차이 없음 |
+| Temperature | 1차, T07 | 1.0으로 고정(T1.0−T0 p=0.09). T07은 G와 유의한 차이 없음 (p=0.87) |
 | Reasoning effort | 2차, c4 | effort만 켜면 잘림으로 낮아짐. 섞기는 G보다 낮음 |
-| **Salvage** | 2차 이후 | 가장 큰 향상(B0 다수결 대비 +7~9%p). salvage 재실행만으로 약 1.5%p 변동 |
+| **Salvage** | 2차 이후 | reasoning low와 함께 쓴 G가 B0 다수결 대비 +7.4~8.8%p (p<0.001). salvage 없이 같은 low 샘플로 투표하면 62.6%. salvage 재실행만으로 약 1.5%p 변동 |
 | 근거를 넣는 위치 | 2차, BookRAG, c4 | reasoning / salvage / 5번째 호출 어느 쪽도 대응 실행보다 유의하게 높지 않음 |
 | 선택지별 검색 | Goe, E, FGOE | dev 수치상 최고(76.6 / 75.6%). 1,977에서는 G 대비 +0.2~0.3%p (p≥0.55) |
-| Query 변형 | 1차, 2차 | stem query는 검색이 절반 바뀌어도 정확도가 같음 (p=0.83) |
+| Query 변형 | 1차, 2차 | stem query는 검색이 절반 바뀌었지만 정확도 차이 −0.6%p (p=0.83) |
 | HyDE | 2차, plus | D1은 단일 query 중 최고. 정확도 향상 없음. BookRAG에 붙이면 낮음 (p=0.010) |
-| 유사도·불확실성 게이트 | 1차 | B0 다수결을 넘지 못함 |
-| LLM 판정 → 라우팅 | 2차 | 검색 없는 실행 이하 |
-| CRAG식 필터 | plus, A3·A4 | G2보다 높지 않음. 목록 형식 출력은 약 11% 파싱 실패, 키 형식은 0 |
+| 유사도·불확실성 게이트 | 1차 | B0 다수결보다 유의하게 높은 것 없음 (최고 +0.2%p, p=1.00) |
+| LLM 판정 → 라우팅 | 2차 | 검색 없는 대응 실행과 비슷한 범위, 검정 없음 |
+| CRAG식 필터 | plus, A3·A4 | 모두 G2보다 수치상 낮음(A3 p=0.002, CRAGk p=0.23). 목록 형식 출력은 약 11% 파싱 실패, 키 형식은 0 |
 | 문장 압축 | plus, A2 | G 대비 p=0.39~0.48 |
 | 구조 청킹 + breadcrumb | BookRAG | 이 기법만 분리한 실험 없음 |
 | Dense + BM25 | BookRAG(가중합), cbq(RRF) | B1 청크 위 hybrid는 cbq에서 실행 중 |
-| 엔티티 그래프 + skyline | BookRAG | v2에서 작동하게 해도 v1과 같음 (p=0.78) |
-| Query 재작성 / domain 분류 | Formulator, front v5 | front v5 domain: dev 92.0%(prompt를 맞춘 데이터), test 93.1%. D1은 대조군과 차이 없음 |
-| front 출력을 prompt에 | FG, FGOE | G보다 높지 않음 |
-| Verifier | V0~V3 | G보다 높지 않음. 사전 규칙에 따라 4회 후 중단 |
-| 선택지 섞기 | SHUF | salvage 정답률이 떨어져 유의하게 낮음 |
+| 엔티티 그래프 + skyline | BookRAG | v2에서 작동하게 해도 v1과 +0.6%p (p=0.78) |
+| Query 재작성 / domain 분류 | Formulator, front v5 | front v5 domain: dev 92.0%(prompt를 맞춘 데이터), test 93.1%. D1은 대조군과 유의한 차이 없음 (43.5 대 45.7%, p=0.86) |
+| front 출력을 prompt에 | FG, FGOE | G보다 수치상 낮음 (p=0.68 / 0.46) |
+| Verifier | V0~V3 | G·G 재실행보다 유의하게 높은 것 없음(최고 V0 75.2%). 사전 규칙에 따라 4회 후 중단 |
+| 선택지 섞기 | SHUF | 유의하게 낮음. 끝난 샘플 정확도는 G와 비슷했고 salvage 정답률이 낮았음 (35 대 58%) |
 | KB 축소·추가 | 2차(오프라인 분석만) | 실행하지 않음(보류) |
 
 ## 6. 폴더와 원격 상태
@@ -250,11 +250,11 @@ setsid nohup bash run_full.sh full > logs/run_full.out 2>&1 < /dev/null &
   - 이 결과를 BookRAG 방법론 전체로 일반화하지 않는다.
 - **CRAG는 원 논문과 다르다.** 웹 검색이 없고 판정기도 같은 LLM이다.
 - **temperature 1.0은 고정한 값이다.** 차이가 확인된 값은 아니다(p=0.09).
-- **B0 대비 +9%p는 호출 수가 다른 비교다.** B0는 1회, G는 최대 4회다. dev에서 다수결만으로 약 +3~4%p, 그 위에 reasoning + salvage가 +6.8%p(B0 다수결5 대비, p<0.001)다. B0 다수결은 1,977에서 실행하지 않았다.
+- **B0 대비 +9%p는 호출 수가 다른 비교다.** B0는 1회, G는 최대 4회다. dev에서 B0 1회→B0 다수결5는 +3.8%p(p=0.014), B0 다수결5→G는 +6.8%p(p<0.001)였다. 두 비교는 따로 한 것이라 더해서 몫을 나누는 분해로 읽지 않는다. B0 다수결은 1,977에서 실행하지 않았다.
 - **test 1,477은 12/12 전체 평가에서 이미 한 번 썼다.** B1 History 분석은 분할 전에 1,977 전체를 보고 했다.
 - **dev 비교 구성 수가 많다(1차와 2차를 합쳐 약 70개).** 전체 평가에서 네 후보의 dev 수치는 이전 dev 실행보다 1.0~2.6%p 낮았고, dev 순위도 재현되지 않았다.
 - **네 시스템은 구분되지 않는다.** "효과 없음"이 아니라 "차이를 검출하지 못함"이다. 시스템 간에 다른 것은 salvage 호출 하나이고, 그 호출이 쓰인 문항은 1,113/1,990(56%)이다.
-- **D1 수치는 상한이다.** "근거가 있어도 BookRAG는 틀린다"는 12/06 해석은 철회했다. 유의하게 남은 결과는 500문항 전체의 손해뿐이다.
+- **D1 수치는 상한이다.** "근거가 있어도 BookRAG는 틀린다"는 12/06 해석은 철회했다. 부분집합 비교는 유의하지 않았다. 유의한 결과는 500문항 전체에서 BookRAG+G가 G보다 낮은 것과, v1의 salvage 전 정확도가 낮은 것(p=0.022)이다.
 - **분야별 수치는 대부분 검정하지 않았다.** 같은 B0 재실행에서도 분야별 3~4%p, p<0.05가 나왔다(psychology +3.7%p, p=0.017).
 - **front v5 test 정확도는 12/12에 새로 계산했다.** `mmlu_full_eval/logs/full/front.jsonl`과 gold category로 계산했고 API 호출은 없었다. README에는 아직 없다.
   - test 93.1%, domain 없음 14개.
