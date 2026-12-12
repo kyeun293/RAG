@@ -1,0 +1,28 @@
+{
+ "started": "2026-12-12T17:21:30+0900",
+ "git_commit": "69ecffbee6b21cb7ad0173c7e10a8ec0689d755f",
+ "args": {
+  "input": "../mmlu_full_eval/data/full_ts13.csv",
+  "split": "all",
+  "output": "results/full/g4_extra1.csv",
+  "n": 1,
+  "temperature": 1.0,
+  "reasoning_effort": "low",
+  "early_stop": false,
+  "limit": null,
+  "workers": 14,
+  "resume": true,
+  "hits_from": null,
+  "short": false,
+  "qids": null,
+  "log_dir": "logs/full"
+ },
+ "input_rows": 1990,
+ "chat_model": "solar-mini4-260922",
+ "max_tokens": 4096,
+ "temperature": 1.0,
+ "reasoning_effort": "low",
+ "n": 1,
+ "system_prompt": "You are an expert answering a multiple-choice exam question.\n- For calculations, write out each step.\n- Compare the options carefully and eliminate wrong ones.\nReason concisely, then finish with exactly one final line: [ANSWER]: (X)",
+ "system_prompt_sha256": "07353cd2a82134a8f3347b6182d031685f2b4a675e1d587c198a28af52656b30"
+}

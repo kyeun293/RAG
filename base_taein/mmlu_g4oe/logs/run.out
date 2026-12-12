@@ -1,0 +1,81 @@
+=== start 2026-12-12T17:21:29+09:00  commit 69ecffbe
+=== 1 full reasoning sample 4 (background) 2026-12-12T17:21:29+09:00
+=== 2 dev G4oe salvage 2026-12-12T17:21:29+09:00
+=== 2 end 2026-12-12T17:25:52+09:00 exit 0
+=== waiting for sample 4 2026-12-12T17:25:52+09:00
+  vote acc sample      :  69.2%  (13 q)
+records logs/full/g4_extra1.jsonl: missing 0
+=== 1 end 2026-12-12T18:04:44+09:00 exit 0
+records logs/full/g4_extra1.jsonl: missing 0
+Saved logs/full/g4.jsonl: 1990 questions x 4 samples, truncated 3603/7960
+=== 3 salvage G4oe 2026-12-12T18:04:45+09:00
+=== 3 salvage G4oe end 2026-12-12T18:21:55+09:00 exit 0
+=== 3 salvage G4 2026-12-12T18:21:55+09:00
+=== 3 salvage G4 end 2026-12-12T18:38:52+09:00 exit 0
+=== 4 report 2026-12-12T18:38:52+09:00
+== full run (samples 1-3 of ../mmlu_full_eval; no front call counted)
+   G: questions 1990/1990, reasoning errors 0, truncated 2684/5970, all-3-cut 672; salvage needed 1113, answered 1113, error rows 0, unparsed 1, cut 0; no vote -> 'A' 1; calls mean 3.56 max 4
+   G-min: questions 1990/1990, reasoning errors 0, truncated 2684/5970, all-3-cut 672; salvage needed 1113, answered 1113, error rows 0, unparsed 1, cut 0; no vote -> 'A' 1; calls mean 3.56 max 4
+   Goe: questions 1990/1990, reasoning errors 0, truncated 2684/5970, all-3-cut 672; salvage needed 1113, answered 1113, error rows 0, unparsed 2, cut 0; no vote -> 'A' 1; calls mean 3.56 max 4
+   E: questions 1990/1990, reasoning errors 0, truncated 2684/5970, all-3-cut 672; salvage needed 1113, answered 1113, error rows 1, unparsed 2, cut 0; no vote -> 'A' 2; calls mean 3.56 max 4
+   G4: questions 1990/1990, reasoning errors 0, truncated 3603/7960, all-4-cut 621; salvage needed 1168, answered 1168, error rows 2, unparsed 0, cut 0; no vote -> 'A' 0; calls mean 4.59 max 5
+   G4oe: questions 1990/1990, reasoning errors 0, truncated 3603/7960, all-4-cut 621; salvage needed 1168, answered 1168, error rows 0, unparsed 1, cut 0; no vote -> 'A' 1; calls mean 4.59 max 5
+
+   accuracy: all1977  dev500  test1477  samples13  | business / history / law / philosophy / psychology (1,977)
+   G      74.7  73.6  75.0  69.2  | 86.5 / 69.8 / 63.5 / 72.5 / 80.8
+   G-min  74.8  73.6  75.2  61.5  | 87.8 / 69.0 / 63.2 / 74.0 / 79.8
+   Goe    75.0  74.4  75.2  61.5  | 87.0 / 69.0 / 65.0 / 73.2 / 80.2
+   E      74.9  74.0  75.2  69.2  | 87.5 / 70.3 / 63.5 / 72.5 / 80.2
+   G4     75.6  74.6  76.0  69.2  | 87.2 / 69.5 / 65.8 / 74.5 / 80.8
+   G4oe   75.3  74.8  75.4  76.9  | 87.5 / 69.5 / 65.0 / 73.8 / 80.2
+   B0     65.5 (1,977)  test1477 66.0
+   B0-rerun 65.5 (1,977)  test1477 65.9
+   B1-TW  64.0 (1,977)  test1477 64.5
+-- all1977 (a -> b: b minus a, paired bootstrap 95% CI, exact McNemar)
+  G4 -> G4oe: 75.6 -> 75.3  -0.4%p [-1.2, +0.5]  +30/-37  p=0.464  (n=1977)
+  Goe -> G4oe: 75.0 -> 75.3  +0.3%p [-0.6, +1.3]  +48/-42  p=0.598  (n=1977)
+  G -> G4oe: 74.7 -> 75.3  +0.6%p [-0.3, +1.5]  +49/-37  p=0.235  (n=1977)
+  G -> G4: 74.7 -> 75.6  +1.0%p [+0.1, +1.9]  +55/-36  p=0.059  (n=1977)
+  E -> G4oe: 74.9 -> 75.3  +0.4%p [-0.6, +1.4]  +52/-44  p=0.475  (n=1977)
+  G-min -> G4oe: 74.8 -> 75.3  +0.5%p [-0.5, +1.4]  +48/-39  p=0.391  (n=1977)
+  B0 -> G4oe: 65.5 -> 75.3  +9.8%p [+8.0, +11.5]  +261/-68  p=0.000  (n=1977)
+  B0-rerun -> G4oe: 65.5 -> 75.3  +9.8%p [+8.0, +11.5]  +260/-67  p=0.000  (n=1977)
+  B1-TW -> G4oe: 64.0 -> 75.3  +11.2%p [+9.4, +13.1]  +300/-78  p=0.000  (n=1977)
+  B0 -> G4: 65.5 -> 75.6  +10.1%p [+8.3, +11.9]  +271/-71  p=0.000  (n=1977)
+-- test1477 (a -> b: b minus a, paired bootstrap 95% CI, exact McNemar)
+  G4 -> G4oe: 76.0 -> 75.4  -0.5%p [-1.5, +0.4]  +22/-30  p=0.332  (n=1477)
+  Goe -> G4oe: 75.2 -> 75.4  +0.3%p [-0.9, +1.4]  +39/-35  p=0.728  (n=1477)
+  G -> G4oe: 75.0 -> 75.4  +0.4%p [-0.7, +1.4]  +35/-29  p=0.532  (n=1477)
+  G -> G4: 75.0 -> 76.0  +0.9%p [-0.2, +2.1]  +43/-29  p=0.125  (n=1477)
+  E -> G4oe: 75.2 -> 75.4  +0.3%p [-0.9, +1.4]  +39/-35  p=0.728  (n=1477)
+  G-min -> G4oe: 75.2 -> 75.4  +0.2%p [-0.9, +1.3]  +35/-32  p=0.807  (n=1477)
+  B0 -> G4oe: 66.0 -> 75.4  +9.4%p [+7.4, +11.4]  +192/-53  p=0.000  (n=1477)
+  B0-rerun -> G4oe: 65.9 -> 75.4  +9.5%p [+7.5, +11.6]  +190/-49  p=0.000  (n=1477)
+  B1-TW -> G4oe: 64.5 -> 75.4  +11.0%p [+8.8, +13.1]  +222/-60  p=0.000  (n=1477)
+  B0 -> G4: 66.0 -> 76.0  +10.0%p [+7.9, +12.0]  +201/-54  p=0.000  (n=1477)
+-- dev500 (a -> b: b minus a, paired bootstrap 95% CI, exact McNemar)
+  G4 -> G4oe: 74.6 -> 74.8  +0.2%p [-1.2, +1.8]  +8/-7  p=1.000  (n=500)
+  Goe -> G4oe: 74.4 -> 74.8  +0.4%p [-1.2, +2.0]  +9/-7  p=0.804  (n=500)
+  G -> G4oe: 73.6 -> 74.8  +1.2%p [-0.6, +3.0]  +14/-8  p=0.286  (n=500)
+  G -> G4: 73.6 -> 74.6  +1.0%p [-0.6, +2.8]  +12/-7  p=0.359  (n=500)
+  E -> G4oe: 74.0 -> 74.8  +0.8%p [-1.0, +2.6]  +13/-9  p=0.523  (n=500)
+  G-min -> G4oe: 73.6 -> 74.8  +1.2%p [-0.6, +3.0]  +13/-7  p=0.263  (n=500)
+  B0 -> G4oe: 64.0 -> 74.8  +10.8%p [+7.4, +14.2]  +69/-15  p=0.000  (n=500)
+  B0-rerun -> G4oe: 64.4 -> 74.8  +10.4%p [+6.8, +13.8]  +70/-18  p=0.000  (n=500)
+  B1-TW -> G4oe: 62.8 -> 74.8  +12.0%p [+8.4, +15.8]  +78/-18  p=0.000  (n=500)
+  B0 -> G4: 64.0 -> 74.6  +10.6%p [+7.0, +14.2]  +70/-17  p=0.000  (n=500)
+
+== dev 500, earlier dev samples (12/05 G samples 1-3; G4/G4oe sample 4 from ../mmlu_baselines)
+   G: questions 500/500, reasoning errors 0, truncated 693/1500, all-3-cut 170; salvage needed 296, answered 296, error rows 0, unparsed 0, cut 0; no vote -> 'A' 0; calls mean 3.59 max 4
+   G-rerun: questions 500/500, reasoning errors 0, truncated 693/1500, all-3-cut 170; salvage needed 296, answered 296, error rows 0, unparsed 0, cut 0; no vote -> 'A' 0; calls mean 3.59 max 4
+   Goe: questions 500/500, reasoning errors 0, truncated 693/1500, all-3-cut 170; salvage needed 296, answered 296, error rows 0, unparsed 0, cut 0; no vote -> 'A' 0; calls mean 3.59 max 4
+   G4: questions 500/500, reasoning errors 0, truncated 926/2000, all-4-cut 156; salvage needed 307, answered 307, error rows 0, unparsed 0, cut 0; no vote -> 'A' 0; calls mean 4.61 max 5
+   G4oe: questions 500/500, reasoning errors 0, truncated 926/2000, all-4-cut 156; salvage needed 307, answered 307, error rows 0, unparsed 0, cut 0; no vote -> 'A' 0; calls mean 4.61 max 5
+   accuracy: G 74.6  G-rerun 76.0  Goe 76.6  G4 75.8  G4oe 76.2
+-- dev500 earlier samples (a -> b: b minus a, paired bootstrap 95% CI, exact McNemar)
+  G4 -> G4oe: 75.8 -> 76.2  +0.4%p [-1.2, +2.0]  +9/-7  p=0.804  (n=500)
+  Goe -> G4oe: 76.6 -> 76.2  -0.4%p [-2.2, +1.4]  +10/-12  p=0.832  (n=500)
+  G -> G4oe: 74.6 -> 76.2  +1.6%p [-0.4, +3.6]  +17/-9  p=0.169  (n=500)
+  G-rerun -> G4oe: 76.0 -> 76.2  +0.2%p [-1.8, +2.2]  +15/-14  p=1.000  (n=500)
+  G -> G4: 74.6 -> 75.8  +1.2%p [-0.8, +3.2]  +17/-11  p=0.345  (n=500)
+=== all done 2026-12-12T18:38:56+09:00
