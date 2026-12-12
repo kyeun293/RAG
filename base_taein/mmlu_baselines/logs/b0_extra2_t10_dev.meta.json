@@ -1,0 +1,29 @@
+{
+ "started": "2026-12-12T14:29:00+0900",
+ "git_commit": "67381672c9bc2ac94f5cd297fca3f330161c9eec",
+ "args": {
+  "mode": "llm",
+  "kb": "both",
+  "input": "/home/airlab/nlp_rag_project/RAG/base_taein/data/mmlu_pro_subset.csv",
+  "split": "dev",
+  "output": "../mmlu_baselines/results/b0_extra2_t10_dev.csv",
+  "n": 2,
+  "temperature": 1.0,
+  "early_stop": false,
+  "query": "full",
+  "k": 5,
+  "limit": null,
+  "log": "../mmlu_baselines/logs/b0_extra2_t10_dev.jsonl",
+  "workers": 8,
+  "resume": false
+ },
+ "input_rows": 500,
+ "chat_model": "solar-mini4-260922",
+ "max_tokens": 4096,
+ "temperature": 1.0,
+ "reasoning_effort": "none",
+ "n": 2,
+ "system_prompt": "You are an expert answering a multiple-choice exam question.\n- For calculations, write out each step.\n- Compare the options carefully and eliminate wrong ones.\nReason concisely, then finish with exactly one final line: [ANSWER]: (X)",
+ "system_prompt_sha256": "07353cd2a82134a8f3347b6182d031685f2b4a675e1d587c198a28af52656b30",
+ "split_sha256": "c60df2c59fcdbd9c916fcd51b33c39d254470982669d881680808444165e1b79"
+}

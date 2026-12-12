@@ -1,0 +1,52 @@
+dev questions: 500
+
+== 1. B0 self-consistency, T=1.0 (5 samples/question, unparsed samples 10/2500)
+N=1: first 1 samples  63.4%  mean over  5 subsets  63.1%
+N=2: first 2 samples  63.6%  mean over 10 subsets  63.4%
+N=3: first 3 samples  67.2%  mean over 10 subsets  66.1%
+N=4: first 4 samples  66.8%  mean over  5 subsets  66.6%
+N=5: first 5 samples  67.8%  mean over  1 subsets  67.8%
+single-sample accuracy by sample index: 63.4 64.2 60.8 63.8 63.4
+oracle (any of 5 correct): 79.4%
+
+paired (a -> b)  n  acc_a  acc_b  diff  [95% CI]  only_a only_b
+B0 1x T=0->vote3  500   64.0   67.2   +3.2 [ +0.2,  +6.2]   21   37  p=0.048
+B0 1x T=0->vote5  500   64.0   67.8   +3.8 [ +1.0,  +6.8]   18   37  p=0.014
+sample1->vote3  500   63.4   67.2   +3.8 [ +1.6,  +6.2]    8   27  p=0.002
+sample1->vote5  500   63.4   67.8   +4.4 [ +1.4,  +7.4]   17   39  p=0.005
+vote3->vote4  500   67.2   66.8   -0.4 [ -2.2,  +1.4]   12   10  p=0.832
+vote3->vote5  500   67.2   67.8   +0.6 [ -1.6,  +2.8]   14   17  p=0.720
+vote5->G      500   67.8   74.6   +6.8 [ +3.6, +10.0]   16   50  p=0.000
+vote5->G-rerun  500   67.8   76.0   +8.2 [ +5.2, +11.4]   13   54  p=0.000
+N=1 by category: business 77.2 history 53.1 law 51.5 philosophy 62.4 psychology 72.3
+N=3 by category: business 83.2 history 58.3 law 56.4 philosophy 63.4 psychology 74.3
+N=5 by category: business 81.2 history 58.3 law 60.4 philosophy 64.4 psychology 74.3
+
+== 2. closed-book (a) vs naive RAG (b) per category, dev
+
+B0 -> B1-TW
+group          n  acc_a  acc_b  diff  [95% CI]  only_a only_b
+all           500   64.0   62.8   -1.2 [ -5.0,  +2.8]   52   46  p=0.614
+business      101   78.2   77.2   -1.0 [ -8.9,  +6.9]    8    7  p=1.000  Holm p=1.000
+history        96   55.2   53.1   -2.1 [-11.5,  +7.3]   11    9  p=0.824  Holm p=1.000
+law           101   51.5   49.5   -2.0 [-12.9,  +8.9]   17   15  p=0.860  Holm p=1.000
+philosophy    101   61.4   61.4   +0.0 [ -7.9,  +7.9]    9    9  p=1.000  Holm p=1.000
+psychology    101   73.3   72.3   -1.0 [ -7.9,  +5.9]    7    6  p=1.000  Holm p=1.000
+
+B0-vote3 -> B1-TW-vote3
+group          n  acc_a  acc_b  diff  [95% CI]  only_a only_b
+all           500   67.2   63.8   -3.4 [ -7.2,  +0.2]   54   37  p=0.093
+business      101   83.2   79.2   -4.0 [ -9.9,  +1.0]    6    2  p=0.289  Holm p=1.000
+history        96   58.3   50.0   -8.3 [-18.7,  +2.1]   17    9  p=0.169  Holm p=0.843
+law           101   56.4   56.4   +0.0 [ -9.9,  +9.9]   14   14  p=1.000  Holm p=1.000
+philosophy    101   63.4   61.4   -2.0 [ -9.9,  +5.9]    9    7  p=0.804  Holm p=1.000
+psychology    101   74.3   71.3   -3.0 [ -9.9,  +4.0]    8    5  p=0.581  Holm p=1.000
+
+B0 -> B0-rerun
+group          n  acc_a  acc_b  diff  [95% CI]  only_a only_b
+all           500   64.0   64.4   +0.4 [ -2.6,  +3.4]   29   31  p=0.897
+business      101   78.2   79.2   +1.0 [ -5.9,  +7.9]    5    6  p=1.000  Holm p=1.000
+history        96   55.2   58.3   +3.1 [ -3.1,  +9.4]    3    6  p=0.508  Holm p=1.000
+law           101   51.5   51.5   +0.0 [ -9.9,  +9.9]   12   12  p=1.000  Holm p=1.000
+philosophy    101   61.4   60.4   -1.0 [ -7.9,  +5.9]    7    6  p=1.000  Holm p=1.000
+psychology    101   73.3   72.3   -1.0 [ -5.0,  +2.0]    2    1  p=1.000  Holm p=1.000
