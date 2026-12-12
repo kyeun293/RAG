@@ -185,15 +185,15 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 
 ## 6. 폴더와 원격 상태
 
-| 폴더 | 원격(origin/wiseji, 12/12 기준) | 먼저 볼 곳 | 핵심 파일 |
+| 폴더 | 원격(origin/wiseji, 12/12 push 후) | 먼저 볼 곳 | 핵심 파일 |
 |---|---|---|---|
 | `base_taein/mmlu_b1` | 있음 | README 결과, B0 변동, History 분석 | `run.py`, `b1_retriever.py`, `compare.py` |
 | `base_taein/mmlu_improved` | 있음 | 분할, temperature 결정 | `splits/split.csv`, `run_vote.py` |
 | `base_taein/mmlu_rag2` | 있음 | 1절 요약, 3.2 salvage, 3.4 D1 | `run_gen.py`, `salvage.py`, `analyze.py` |
 | `base_taein/mmlu_bookrag` | 있음 | 0절 데이터 형식, 1.5 진단, 3절 설계 | `bookrag_retriever.py`, `build_*.py`, `run_retrieve.py` |
-| `base_taein/mmlu_bookrag_plus` | 이 문서와 함께 push될 때 | 3절 | `crag.py`, `compress.py`, `compare_runs.py` |
-| `base_taein/mmlu_bookrag_c4` | 위와 같음 | 1.4, 2, 3.3~3.6절 | `front.py`, `option_retrieve.py`, `verify.py`, `gen3.py`, `front_g.py` |
-| `base_taein/mmlu_full_eval` | 위와 같음 | Results | `run_full.sh`, `report.py`, `with_input.py` |
+| `base_taein/mmlu_bookrag_plus` | 있음 | 3절 | `crag.py`, `compress.py`, `compare_runs.py` |
+| `base_taein/mmlu_bookrag_c4` | 있음 | 1.4, 2, 3.3~3.6절 | `front.py`, `option_retrieve.py`, `verify.py`, `gen3.py`, `front_g.py` |
+| `base_taein/mmlu_full_eval` | 있음 | Results | `run_full.sh`, `report.py`, `with_input.py` |
 | `base_taein/mmlu_baselines` | 미커밋 | – | – |
 | `base_taein/mmlu_cbq` | 미커밋(실행 중) | – | – |
 
