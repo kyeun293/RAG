@@ -183,3 +183,24 @@ MMLU 문항(Ewha는 rule로 별도 파이프라인):
 | adaptive v3 (v2 + 잘린 학생 carry 재확인) | 70.0% | - |
 
 v2 vs 단일(Wiki): dev+holdout 600문항 +47/−30(McNemar p=0.07). 같은 설정 재실행 차이가 ±3~4%p라 300문항 단위 비교는 주의.
+
+### 전체 데이터셋 결과 (12/12, 2,127문항, 기본값 설정)
+
+```
+python run.py --input all_questions.csv --output full_v2.csv --log logs/full_v2.jsonl --ewha-dir <Ewha 파이프라인 폴더> --workers 8
+```
+
+| 구분 | 문항 | closed-book 1회 호출 | adaptive v2, Wiki+교재 |
+|---|---:|---:|---:|
+| law | 400 | 45.5% | 64.0% |
+| psychology | 400 | 73.3% | 81.5% |
+| business | 400 | 80.3% | 85.8% |
+| philosophy | 400 | 66.5% | 70.8% |
+| history | 377 | 58.9% | 66.6% |
+| **MMLU 합계** | 1,977 | 64.9% | **73.8%** |
+| ewha | 150 | - | 100.0% |
+| **전체** | 2,127 | - | **75.6%** |
+
+- MMLU 문항별 비교: +266/−91 (McNemar p<0.001). 검색·query rewriting·교재·답변 방식을 합친 효과이며 adaptive만의 효과가 아님.
+- dev300/holdout300을 뺀 1,377문항: 73.3%. 같은 실행에서 dev300 72.7%, holdout300 77.0%.
+- LLM 호출: 최대 4회, 평균 3.09회/문항. fallback 5문항. 도메인 분류 정확도 91.4%(MMLU).
