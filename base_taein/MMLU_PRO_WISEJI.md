@@ -1,6 +1,6 @@
 # MMLU-Pro 파트 정리 (wiseji) — 팀원·에이전트용
 
-작성 2026-12-12. 기준 커밋 `67381672`(브랜치 `wiseji`). 이 문서는 wiseji의 MMLU-Pro 작업(12/03~12/12)을 한곳에 모은 안내서다.
+작성 2026-12-12. 기준 커밋 `28741a0a`(브랜치 `wiseji`, 12/12 17:10). 이 문서는 wiseji의 MMLU-Pro 작업(12/03~12/12)을 한곳에 모은 안내서다.
 수치는 아래 "근거" 열의 파일에서 나왔다. 확인할 때는 이 문서보다 근거 파일을 우선한다.
 
 ## 에이전트가 읽을 때
@@ -11,7 +11,7 @@
 - p는 같은 문항 쌍에 대한 exact McNemar 검정이다. "+a/−b"는 비교하는 두 실행 중 한쪽만 맞힌 문항 수다.
 - 다음은 이 저장소에 없다. 경로가 보이지 않으면 아래 이유 때문이다.
   - 인덱스(`*/index/`), 큰 로그 일부, `.env`는 gitignore다.
-  - `base_taein/mmlu_baselines/`, `base_taein/mmlu_cbq/`는 이 문서 작성 시점에 커밋되지 않았다. cbq는 실행 중이었다.
+  - `base_taein/mmlu_baselines/logs/g4_low_t10_dev.jsonl`(21MB)은 커밋하지 않았다. `merge_g4.py`로 다시 만든다.
   - `/home/airlab/...` 경로는 wiseji 로컬 머신(airlab)의 경로다.
 - API Key는 어디에도 기록하지 않는다. 실행 스크립트는 `.env`의 `UPSTAGE_API_KEY`를 환경변수로 읽는다.
 
@@ -24,7 +24,12 @@
   - 이 향상은 생성 쪽에서 나왔고 검색 효과가 아니다.
 - **검색 근거 투입:** B1, HyDE, 선택지별 검색, BookRAG, CRAG식 필터, 압축, verifier 등을 시도했다. 대응하는 검색 없는 실행보다 유의하게 높은 구성은 없었다.
   - 유의하게 낮은 구성: BookRAG v1·v2+G, HyDE+G, HyDE-G2, A3 등.
-  - 차이를 검출하지 못한 구성: Goe, E, Comp, CRAGk 등.
+  - 차이를 검출하지 못한 구성: Goe, E, Comp, CRAGk, cbq의 HQ 등.
+- **cbq (12/12, dev):** closed-book 답과 query를 먼저 쓰고 hybrid 검색으로 다수결하는 구조다.
+  - HQ 66.4% 대 같은 구조에서 검색만 뺀 CB 67.2%(−0.8%p, p=0.71).
+  - query 추가, BM25 추가의 효과는 모두 p≥0.21로 가려지지 않았다.
+  - reasoning none 기반이라 G와 생성 방식이 다르다. G 대비 −8.2%p(p<0.001).
+- **G4 (12/12, dev):** reasoning low 4회 + 합친 salvage 75.8%. G 대비 +1.2%p(p=0.35), G 재실행 대비 −0.2%p(p=1.00).
 - **전체 평가 (12/12, 1,977):** G 74.7, G-min 74.8, Goe 75.0, E 74.9%. 시스템 간 차이는 ≤0.3%p, p≥0.55다.
 - **상태:** 최종 MMLU 시스템은 정하지 않았다. 제출 형식으로 돌릴 단일 `run.py`는 없다(8절). 학칙 문항은 범위 밖이다.
 
@@ -55,8 +60,8 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | 12/06 | `mmlu_bookrag_plus` | HyDE, CRAG식 필터, 압축 | 69.8~73.2%. 모두 대응 G·G2보다 수치상 낮음(유의한 것: HyDE, HyDE-G2) | `mmlu_bookrag_plus/README.md` 3절 |
 | 12/08~11 | `mmlu_bookrag_c4` | front 1 + agent 4 설계 | front v5 고정. A1~A4, E, V0~V3, effort 섞기, T07/SHUF/BUDGET, FG/FGOE 모두 G보다 유의하게 높지 않음 | `mmlu_bookrag_c4/README.md` |
 | 12/12 | `mmlu_full_eval` | 후보 4개를 1,977 + 공식 샘플 13에서 | 74.7~75.0%, 시스템 간 p≥0.55 | `mmlu_full_eval/README.md` Results |
-| 12/12 | `mmlu_baselines` (미커밋) | 검색 없이 투표만 했을 때 | B0 다수결 N=1~5: 63.4~67.8%. G4는 준비만 함 | `mmlu_baselines/README.md` |
-| 12/12~ | `mmlu_cbq` (미커밋, 실행 중) | closed-book 답 + query → dense+BM25 RRF → 다수결 | 결과 없음 | `mmlu_cbq/README.md` 0절 |
+| 12/12 | `mmlu_baselines` | 검색 없이 투표만 했을 때, reasoning 4회 | B0 다수결 N=1~5: 63.4~67.8%. G4 75.8%(G 대비 p=0.35) | `mmlu_baselines/README.md` 1, 3절 |
+| 12/12 | `mmlu_cbq` | closed-book 답 + query → dense+BM25 RRF → 다수결, 부분별 대조 4개 | HQ 66.4% 대 CB 67.2%(p=0.71). 부분별 비교 모두 p≥0.21 | `mmlu_cbq/README.md` 2절 |
 
 ## 3. 용어
 
@@ -113,6 +118,18 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 - **T07 / SHUF / SHUF2 / BUDGET**: 각각 reasoning T=0.7, 샘플 2·3 선택지 섞기, SHUF의 salvage 형식 변경, 길이 제한 문장 추가다.
 - **FG / FGOE**: FG는 front의 domain·concepts를 agent prompt에 넣은 G다. FGOE는 FG에 front domain 문서로 제한한 선택지별 근거를 더한 것이다.
 
+### cbq·G4
+- **Call 1 (cbq)**: B0 prompt 앞에 query 지시를 넣은 호출이다. query 2~3개를 먼저 쓰고 짧게 풀어 답한다(reasoning none).
+- **HQ / CB / H0 / DQ / D0 (cbq 조건)**: 모두 Call 1 출력을 공유하고 Call 2~5(B1 prompt, T=1.0)를 새로 실행한다.
+  - HQ: hybrid(dense + BM25, RRF), 문제 + query로 검색. 제안 구조.
+  - CB: 검색 없음(B0 prompt).
+  - H0: hybrid, 문제만으로 검색.
+  - DQ: dense만, 문제 + query로 검색.
+  - D0: dense만, 문제만으로 검색(B1 검색과 같음).
+- **P4+ / P4 / P5 / R3 / R4 (cbq 투표 정책)**: 사전 지정 주 정책은 P4+다. Call 1~4로 4표를 투표하고, 동률이거나 파싱 실패가 있으면 Call 5를 더한다. P4는 항상 4표, P5는 항상 5표, R3·R4는 Call 1을 뺀 3·4표다.
+- **RRF**: 여러 순위 목록(검색 문자열 × dense/BM25)을 순위 역수(k=60)로 합치는 방법이다.
+- **G4**: G에 같은 설정의 reasoning 샘플 1개를 더한 것이다(low 4회 + 합친 salvage, 최대 5회). 샘플 3개는 G와 공유한다.
+
 ## 4. 시스템별 결과
 
 호출은 문항당 최대 LLM 호출 수다(임베딩 제외). "낮음"은 p<0.05일 때만 붙였다.
@@ -127,6 +144,7 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | reasoning만 | mmlu_rag2 | effort minimal~high, 투표만 | 3 | 61.0~64.2% | B0 다수결 대비 low~high 낮음 (p≤0.025) |
 | **G** | mmlu_rag2 | low 3 + 합친 salvage | 4 | 74.6 / 재실행 76.0%; 1,977: 74.7% | B0 다수결 대비 높음 (p<0.001) |
 | G-min | mmlu_rag2 | salvage만 minimal | 4 | 76.2%; 1,977: 74.8% | 1,977에서 G 대비 p=0.81 |
+| G4 | mmlu_baselines | low 4 + 합친 salvage | 5 | 75.8% | G 대비 +1.2 (p=0.35), G 재실행 대비 −0.2 (p=1.00) |
 | G + B1-TW (reasoning 호출에) | mmlu_rag2 | medium | 4~5 | 72.0 / 71.8% | 검색 없는 같은 실행 72.8% 대비 p=0.68 / 0.58 |
 | **Goe** | mmlu_rag2 | salvage에 B1 선택지별 근거 | 4 | 76.6%; 1,977: 75.0% | G 재실행 대비 p=0.66; 1,977에서 G 대비 +0.3 (p=0.55) |
 | HyDE 근거 | mmlu_rag2 | salvage 또는 reasoning 호출에 | 5 | 75.0 / 73.4% | reasoning 투입: G 계열 대비 p=0.08~0.50 |
@@ -143,7 +161,7 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | effort 섞기 6종 | mmlu_bookrag_c4 | low와 minimal 섞기 | 5 | 68.2~72.8% | 5종은 G 대비 낮음 (p≤0.002). D1은 −1.8%p, p=0.15 |
 | T07 / BUDGET / SHUF / SHUF2 | mmlu_bookrag_c4 | reasoning 새로 실행 | 5 | 74.2 / 74.0 / 67.8 / 66.2% | p≥0.15 / SHUF 둘은 p<0.001 (낮음) |
 | FG / FGOE | mmlu_bookrag_c4 | front 출력을 agent prompt에 | 5 | 73.8 / 73.4% | G 대비 p=0.68 / 0.46; FGOE는 Goe 대비 p=0.029 (낮음) |
-| cbq (HQ, CB, H0, DQ, D0) | mmlu_cbq | closed-book 답·query + dense/BM25 RRF + 4회 | 5 | 실행 중 | 주 비교: HQ 대 CB |
+| cbq HQ / CB / H0 / DQ / D0 | mmlu_cbq | Call 1 + 검색 + Call 2~5, 정책 P4+ | 5 (평균 4.1) | 66.4 / 67.2 / 64.4 / 67.0 / 65.2% | 주 비교 CB→HQ −0.8 (p=0.71). G 대비 HQ −8.2 (p<0.001) |
 
 전체 평가 세부(1,977 / dev / test / 샘플 13):
 
@@ -162,7 +180,7 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 |---|---|---|
 | Dense 검색 top-k | B1, 대부분 | B1은 B0보다 수치상 낮음(TW는 p=0.16). k>5는 D1만 측정(정확도 실행 없음) |
 | KB 선택 T/W/TW | B1, BookRAG | B1에서 TW > T (+2.0%p, p=0.039). BookRAG T와 TW는 p=0.84 |
-| Self-consistency | 1차, 기준선, G | B0에서 N=3 +3.2%p (p=0.048). N=3/4/5 간 차이는 유의하지 않음 |
+| Self-consistency | 1차, 기준선, G, G4 | B0에서 N=3 +3.2%p (p=0.048). N=3/4/5 간 차이는 유의하지 않음. G의 reasoning 3→4회(G4)는 +1.2%p (p=0.35) |
 | Temperature | 1차, T07 | 1.0으로 고정(T1.0−T0 p=0.09). T07은 G와 유의한 차이 없음 (p=0.87) |
 | Reasoning effort | 2차, c4 | effort만 켜면 잘림으로 낮아짐. 섞기는 G보다 낮음 |
 | **Salvage** | 2차 이후 | reasoning low와 함께 쓴 G가 B0 다수결 대비 +7.4~8.8%p (p<0.001). salvage 없이 같은 low 샘플로 투표하면 62.6%. salvage 재실행만으로 약 1.5%p 변동 |
@@ -175,9 +193,10 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | CRAG식 필터 | plus, A3·A4 | 모두 G2보다 수치상 낮음(A3 p=0.002, CRAGk p=0.23). 목록 형식 출력은 약 11% 파싱 실패, 키 형식은 0 |
 | 문장 압축 | plus, A2 | G 대비 p=0.39~0.48 |
 | 구조 청킹 + breadcrumb | BookRAG | 이 기법만 분리한 실험 없음 |
-| Dense + BM25 | BookRAG(가중합), cbq(RRF) | B1 청크 위 hybrid는 cbq에서 실행 중 |
+| Dense + BM25 | BookRAG(가중합), cbq(RRF) | cbq에서 BM25를 더한 비교: DQ→HQ −0.6%p (p=0.81), D0→H0 −0.8%p (p=0.73) |
 | 엔티티 그래프 + skyline | BookRAG | v2에서 작동하게 해도 v1과 +0.6%p (p=0.78) |
-| Query 재작성 / domain 분류 | Formulator, front v5 | front v5 domain: dev 92.0%(prompt를 맞춘 데이터), test 93.1%. D1은 대조군과 유의한 차이 없음 (43.5 대 45.7%, p=0.86) |
+| closed-book 답을 표에 추가 | cbq Call 1 | 같은 조건에서 Call 1 표를 더하면(R3→P4) +0.2~+3.2%p. p<0.05는 DQ뿐 (p=0.020) |
+| Query 재작성 / domain 분류 | Formulator, front v5, cbq Call 1 | cbq에서 query를 더한 비교: H0→HQ +2.0%p (p=0.21), D0→DQ +1.8%p (p=0.34). front v5 domain: dev 92.0%(prompt를 맞춘 데이터), test 93.1%. D1은 대조군과 유의한 차이 없음 (43.5 대 45.7%, p=0.86) |
 | front 출력을 prompt에 | FG, FGOE | G보다 수치상 낮음 (p=0.68 / 0.46) |
 | Verifier | V0~V3 | G·G 재실행보다 유의하게 높은 것 없음(최고 V0 75.2%). 사전 규칙에 따라 4회 후 중단 |
 | 선택지 섞기 | SHUF | 유의하게 낮음. 끝난 샘플 정확도는 G와 비슷했고 salvage 정답률이 낮았음 (35 대 58%) |
@@ -194,8 +213,8 @@ Wiki 원본(yunseo `0e819a2`의 `wiki_bookrag/wiki_kb_full`)은 아직 Drive에 
 | `base_taein/mmlu_bookrag_plus` | 있음 | 3절 | `crag.py`, `compress.py`, `compare_runs.py` |
 | `base_taein/mmlu_bookrag_c4` | 있음 | 1.4, 2, 3.3~3.6절 | `front.py`, `option_retrieve.py`, `verify.py`, `gen3.py`, `front_g.py` |
 | `base_taein/mmlu_full_eval` | 있음 | Results | `run_full.sh`, `report.py`, `with_input.py` |
-| `base_taein/mmlu_baselines` | 미커밋 | – | – |
-| `base_taein/mmlu_cbq` | 미커밋(실행 중) | – | – |
+| `base_taein/mmlu_baselines` | 있음 | 1절 다수결 N, 2절 분야별, 3절 G4 | `sc_domain.py`, `merge_g4.py`, `analyze_g4.py`, `results/g4_dev.out` |
+| `base_taein/mmlu_cbq` | 있음 | 0절 사전 설계, 2절 결과 | `run_cbq.py`, `build_bm25.py`, `analyze.py`, `results/analyze_dev.out` |
 
 모든 폴더는 MMLU-Pro 전용이다. 이전 폴더 코드를 수정하지 않고 import한다. 팀원 코드(`base_taein/*.py`, `taein_BookRAG`, `ewha_only_final`)는 수정하지 않았다.
 
@@ -252,7 +271,7 @@ setsid nohup bash run_full.sh full > logs/run_full.out 2>&1 < /dev/null &
 - **temperature 1.0은 고정한 값이다.** 차이가 확인된 값은 아니다(p=0.09).
 - **B0 대비 +9%p는 호출 수가 다른 비교다.** B0는 1회, G는 최대 4회다. dev에서 B0 1회→B0 다수결5는 +3.8%p(p=0.014), B0 다수결5→G는 +6.8%p(p<0.001)였다. 두 비교는 따로 한 것이라 더해서 몫을 나누는 분해로 읽지 않는다. B0 다수결은 1,977에서 실행하지 않았다.
 - **test 1,477은 12/12 전체 평가에서 이미 한 번 썼다.** B1 History 분석은 분할 전에 1,977 전체를 보고 했다.
-- **dev 비교 구성 수가 많다(1차와 2차를 합쳐 약 70개).** 전체 평가에서 네 후보의 dev 수치는 이전 dev 실행보다 1.0~2.6%p 낮았고, dev 순위도 재현되지 않았다.
+- **dev 비교 구성 수가 많다.** 2차부터 12/11까지 약 70개이고(1차는 별도), 12/12에 cbq(5조건 × 정책 6개 + Call 1 가중치 6개)와 G4가 더해졌다. cbq의 가중치 탐색은 dev에서 고른 것이라 낙관적이다. 전체 평가에서 네 후보의 dev 수치는 이전 dev 실행보다 1.0~2.6%p 낮았고, dev 순위도 재현되지 않았다.
 - **네 시스템은 구분되지 않는다.** "효과 없음"이 아니라 "차이를 검출하지 못함"이다. 시스템 간에 다른 것은 salvage 호출 하나이고, 그 호출이 쓰인 문항은 1,113/1,990(56%)이다.
 - **D1 수치는 상한이다.** "근거가 있어도 BookRAG는 틀린다"는 12/06 해석은 철회했다. 부분집합 비교는 유의하지 않았다. 유의한 결과는 500문항 전체에서 BookRAG+G가 G보다 낮은 것과, v1의 salvage 전 정확도가 낮은 것(p=0.022)이다.
 - **분야별 수치는 대부분 검정하지 않았다.** 같은 B0 재실행에서도 분야별 3~4%p, p<0.05가 나왔다(psychology +3.7%p, p=0.017).
@@ -262,7 +281,6 @@ setsid nohup bash run_full.sh full > logs/run_full.out 2>&1 < /dev/null &
 
 ## 10. 남은 일 (마감 2026-12-13 23:59 KST, 발표 12/14)
 
-- **진행 중:** cbq dev 실행.
 - **필수:**
   - 최종 MMLU 시스템 결정
   - 제출용 `run.py`로 묶기, 학칙 파트와 통합(유형 판별)
@@ -270,6 +288,5 @@ setsid nohup bash run_full.sh full > logs/run_full.out 2>&1 < /dev/null &
   - Wiki 원본 Drive 업로드와 README(커밋, API, 수집일, CC BY-SA)
   - 최종 KB 인덱스 용량 계산과 TA 확인
 - **선택:**
-  - G4 실행(`mmlu_baselines/logs/run_g4_dev.sh`)
   - OpenStax AI 이용 조건 근거 받기(yeeun)
   - Wiki 수집 스크립트 보관(yunseo)
